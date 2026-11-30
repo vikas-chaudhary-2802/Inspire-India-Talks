@@ -35,6 +35,42 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "battery-smart-converts-to-public-company-ipo",
+    title: "Battery Smart Converts into Public Company Ahead of Planned IPO",
+    date: "30-11-2026",
+    category: "EV & CleanTech",
+    image: "/images/business-insights/battery-smart-public-company-ipo.jpg",
+    excerpt: "Battery-swapping network Battery Smart has converted into a public limited company in preparation for an initial public offering (IPO), following a valuation of Rs 4,170 crore (440 million USD) and strong 44% revenue growth in FY26.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Battery Smart co-founders Pulkit Khurana and Siddharth Sikka with EV battery swap station and IPO graphics",
+    imageCaption: "Battery Smart has transitioned into a public entity as it prepares for an IPO following back-to-back fundraises valuing it at Rs 4,170 crore.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: Battery Smart converts into public company after back-to-back fundraises",
+        url: "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
+        publishedAt: "2026-11-29",
+        accessedAt: "2026-11-30"
+      }
+    ],
+    content: `Gurugram-based electric vehicle (EV) infrastructure startup Battery Smart has taken a major stride toward the public markets, officially converting from a private limited company into a public entity as it gears up for an initial public offering (IPO).
+
+According to regulatory filings accessed by Entrackr, the company’s shareholders passed a special resolution approving the conversion of Battery Smart Private Limited into Battery Smart Limited, dropping "Private" from its corporate name. The resolution noted the company's explicit intent to list its equity shares on one or more Indian stock exchanges through an IPO.
+
+Founded in 2020 by IIT Kanpur alumni Pulkit Khurana and Siddharth Sikka, Battery Smart operates a dense, interoperable battery-swapping network primarily catering to commercial electric two-wheelers and three-wheelers. Its Battery-as-a-Service (BaaS) model decouples battery ownership from vehicle purchase, enabling gig-economy delivery riders and auto drivers to swap depleted battery packs in under two minutes rather than waiting hours for stationary charging or bearing heavy upfront battery replacement expenses.
+
+The corporate restructuring follows rapid fundraising momentum:
+- The startup recently secured Rs 100 crore in fresh capital from an existing investor, pegging its post-money valuation at approximately Rs 4,170 crore (440 million USD).
+- Across 2026 alone, Battery Smart raised close to 52 million USD through a blend of equity and debt, including a 7.2 million USD pre-Series C round, 15 million USD in green debt financing from Mirova, and 19.5 million USD in an August Series C tranche.
+- To date, the company has accumulated over 221 million USD in total funding from marquee venture backers, including Tiger Global, Blume Ventures, and Ecosystem Integrity Fund.
+
+On the operational and financial front, Battery Smart’s revenue from operations surged 43.8% year-on-year to Rs 358 crore in FY26, up from Rs 249 crore in FY25. Demonstrating improving operational leverage across its swapping infrastructure, net losses narrowed by 12.8% to Rs 23.55 crore during the same period.
+
+With India's commercial fleet electrification accelerating rapidly across delivery, logistics, and passenger transit, Battery Smart’s transition to a public company highlights the growing institutional maturity of India's EV infrastructure ecosystem.`,
+  },
+  {
     id: "foxtales-income-nearly-doubles-to-rs-400-cr-in-fy26-losses-narrow",
     title: "Foxtale’s Income Nearly Doubles to Rs 400 Cr in FY26; Losses Narrow 10%",
     date: "28-11-2026",

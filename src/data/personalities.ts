@@ -40,6 +40,57 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "kunal-shah-cred",
+    name: "Kunal Shah",
+    title: "Founder & CEO, CRED",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/kunal-shah-cred.jpg",
+    born: "1979, Mumbai",
+    profession: "Tech Entrepreneur & Fintech Pioneer",
+    knownFor: "Founding CRED in 2018 around a curated high-trust community of creditworthy consumers, pioneering behavior-driven rewards, and previously building and selling FreeCharge for 400 million USD.",
+    quote: "Trust is the ultimate friction-reducer in any economy. If you design an ecosystem that rewards financial responsibility, you unlock entirely new avenues of consumer value.",
+    story: `In the crowded universe of fintech founders building for sheer transaction volume, Kunal Shah took a radically contrarian path. While most digital finance startups raced to onboard India’s unbanked masses, Shah turned his attention to a neglected segment: the top creditworthy cohort who paid their bills on time but received zero recognition or tangible reward for doing so.
+
+A philosophy graduate from Mumbai’s Wilson College, Shah’s entrepreneurial journey was shaped by acute observations of human psychology. In 2010, he co-founded FreeCharge, transforming tedious prepaid phone recharges into a digital habit by pairing transactions with merchant coupons. In 2015, Snapdeal acquired FreeCharge for a landmark 400 million USD—one of the largest technology buyouts in Indian startup history.
+
+Rather than retiring after the exit, Shah spent years contemplating India’s relationship with trust and capital. He realized that modern society frequently penalizes defaults while taking financial discipline for granted.
+
+In 2018, he unveiled CRED: an exclusive, invitation-only platform requiring a minimum credit score of 750 to join. The entry utility was sharply defined—helping affluent individuals track multiple credit card statements, uncover hidden bank fees, and pay bills on time with a single tap. To incentivize timely payments, CRED introduced "CRED coins," unlocking curated rewards, luxury product drops, and exclusive brand partnerships.
+
+The clean, minimalist design and gamified reward mechanics turned a mundane monthly chore into an addictive digital ritual. Critics initially questioned whether rewards alone could justify a multi-billion-dollar valuation, but Shah’s broader strategy was playing out: aggregate India's most affluent, high-trust consumer audience under a single digital roof.
+
+Over the ensuing years, Shah systematically monetized this high-intent network. CRED expanded into merchant checkouts via CRED Pay, vehicle maintenance and insurance tracking through CRED Garage, low-risk peer-to-peer consumer lending with CRED Cash, and premium travel curation with CRED Escapes.
+
+Grounded in his famous "Delta 4 Theory"—the principle that consumers permanently switch to an experience only when it is exponentially superior to existing habits—Kunal Shah built CRED into a premier fintech powerhouse, demonstrating that designing for trust and customer psychology creates an enduring competitive moat.`,
+    achievements: [
+      "Founded CRED in 2018, pioneering an exclusive high-trust ecosystem for creditworthy consumers across India",
+      "Co-founded FreeCharge, scaling it into a digital payments pioneer acquired by Snapdeal for 400 million USD in 2015",
+      "Formulated widely acclaimed entrepreneurial mental models, including the influential Delta 4 Theory",
+      "Expanded CRED from credit card bill management into UPI payments, vehicle concierge, and consumer lending"
+    ],
+    authorName: "Inspire India Talks",
+    addedAt: "2026-11-30",
+    imageAlt: "Kunal Shah with credit cards, golden trust shield, and modern fintech architecture",
+    imageCaption: "Kunal Shah built CRED into a multi-billion-dollar ecosystem by organizing high-intent consumers around financial discipline and trust.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/kunal-shah-cred",
+    sources: [
+      {
+        title: "Founderline: Kunal Shah - The CRED Founder Story and Designing for Trust",
+        url: "https://www.founderline.org/stories/kunal-shah-cred",
+        publishedAt: "2026-10-09",
+        accessedAt: "2026-11-30"
+      },
+      {
+        title: "Peak XV: CRED Company and Founder Profile",
+        url: "https://www.peakxv.com/companies/cred/",
+        publishedAt: "2024-06-15",
+        accessedAt: "2026-11-30"
+      }
+    ]
+  },
+  {
     id: "sriharsha-majety-swiggy",
     name: "Sriharsha Majety",
     title: "Co-Founder & Group CEO, Swiggy",
@@ -2797,23 +2848,6 @@ For aspiring entrepreneurs and leaders, his life offers timeless lessons: pursue
     authorName: "Inspire India",
     authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
     addedAt: "2026-06-22",
-  },
-  {
-    id: "kunal-shah",
-    name: "Kunal Shah",
-    title: "Founder, CRED",
-    category: "Entrepreneurs & Founders",
-    categorySlug: "entrepreneurs",
-    image: "/images/founder-stories/kunal-shah.jpg",
-    born: "Mumbai",
-    profession: "Entrepreneur & Fintech Founder",
-    knownFor: "Founding CRED and FreeCharge, and decoding the psychology of money",
-    quote: "Trust is scarce, and those who demonstrate it deserve recognition.",
-    story: "In a world of startup founders chasing valuations and viral moments, Kunal Shah stands apart — and not because of the size of his company, but the sharpness of his mind. The founder of CRED and one of India's most respected entrepreneurial thinkers, Kunal Shah has built his reputation not just on business success, but on a rare ability to **decode human behaviour, wealth, and ambition** in ways that make people stop and think.\n\nBorn and raised in Mumbai, Kunal Shah's journey was far from a straight line. Before CRED, he co-founded **FreeCharge** — a mobile recharging platform that was acquired by Snapdeal in 2015 for a reported $400 million, one of the largest startup acquisitions in India at the time. It was proof that he could build and scale. But what came next revealed who he truly was.\n\nIn 2018, he launched **CRED** — an app that rewards creditworthy individuals for paying their credit card bills on time. The concept was unconventional, even polarising. Critics asked why anyone needed to be rewarded for financial responsibility. Kunal's answer was rooted in a deeper insight: trust is scarce, and those who demonstrate it deserve recognition. CRED grew into a multi-billion dollar fintech platform, attracting India's most affluent consumers and redefining how brands think about premium audiences.\n\nBut Kunal Shah's influence extends well beyond his companies. He is perhaps India's most followed founder-thinker on social media. His frameworks — like **Delta 4 Theory**, which explains why people switch products only when the new experience is significantly better — are studied by entrepreneurs across the country. He speaks candidly about wealth psychology, India's relationship with money, and the mindset gaps that hold people back. In a startup culture often obsessed with hustle, he champions **clarity over noise**.\n\nKunal Shah has shown that entrepreneurship is as much about understanding people as it is about building products. Whether you are a founder, a professional, or simply someone trying to make smarter decisions, his ideas offer a lens worth looking through.",
-    achievements: ["Co-founded FreeCharge, acquired by Snapdeal for a reported $400M in 2015", "Founded CRED in 2018, now a multi-billion dollar fintech platform", "Creator of the widely-studied Delta 4 Theory framework", "One of India's most followed founder-thinkers on social media", "Influential voice on wealth psychology and consumer behaviour"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-06-25",
   },
   {
     id: "sridhar-vembu",
