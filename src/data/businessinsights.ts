@@ -35,6 +35,45 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "ambak-raises-15-mn-z47-quona-capital",
+    title: "Home Loan Distribution Startup Ambak Raises 15 Mn USD Led by Z47 and Quona Capital",
+    date: "01-12-2026",
+    category: "Fintech & Lending",
+    image: "/images/business-insights/ambak-funding-round.jpg",
+    excerpt: "Gurugram-based home loan distribution platform Ambak raised 15 million USD co-led by Z47 and Quona Capital, with participation from Peak XV Partners, AdvantEdge VC, and DeVC, to expand affordable housing loans and AI credit tools.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Ambak co-founders standing in front of Ambak logo and fintech mortgage illustrations",
+    imageCaption: "Home loan distribution startup Ambak raised 15 million USD co-led by Z47 and Quona Capital to scale its mortgage network and AI underwriting capabilities.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
+    sources: [
+      {
+        title: "Entrackr: Home loan distribution startup Ambak raises 15 Mn USD led by Z47 and Quona Capital",
+        url: "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
+        publishedAt: "2026-12-01",
+        accessedAt: "2026-12-01"
+      }
+    ],
+    content: `Gurugram-based home loan distribution startup Ambak has raised 15 million USD in a fresh funding round co-led by Z47 (formerly Matrix Partners India) and Quona Capital. Existing backers Peak XV Partners, AdvantEdge VC, and DeVC also participated in the financing.
+
+With this round, Ambak builds on the 7 million USD it previously raised across Seed and Pre-Series A tranches, bringing its total capital raised to 22 million USD.
+
+The company plans to deploy the fresh capital across three strategic pillars:
+- Expanding its construction finance and secured business loan offerings.
+- Developing specialized affordable housing loan products in collaboration with partner financiers.
+- Strengthening its artificial intelligence (AI) capabilities alongside its existing credit assessment and automated matching tools.
+
+Co-founded in 2023 by Raghuveer Malik, Rameshwar Gupta, Rashi Garg, Pranav Khattar, and Ashish Lohia, Ambak streamlines India's notoriously fragmented mortgage journey through a transparent three-step process. Leveraging Digital Public Infrastructure (DPI) and bank rule engines, its tech-enabled, assisted distribution model matches homebuyers directly with the right lending institutions while simplifying paperwork and underwriting workflows for both borrowers and banks.
+
+To date, Ambak claims to serve over 15,000 customers and integrates with a network of more than 50 lender partners across India.
+
+Investor momentum across India's mortgage tech and housing distribution ecosystem has accelerated sharply as platforms tap into underserved non-metro demand:
+- Nivasa Finance raised Rs 25 crore (3 million USD) in a seed round led by Prime Venture Partners alongside Blume Ventures and Whiteboard Capital.
+- Easy Home Finance secured 30 million USD in a Series C round led by Investcorp in January 2026 to scale paperless home financing.
+- BASIC Home Loan previously raised 10.6 million USD in Series B funding to deepen agent-led mortgage access for middle- and low-income households.`,
+  },
+  {
     id: "battery-smart-converts-to-public-company-ipo",
     title: "Battery Smart Converts into Public Company Ahead of Planned IPO",
     date: "30-11-2026",

@@ -40,6 +40,55 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "bhavish-aggarwal-ola",
+    name: "Bhavish Aggarwal",
+    title: "Co-Founder & CEO, Ola",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/bhavish-aggarwal-ola.jpg",
+    born: "28 August 1985, Ludhiana, Punjab",
+    profession: "Tech Entrepreneur & Mobility Pioneer",
+    knownFor: "Co-founding Ola in 2010 with Ankit Bhati, solving real-time urban ride coordination across India, competing head-to-head with Uber, and later launching Ola Electric and Krutrim AI.",
+    quote: "The app only organizes the booking. Real mobility happens on the streets—where clear pricing, pickup coordination, and driver incentives determine whether the ride actually works.",
+    story: `In December 2010, after enduring a frustrating intercity cab experience where a driver stranded him mid-journey over a fare dispute, IIT Bombay graduate and former Microsoft Research engineer Bhavish Aggarwal saw a massive gap in India's unorganized urban transport sector. Alongside co-founder Ankit Bhati, he launched Ola with a clear goal: make urban transport predictable, reliable, and accessible through a unified digital interface.
+
+Aggarwal quickly realized that a mobility marketplace is fundamentally a real-time physical coordination product. Unlike digital goods, a ride-hailing platform manages two sides with competing constraints on crowded city streets. A passenger wants transparent upfront pricing, minimal waiting time, and certainty at the pickup point; a driver needs steady trip utilization, fair earnings, and clear navigation through traffic.
+
+Under Aggarwal’s aggressive execution, Ola tackled India's unique mobility challenges head-on. The company expanded across multiple vehicle categories—from budget micro-cabs and sedans to everyday auto-rickshaws—building deep hyperlocal supply in hundreds of Indian cities and defending domestic market leadership against global rival Uber.
+
+Studying cancellations, pickup friction, and payment bottlenecks led Ola to innovate beyond cab matching, introducing cashless wallet infrastructure via Ola Money and localized navigation systems tailored to Indian addresses.
+
+Driven by the ambition to build foundational technology from India for the world, Aggarwal later expanded his entrepreneurial footprint into clean energy and frontier tech. He founded Ola Electric, establishing a massive two-wheeler electric vehicle manufacturing hub in Tamil Nadu and taking the company public, alongside launching AI venture Krutrim.
+
+From an airport cab standoff to building one of India's defining consumer technology ecosystems, Bhavish Aggarwal’s journey demonstrates that solving messy, real-world coordination problems at scale can redefine how an entire nation moves.`,
+    achievements: [
+      "Co-founded Ola in 2010 with Ankit Bhati, transforming urban ride-hailing across hundreds of Indian cities",
+      "Scaled multi-modal mobility spanning cabs and auto-rickshaws while competing head-to-head with global rival Uber",
+      "Founded Ola Electric, building one of the world's largest two-wheeler EV manufacturing plants in Tamil Nadu",
+      "Named among Time magazine's 100 Most Influential People for advancing clean mobility and Indian tech"
+    ],
+    authorName: "Inspire India Talks",
+    addedAt: "2026-12-01",
+    imageAlt: "Bhavish Aggarwal beside yellow highway ribbons with Ola taxi, auto-rickshaw, and city skyline",
+    imageCaption: "Bhavish Aggarwal co-founded Ola in 2010, turning everyday urban transport coordination into India's leading mobility platform.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/bhavish-aggarwal-ola",
+    sources: [
+      {
+        title: "Founderline: Bhavish Aggarwal - The Ola Founder Story, Rethinking the Ride",
+        url: "https://www.founderline.org/stories/bhavish-aggarwal-ola",
+        publishedAt: "2026-10-03",
+        accessedAt: "2026-12-01"
+      },
+      {
+        title: "Ola: Company History and Leadership",
+        url: "https://www.olacabs.com/about",
+        publishedAt: "2026-10-03",
+        accessedAt: "2026-12-01"
+      }
+    ]
+  },
+  {
     id: "kunal-shah-cred",
     name: "Kunal Shah",
     title: "Founder & CEO, CRED",
@@ -2550,23 +2599,6 @@ Beyond aviation, he has remained an influential voice through his autobiography 
     quote: "Education is the most powerful tool to change the world.",
     story: "Key: Shiv Nadar’s rise from a modest village in Tamil Nadu to founding HCL, a $12 billion global enterprise, is a classic story of Indian entrepreneurial grit. In 1976, along with five partners, Nadar started HCL in a Delhi garage with an initial investment of just Rs 1.87 lakh. While Steve Jobs and Steve Wozniak were building Apple in a US garage, Nadar was manufacturing India's first indigenous microcomputers at the same time, driven by a vision to make computing accessible in India.\n\nNadar’s ability to anticipate technology shifts allowed HCL to pivot multiple times — from hardware to software services and eventually to complex R&D. Today, HCL Technologies employs over 220,000 people across 60 countries. However, Nadar often says that his most important work is not in technology but in education. Through the Shiv Nadar Foundation, he has invested over $1.1 billion in creating world-class educational institutions like Shiv Nadar University and VidyaGyan, a transformative school for exceptionally gifted children from rural underprivileged families. He believes that education is the most powerful tool for individual and national transformation, and his journey from a garage to global impact continues to serve as a beacon for aspiring tech leaders.",
     achievements: ["Founded HCL in a garage", "Built India's first indigenous microcomputer", "Donated over $1 billion to education", "Padma Bhushan recipient", "Created world-class educational institutions"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-02-15",
-  },
-  {
-    id: "bhavish-aggarwal",
-    name: "Bhavish Aggarwal",
-    title: "Co-founder & CEO, Ola",
-    category: "Entrepreneurs & Founders",
-    categorySlug: "entrepreneurs",
-    image: "/images/founder-stories/bhavish-aggarwal.jpeg",
-    born: "28 August 1985, Ludhiana",
-    profession: "Entrepreneur",
-    knownFor: "Building Ola and Ola Electric",
-    quote: "Build for India, and you build for the world.",
-    story: "Bhavish Aggarwal co-**founded** Ola Cabs in 2010 after a bad taxi experience, aiming to solve India's mobility problems. Ola became India's largest ride-hailing platform, successfully competing with global giant Uber.\n\nKey: Not stopping there, Bhavish ventured into electric vehicles with Ola Electric, building the world's largest two-wheeler factory in Tamil Nadu. His mission to make India a global hub for EVs represents the ambition of new-age Indian entrepreneurs who are not just building services but manufacturing high-tech products for the world.",
-    achievements: ["Built Ola into India's largest mobility platform", "Founded Ola Electric", "Built world's largest 2W EV factory", "IIT Bombay alumnus", "Time 100 Most Influential People"],
     authorName: "Inspire India",
     authorLinkedin: "https://www.linkedin.com/company/inspire-india",
     addedAt: "2026-02-15",
