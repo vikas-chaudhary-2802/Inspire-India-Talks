@@ -35,6 +35,41 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "rangsons-aerospace-raises-170-cr-valuequest-valuation",
+    title: "Rangsons Aerospace Raises Rs 170 Cr from ValueQuest at Rs 2,025 Cr Valuation",
+    date: "02-12-2026",
+    category: "Aerospace & Defence",
+    image: "/images/business-insights/rangsons-aerospace-funding-round.jpg",
+    excerpt: "Aerospace and defence technology firm Rangsons Aerospace raised Rs 170 crore from existing backer ValueQuest Tristar Fund at a valuation of Rs 2,025 crore to fuel R&D, fixed assets, and acquisitions.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Rangsons Aerospace leadership portrait with satellite, rupee currency coins, and growth chart",
+    imageCaption: "Mysuru and Bengaluru-based Rangsons Aerospace secured Rs 170 crore from ValueQuest Tristar Fund at a Rs 2,025 crore valuation.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: Rangsons Aerospace raises Rs 170 Cr from ValueQuest at Rs 2,025 Cr valuation",
+        url: "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566",
+        publishedAt: "2026-12-02",
+        accessedAt: "2026-12-02"
+      }
+    ],
+    content: `Rangsons Aerospace, an indigenous product technology company operating across aerospace, defence, and homeland security, has raised Rs 170 crore from ValueQuest Tristar Fund, the investment vehicle of its existing institutional backer ValueQuest.
+
+According to regulatory filings reviewed by Entrackr, the company allotted 2,267 equity shares at an issue price of Rs 7.5 lakh per share to complete the tranche. Based on Entrackr estimates, the fresh investment places Rangsons Aerospace at a valuation of Rs 2,025 crore, stepping up from its previous valuation benchmark of Rs 1,855 crore.
+
+Following this capital infusion:
+- Promoter entity Rangsons Holdings retains a commanding 75.31% majority stake.
+- ValueQuest now holds a 24.69% equity stake in the company.
+
+The new funds will be deployed toward research and product development, working capital requirements across the parent entity and subsidiaries, capital expenditure in fixed assets, strategic mergers and acquisitions (M&A), and business development expansion. Earlier in March 2025, the company had secured Rs 300 crore in a financing round led by ValueQuest Investment Advisors, with Anand Rathi Advisors serving as financial advisor.
+
+Part of the Mysuru-headquartered NR Group, Rangsons Aerospace engineers and manufactures mission-critical aerospace and defence systems from three manufacturing facilities situated across Bengaluru and Mysuru. Its roster of marquee global and domestic clients includes aviation giants Boeing, Airbus, and Honeywell, alongside premier Indian strategic agencies ISRO, Hindustan Aeronautics Limited (HAL), and the Defence Research and Development Organisation (DRDO).
+
+On the financial front, while FY26 numbers are yet to be filed, the firm delivered sharp top-line momentum in FY25: operating revenue jumped 87.7% year-on-year to Rs 119 crore, up from Rs 63.38 crore in FY24, while net losses widened modestly to Rs 5.42 crore from Rs 1.96 crore in the preceding fiscal as the company scaled capacity.`,
+  },
+  {
     id: "ambak-raises-15-mn-z47-quona-capital",
     title: "Home Loan Distribution Startup Ambak Raises 15 Mn USD Led by Z47 and Quona Capital",
     date: "01-12-2026",

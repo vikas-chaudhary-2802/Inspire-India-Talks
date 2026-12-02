@@ -40,6 +40,55 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "ritesh-agarwal-oyo",
+    name: "Ritesh Agarwal",
+    title: "Founder & Group CEO, OYO",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/ritesh-agarwal-oyo.jpg",
+    born: "16 November 1993, Bissam Cuttack, Odisha",
+    profession: "Tech Entrepreneur & Hospitality Pioneer",
+    knownFor: "Founding OYO in 2013 at age 19 after noticing the lack of predictable, clean budget hotels across India, scaling it into a global hospitality technology network powered by standardized operations and property partner software.",
+    quote: "A shared brand can make a promise visible, but the stay itself is the product. Delivering a predictable experience requires disciplined systems across every local property.",
+    story: `Booking an affordable hotel room in India once felt like buying blind. Travelers scrolled through ambiguous listings with little assurance of clean sheets, functioning air conditioning, or dependable Wi-Fi upon arrival. Few understood this gap more intimately than Ritesh Agarwal, who dropped out of college at 17 and spent months crisscrossing India on a tight budget, hopping between small guesthouses and unbranded lodges.
+
+Born in 1993 in Bissam Cuttack, Odisha, Agarwal launched his first venture, Oravel Stays—a marketplace for bed-and-breakfast accommodations—in 2012. In 2013, he became the first resident Asian to win the prestigious Thiel Fellowship, receiving a 100,000 USD grant to pursue his entrepreneurial vision full-time.
+
+That fellowship catalyzed a crucial realization: travelers did not merely need another hotel discovery directory; they needed predictability. Rebranding Oravel into OYO Rooms in 2013, Agarwal shifted from passive listing aggregation to active operational standardization.
+
+Rather than owning real estate, OYO partnered with independent hoteliers across budget and mid-market tiers, re-engineering the guest promise around a standardized checklist of essentials—clean linen, dependable connectivity, transparent pricing, and reliable check-in. To enforce that promise across thousands of separate property operators, OYO built dedicated software suites, introducing OYO OS in 2018 to give local hotel managers digital tools for pricing, inventory management, and quality audits.
+
+Under Agarwal’s ambitious execution, OYO expanded explosively across India and international hospitality markets including Europe, Southeast Asia, and the United States, navigating pandemic shocks and operational restructuring to return toward sustainable profitability.
+
+From selling SIM cards in Odisha as a teenager to leading one of the world’s largest hospitality technology networks, Ritesh Agarwal proved that transforming a fragmented, offline industry starts with reducing everyday customer uncertainty—one stay at a time.`,
+    achievements: [
+      "Founded OYO in 2013 at age 19, revolutionizing India's fragmented budget hospitality sector through standardization",
+      "First resident Asian selected for the prestigious Thiel Fellowship (100,000 USD grant) in 2013",
+      "Scaled OYO into a global hospitality technology platform spanning budget hotels, vacation homes, and property management software (OYO OS)",
+      "Recognized globally as one of the youngest self-made hospitality entrepreneurs and investors"
+    ],
+    authorName: "Inspire India Talks",
+    addedAt: "2026-12-02",
+    imageAlt: "Ritesh Agarwal beside row of red-door OYO hotel rooms and golden key with headline A More Predictable Stay",
+    imageCaption: "Ritesh Agarwal built OYO around turning fragmented budget hotels into a standardized, predictable stay experience.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/ritesh-agarwal-oyo",
+    sources: [
+      {
+        title: "Founderline: Ritesh Agarwal - The OYO Founder Story, A More Predictable Stay",
+        url: "https://www.founderline.org/stories/ritesh-agarwal-oyo",
+        publishedAt: "2026-10-01",
+        accessedAt: "2026-12-02"
+      },
+      {
+        title: "OYO: Company Timeline and Founding Story",
+        url: "https://www.oyorooms.com/about/",
+        publishedAt: "2026-10-01",
+        accessedAt: "2026-12-02"
+      }
+    ]
+  },
+  {
     id: "bhavish-aggarwal-ola",
     name: "Bhavish Aggarwal",
     title: "Co-Founder & CEO, Ola",
@@ -2599,23 +2648,6 @@ Beyond aviation, he has remained an influential voice through his autobiography 
     quote: "Education is the most powerful tool to change the world.",
     story: "Key: Shiv Nadar’s rise from a modest village in Tamil Nadu to founding HCL, a $12 billion global enterprise, is a classic story of Indian entrepreneurial grit. In 1976, along with five partners, Nadar started HCL in a Delhi garage with an initial investment of just Rs 1.87 lakh. While Steve Jobs and Steve Wozniak were building Apple in a US garage, Nadar was manufacturing India's first indigenous microcomputers at the same time, driven by a vision to make computing accessible in India.\n\nNadar’s ability to anticipate technology shifts allowed HCL to pivot multiple times — from hardware to software services and eventually to complex R&D. Today, HCL Technologies employs over 220,000 people across 60 countries. However, Nadar often says that his most important work is not in technology but in education. Through the Shiv Nadar Foundation, he has invested over $1.1 billion in creating world-class educational institutions like Shiv Nadar University and VidyaGyan, a transformative school for exceptionally gifted children from rural underprivileged families. He believes that education is the most powerful tool for individual and national transformation, and his journey from a garage to global impact continues to serve as a beacon for aspiring tech leaders.",
     achievements: ["Founded HCL in a garage", "Built India's first indigenous microcomputer", "Donated over $1 billion to education", "Padma Bhushan recipient", "Created world-class educational institutions"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-02-15",
-  },
-  {
-    id: "ritesh-agarwal",
-    name: "Ritesh Agarwal",
-    title: "Founder & CEO, OYO",
-    category: "Entrepreneurs & Founders",
-    categorySlug: "entrepreneurs",
-    image: "/images/founder-stories/ritesh-agarwal.webp",
-    born: "16 November 1993, Odisha",
-    profession: "Entrepreneur",
-    knownFor: "Building OYO Rooms from age 19",
-    quote: "Start small, nail it, and then make it big.",
-    story: "Ritesh Agarwal's journey is the stuff of legend. A college dropout at 17, he traveled across India staying in budget hotels and realized the lack of standardized affordable accommodation.\n\nKey: He started OYO Rooms at 19 to solve this, offering clean linens and WiFi at budget prices. OYO grew explosively to become one of the world's largest hotel chains by room count.\n\nAs one of the youngest self-made billionaires, Ritesh showed that age is no barrier to disrupting traditional industries on a global scale.",
-    achievements: ["Founded OYO at age 19", "World's youngest self-made billionaire at 26", "Thiel Fellow (first Asian)", "Built global hospitality chain", "Disrupted budget hotel industry"],
     authorName: "Inspire India",
     authorLinkedin: "https://www.linkedin.com/company/inspire-india",
     addedAt: "2026-02-15",
