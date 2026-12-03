@@ -35,6 +35,39 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "simplismart-series-c-42-mn-peak-xv-valuation",
+    title: "Simplismart Set to Raise 42 Mn USD Led by Peak XV at 243 Mn USD Valuation",
+    date: "03-12-2026",
+    category: "AI & DeepTech",
+    image: "/images/business-insights/simplismart-peak-xv-funding.jpg",
+    excerpt: "Generative AI infrastructure startup Simplismart is set to raise Rs 396 crore (42 million USD) in a Series C round led by Peak XV at a 2.6X valuation jump to 243 million USD.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Simplismart co-founders Amritanshu Jain and Devansh Ghatak in modern office with Simplismart logo",
+    imageCaption: "AI infrastructure startup Simplismart is raising 42 million USD in Series C funding led by Peak XV at a 243 million USD valuation.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: Simplismart set to raise 42 Mn USD led by Peak XV at 243 Mn USD valuation",
+        url: "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
+        publishedAt: "2026-12-03",
+        accessedAt: "2026-12-03"
+      }
+    ],
+    content: `Generative artificial intelligence infrastructure startup Simplismart is set to raise Rs 396 crore (42 million USD) in a Series C funding round led by Peak XV Partners, with continued participation from existing backers Accel, Dallas Ventures, Shastra VC, and Mehta Alternative Fund.
+
+According to internal corporate documents reviewed by Entrackr, the company has issued 2 equity shares and 498 Series C preference shares priced at Rs 79,24,498 apiece to execute the financing. Peak XV is leading the tranche with an investment of Rs 287 crore, while Accel is deploying Rs 47.5 crore, alongside contributions from Dallas Ventures, Mehta Fund, and Shastra Venture Capital.
+
+Based on Entrackr estimates, the fresh round assigns Simplismart a post-money valuation of Rs 2,281 crore (243 million USD)—a sharp 2.6X surge from its Series B valuation of Rs 880 crore (95 million USD). Following the allotment, Accel remains the company’s largest external shareholder with a 17.58% stake, while new lead investor Peak XV will command a 12.57% equity stake.
+
+The proceeds will support ongoing business expansion, platform engineering, working capital requirements, and general corporate initiatives.
+
+Founded in 2022 by former Oracle and Google engineers Amritanshu Jain and Devansh Ghatak, Simplismart develops no-code AI infrastructure software that empowers enterprises to deploy, manage, and optimize production-grade machine learning workloads. Its inference-first architecture maximizes GPU utilization while compressing latency and serving costs across large language models (LLMs), vision-language systems, speech recognition, and multimodal image and video generation.
+
+Simplismart counts Tata 1mg, Mindtickle, InVideo, and Dashtoon among its enterprise clientele and maintains a strategic partnership with Nvidia to run its AI inference engine directly on Nvidia infrastructure. On the financial front, the startup remains in an early commercialization phase, recording Rs 3.5 crore in operating revenue and Rs 23 crore in losses during FY26.`,
+  },
+  {
     id: "rangsons-aerospace-raises-170-cr-valuequest-valuation",
     title: "Rangsons Aerospace Raises Rs 170 Cr from ValueQuest at Rs 2,025 Cr Valuation",
     date: "02-12-2026",

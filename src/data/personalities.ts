@@ -40,6 +40,53 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "deep-kalra-makemytrip",
+    name: "Deep Kalra",
+    title: "Founder & Chairman, MakeMyTrip",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/deep-kalra-makemytrip.jpg",
+    born: "1969, Hyderabad",
+    profession: "Tech Entrepreneur & Online Travel Pioneer",
+    knownFor: "Founding MakeMyTrip in 2000 by starting narrowly with US-based NRI travellers before transforming Indian online travel, launching the India portal in 2005, and leading its landmark 2010 NASDAQ IPO.",
+    quote: "A specific first customer segment turns an overwhelmingly broad market into an understandable problem you can study closely before expanding.",
+    story: `In the year 2000, launching a consumer internet travel company in India looked nearly impossible. Internet penetration across the country stood in the single digits, credit cards were scarce, and airline ticketing remained firmly locked inside neighborhood travel agencies. Yet Deep Kalra, an alumnus of St. Stephen’s College and IIM Ahmedabad with corporate experience across GE Capital, ABN AMRO, and AMF Bowling, saw an extraordinary opportunity waiting in the friction of booking trips online.
+
+Rather than trying to serve every domestic traveller immediately, Kalra made a defining strategic decision: start narrowly. MakeMyTrip launched its operations in 2000 targeting Indians living in the United States who frequently booked flights between the US and India. This specific diaspora audience already possessed reliable internet access, international credit cards, and a deep appetite for transparent fares on complex international itineraries.
+
+Focusing on a single high-intent corridor allowed MakeMyTrip to survive the brutal dot-com crash and the severe global travel downturn following 2001. Operating leanly, Kalra and his early team studied every operational layer beyond the initial payment screen—navigating itinerary changes, airline inventory handovers, cancellation policies, and real-time customer support when travel plans went sideways.
+
+By September 2005, as low-cost airlines expanded across India and digital payments began gaining traction, MakeMyTrip was ready to bring that operational depth home. The launch of its dedicated India portal ignited mass consumer adoption, turning flight comparison and hotel booking from opaque phone calls into effortless self-serve clicks.
+
+Under Kalra’s steady leadership, MakeMyTrip consolidated fragmented travel services—flights, accommodation, holiday packages, and ground transport—into an indispensable platform. In August 2010, MakeMyTrip completed a landmark initial public offering on the NASDAQ, cementing its status as India’s pioneering online travel giant. Deep Kalra’s journey remains a masterclass in market sequencing: pick a sharp, viable first wedge, master post-purchase trust, and scale with the ecosystem.`,
+    achievements: [
+      "Founded MakeMyTrip in 2000, establishing the blueprint for online travel booking across India",
+      "Led MakeMyTrip through the dot-com bust by focusing narrowly on the US-India NRI travel corridor before launching MakeMyTrip India in 2005",
+      "Took MakeMyTrip public on the NASDAQ in August 2010, becoming one of India's earliest consumer tech listings",
+      "Built an integrated travel ecosystem spanning flights, hotels, holiday packages, and strategic acquisitions such as Goibibo and RedBus"
+    ],
+    authorName: "Inspire India Talks",
+    addedAt: "2026-12-03",
+    imageAlt: "Deep Kalra beside suitcase, red airplane, globe, and hotel collage with headline The Journey Online",
+    imageCaption: "Deep Kalra built MakeMyTrip from a focused US-India NRI booking portal into India's pioneering online travel giant.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/deep-kalra-makemytrip",
+    sources: [
+      {
+        title: "Founderline: Deep Kalra - The MakeMyTrip Founder Story, The Journey Online",
+        url: "https://www.founderline.org/stories/deep-kalra-makemytrip",
+        publishedAt: "2026-09-30",
+        accessedAt: "2026-12-03"
+      },
+      {
+        title: "MakeMyTrip: Company History, Business Model and Leadership",
+        url: "https://www.makemytrip.com/about-us.php",
+        publishedAt: "2026-09-30",
+        accessedAt: "2026-12-03"
+      }
+    ]
+  },
+  {
     id: "ritesh-agarwal-oyo",
     name: "Ritesh Agarwal",
     title: "Founder & Group CEO, OYO",
