@@ -35,6 +35,44 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "oyo-parent-prism-fast-tracks-ipo-rhp",
+    title: "OYO Parent PRISM Fast-Tracks IPO; Set to File RHP Next Week with Rs 3,350 Cr Fresh Issue",
+    date: "04-12-2026",
+    category: "Hospitality & Public Markets",
+    image: "/images/business-insights/oyo-parent-prism-ipo-rhp.jpg",
+    excerpt: "OYO parent PRISM is accelerating its public listing timeline and plans to file its RHP next week for an all-fresh Rs 3,350 crore IPO, backed by 50% FY26 revenue growth to Rs 9,358 crore.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "PRISM and OYO founder Ritesh Agarwal in front of SEBI headquarters with IPO magnifying glass",
+    imageCaption: "PRISM is accelerating its IPO to this quarter with a trimmed Rs 3,350 crore fresh issue and no offer for sale.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
+    sources: [
+      {
+        title: "Entrackr: OYO parent PRISM fast-tracks IPO, to file RHP next week",
+        url: "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
+        publishedAt: "2026-12-04",
+        accessedAt: "2026-12-04"
+      }
+    ],
+    content: `PRISM, the parent entity behind hospitality giant OYO, is fast-tracking its long-anticipated initial public offering (IPO) and could launch the public issue as early as next week, according to sources cited by Entrackr.
+
+Previously slated for the January–March 2027 quarter, the company is now moving to tap the public markets within the current quarter by filing its Red Herring Prospectus (RHP) next week.
+
+Significantly, the restructured IPO is expected to feature a fresh equity issue of up to Rs 3,350 crore—without any Offer for Sale (OFS) component from existing investors. This marks an almost 50% reduction from the Rs 6,650 crore fresh issue size initially proposed in PRISM’s Updated Draft Red Herring Prospectus (UDRHP) filed in June 2026.
+
+Sources indicate the accelerated schedule reflects robust institutional appetite from sovereign wealth funds, foreign institutional investors (FIIs), leading domestic mutual funds, and prominent family offices. PRISM originally submitted its IPO papers confidentially in December 2025 before securing formal clearance from the Securities and Exchange Board of India (SEBI) in June 2026, alongside a provision for up to Rs 1,330 crore in pre-IPO placement.
+
+Operating an expansive hospitality technology network across more than 35 countries, PRISM has served over 119 million unique customers since inception across hotel and vacation-home stays, with a substantial majority of bookings originating outside India.
+
+The listing push follows standout FY26 financial metrics:
+- Operating revenue surged 49.7% year-on-year to Rs 9,358 crore.
+- Operating EBITDA more than doubled to Rs 2,594 crore.
+- Profit after tax (PAT) jumped over fourfold to Rs 994 crore in FY26 from Rs 245 crore in FY25, bolstered in part by a deferred tax credit of Rs 678 crore.
+
+With streamlined capital requirements, zero promoter or investor sell-down via OFS, and surging operational profitability, PRISM is poised to anchor one of India’s most closely watched consumer tech listings.`,
+  },
+  {
     id: "simplismart-series-c-42-mn-peak-xv-valuation",
     title: "Simplismart Set to Raise 42 Mn USD Led by Peak XV at 243 Mn USD Valuation",
     date: "03-12-2026",

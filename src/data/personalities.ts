@@ -40,6 +40,55 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "sanjeev-bikhchandani-naukri",
+    name: "Sanjeev Bikhchandani",
+    title: "Founder & Executive Vice Chairman, Info Edge",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/sanjeev-bikhchandani-naukri.jpg",
+    born: "1963, New Delhi",
+    profession: "Tech Entrepreneur & Venture Investor",
+    knownFor: "Founding Info Edge in 1990 and launching Naukri.com in March 1997—building India's first listed internet company in 2006 and backing iconic startups like Zomato and Policybazaar.",
+    quote: "A marketplace creates value not merely by collecting thousands of listings, but by making every match relevant, timely, and actionable for both sides.",
+    story: `In the early 1990s, long before India’s internet ecosystem existed, Sanjeev Bikhchandani observed an everyday workplace ritual at GlaxoSmithKline (then HMM): whenever new issues of Business India arrived at the office, executives eagerly flipped straight to the back pages—scanning print job advertisements even when they were not actively looking to quit.
+
+An alumnus of St. Stephen’s College and IIM Ahmedabad, Bikhchandani recognized a massive, recurring information asymmetry. Job seekers hungered for transparent career visibility, while employers struggled to connect efficiently with qualified talent outside rigid newspaper classifieds.
+
+Leaving his comfortable corporate career in 1990, Bikhchandani set up Info Edge out of a modest servant's quarter in New Delhi, initially sustaining the venture through salary surveys and market research reports. When commercial internet arrived in India, he immediately grasped its structural power for classifieds.
+
+In March 1997, Info Edge launched Naukri.com from a small garage with minimal capital. Rather than simply hoarding raw job listings, Bikhchandani built a matching engine engineered around relevance and freshness—ensuring candidates could judge role fit clearly while employers received actionable applications instead of unstructured noise.
+
+Through sheer financial discipline, Naukri survived the 2000 dot-com crash intact while lavishly funded competitors collapsed. In November 2006, Info Edge made history by completing an initial public offering on Indian stock exchanges, becoming the country's first listed consumer internet enterprise.
+
+Over the following decades, Info Edge extended its classifieds mastery into adjacent life-milestone platforms—launching 99acres for real estate, Jeevansathi for matrimony, and Shiksha for education—while Bikhchandani emerged as one of India’s sharpest institutional investors, backing transformative early-stage ventures including Zomato and Policybazaar. Sanjeev Bikhchandani’s journey remains a foundational blueprint in Indian entrepreneurship: solve a genuine recurring need, prioritize sustainable economics, and compound trust over decades.`,
+    achievements: [
+      "Founded Info Edge in 1990 and launched Naukri.com in March 1997, revolutionizing Indian recruitment",
+      "Led Info Edge to become India’s first publicly listed consumer internet company in November 2006",
+      "Expanded Info Edge into multi-category digital leaders including 99acres, Jeevansathi, and Shiksha",
+      "Pioneered early institutional startup investing in India, backing Zomato, Policybazaar, and dozens of category-defining founders; awarded the Padma Shri in 2020"
+    ],
+    authorName: "Inspire India Talks",
+    addedAt: "2026-12-04",
+    imageAlt: "Sanjeev Bikhchandani beside career pathway of digital listings with headline Connecting Ambition",
+    imageCaption: "Sanjeev Bikhchandani turned classified job listings into India's first listed internet powerhouse with Naukri.com and Info Edge.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/sanjeev-bikhchandani-naukri",
+    sources: [
+      {
+        title: "Founderline: Sanjeev Bikhchandani - The Naukri Founder Story, Connecting Ambition",
+        url: "https://www.founderline.org/stories/sanjeev-bikhchandani-naukri",
+        publishedAt: "2026-09-29",
+        accessedAt: "2026-12-04"
+      },
+      {
+        title: "Info Edge: Milestones and Leadership Biography",
+        url: "https://www.infoedge.in/About/Milestones",
+        publishedAt: "2026-09-29",
+        accessedAt: "2026-12-04"
+      }
+    ]
+  },
+  {
     id: "deep-kalra-makemytrip",
     name: "Deep Kalra",
     title: "Founder & Chairman, MakeMyTrip",
