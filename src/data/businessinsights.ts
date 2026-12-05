@@ -35,6 +35,41 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "kedaara-capital-invests-in-mosaic-wellness",
+    title: "Kedaara Capital Acquires Secondary Stake in Profitable Mosaic Wellness as Revenue Crosses Rs 1,259 Cr",
+    date: "05-12-2026",
+    category: "D2C & HealthTech",
+    image: "/images/business-insights/kedaara-capital-mosaic-wellness.jpg",
+    excerpt: "Private equity giant Kedaara Capital invested in Mosaic Wellness via a secondary share purchase of under 10% from existing backers, as the profitable D2C health startup grew FY26 revenue 71% to Rs 1,259 crore.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Mosaic Wellness founders and leadership team standing in front of company logo",
+    imageCaption: "Kedaara Capital bought a secondary stake under 10% in Mosaic Wellness as the Man Matters and Be Bodywise parent projects Rs 1,700 crore in FY27 revenue.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/kedaara-capital-invests-in-mosaic-wellness-12867362",
+    sources: [
+      {
+        title: "Entrackr: Kedaara Capital invests in Mosaic Wellness",
+        url: "https://entrackr.com/news/kedaara-capital-invests-in-mosaic-wellness-12867362",
+        publishedAt: "2026-12-04",
+        accessedAt: "2026-12-05"
+      }
+    ],
+    content: `Private equity major Kedaara Capital has acquired an equity stake in Mosaic Wellness, the digital-first consumer health house behind flagship brands Man Matters, Be Bodywise, and Little Joys.
+
+Executed entirely through a secondary transaction, the deal involved Kedaara Capital purchasing shares from existing stakeholders without any primary capital infusion into the company. As part of the transaction, existing investors collectively divested less than 10% of their combined holdings and continue to retain over 90% ownership in the enterprise.
+
+The secondary liquidity event follows Mosaic Wellness’s Rs 200 crore primary fundraise in March 2026 led by 360 ONE Asset, which also facilitated a partial exit for early backer Spring Marketing Capital.
+
+Founded in 2020 by Revant Bhate and Dhyanesh Shah, Mosaic Wellness operates dedicated telehealth and wellness brands spanning men's health, women's personal wellness, and children's nutrition. Its institutional cap table includes Elevation Capital, Peak XV Partners, Z47, 360 ONE Asset, and Think Investments.
+
+Commenting on the partnership, Co-founder and CEO Revant Bhate noted that Mosaic Wellness sought a long-term partner experienced in building some of India’s largest consumer businesses as it enters its next scale phase. Kedaara Capital currently manages over 6 billion USD in assets across consumer, healthcare, financial services, and technology verticals.
+
+Underpinning institutional investor appetite is the company's standout financial trajectory:
+- Revenue from operations expanded 71% year-on-year to Rs 1,259 crore in FY26, up sharply from Rs 736 crore in FY25 and Rs 333 crore in FY24.
+- Having turned profitable during FY26, Mosaic Wellness sustained profitability into FY27 and expects annual revenues to surpass Rs 1,700 crore in FY27.`,
+  },
+  {
     id: "oyo-parent-prism-fast-tracks-ipo-rhp",
     title: "OYO Parent PRISM Fast-Tracks IPO; Set to File RHP Next Week with Rs 3,350 Cr Fresh Issue",
     date: "04-12-2026",

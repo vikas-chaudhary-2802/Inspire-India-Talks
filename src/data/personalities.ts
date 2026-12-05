@@ -40,6 +40,55 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "dinesh-agarwal-indiamart",
+    name: "Dinesh Agarwal",
+    title: "Founder & CEO, IndiaMART",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/dinesh-agarwal-indiamart.jpg",
+    born: "India",
+    profession: "Tech Entrepreneur & B2B Marketplace Pioneer",
+    knownFor: "Co-founding IndiaMART with Brijesh Agrawal after returning from the United States in 1995, transforming invisible small and medium Indian suppliers into a premier online B2B discovery marketplace.",
+    quote: "Visibility is an economic service in itself—the real challenge is turning an initial search into a relevant, actionable business conversation.",
+    story: `Across India’s bustling industrial towns and manufacturing hubs, thousands of capable small suppliers once remained virtually invisible outside their immediate local trading networks. Dinesh Agarwal built IndiaMART to break that geographic barrier.
+
+After studying engineering and working with HCL in the United States, Agarwal made a bold decision in 1995: leave behind his career overseas and return to India to pioneer an internet business when digital connectivity across the country was still in its infancy.
+
+Together with co-founder Brijesh Agrawal, he launched IndiaMART to put Indian exporters and manufacturers online, connecting them with buyers through organized digital storefronts and product catalogs. Over time, as domestic internet adoption surged, the founders recognized an even larger opportunity at home—pivoting IndiaMART into India’s premier domestic business-to-business (B2B) marketplace.
+
+Building B2B commerce taught Agarwal a crucial structural lesson that separates it from consumer retail: businesses do not just click "buy" on a commodity screen. Industrial purchases depend on technical specifications, bulk quantities, delivery timelines, and clear commercial negotiation. A mere directory listing can spark curiosity, but real marketplace value happens when supplier information is accurate, fresh, and leads to meaningful commercial conversations.
+
+By systematically refining supplier verification, structured requirement matching, and response workflows, IndiaMART transformed how Indian MSMEs discover buyers across every state and industrial category—weathering early dot-com headwinds to scale into a profitable public enterprise.
+
+Dinesh Agarwal’s journey highlights a powerful truth for marketplace builders: unlocking visibility for everyday small businesses creates enduring economic value when paired with the tools to turn enquiries into trusted trade.`,
+    achievements: [
+      "Co-founded IndiaMART with Brijesh Agrawal after returning to India from the United States in 1995",
+      "Built India’s leading online B2B marketplace, bringing millions of small and medium enterprises onto the digital economy",
+      "Successfully pivoted from export directories to domestic B2B discovery, turning MSME visibility into scalable recurring revenue",
+      "Steered IndiaMART through the dot-com downturn into an enduring, profitable publicly listed technology company"
+    ],
+    authorName: "Inspire India Talks",
+    addedAt: "2026-12-05",
+    imageAlt: "Dinesh Agarwal beside magnifying glass inspecting small business workshops with headline Making Business Visible",
+    imageCaption: "Dinesh Agarwal co-founded IndiaMART to make invisible Indian MSMEs discoverable across the nation's B2B trading network.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/dinesh-agarwal-indiamart",
+    sources: [
+      {
+        title: "Founderline: Dinesh Agarwal - The IndiaMART Founder Story, Making Business Visible",
+        url: "https://www.founderline.org/stories/dinesh-agarwal-indiamart",
+        publishedAt: "2026-09-27",
+        accessedAt: "2026-12-05"
+      },
+      {
+        title: "Dinesh Agarwal: Career and IndiaMART Origins",
+        url: "https://en.wikipedia.org/wiki/Dinesh_Agarwal",
+        publishedAt: "2026-09-27",
+        accessedAt: "2026-12-05"
+      }
+    ]
+  },
+  {
     id: "sanjeev-bikhchandani-naukri",
     name: "Sanjeev Bikhchandani",
     title: "Founder & Executive Vice Chairman, Info Edge",
