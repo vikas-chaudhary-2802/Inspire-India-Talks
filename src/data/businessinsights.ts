@@ -35,6 +35,40 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "swara-baby-products-trims-ipo-size-21-percent",
+    title: "Swara Baby Products Trims IPO Size by 21% to Rs 631.69 Cr After Weak Investor Response",
+    date: "07-12-2026",
+    category: "D2C & Public Markets",
+    image: "/images/business-insights/swara-baby-products-ipo.jpg",
+    excerpt: "FirstCry-backed hygiene manufacturer Swara Baby Products reduced its IPO size by 21% from Rs 800 crore to Rs 631.69 crore after ending its December bidding window at 66% subscription.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Swara Baby Products leadership with Swara IPO graphics and BSE backdrop",
+    imageCaption: "FirstCry-backed Swara Baby Products scaled down both its fresh issue and OFS components following muted institutional and retail demand.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/swara-baby-products-trims-ipo-size-by-21-after-weak-investor-response-12872797",
+    sources: [
+      {
+        title: "Entrackr: Swara Baby Products trims IPO size by 21% after weak investor response",
+        url: "https://entrackr.com/news/swara-baby-products-trims-ipo-size-by-21-after-weak-investor-response-12872797",
+        publishedAt: "2026-12-07",
+        accessedAt: "2026-12-07"
+      }
+    ],
+    content: `FirstCry-backed hygiene manufacturer Swara Baby Products has reduced the size of its initial public offering (IPO) by roughly 21% to Rs 631.69 crore after witnessing lukewarm investor appetite during its public subscription window.
+
+According to a regulatory filing submitted to the NSE on December 6 by its parent entity Brainbees Solutions, the offering closed Friday with bids for around 3.5 crore equity shares against 5.3 crore shares on offer—translating to an overall subscription of just 0.66 times (66%).
+
+Open for subscription between December 2 and December 4 within a price band of Rs 105 to Rs 111 per share, the IPO structure has now been trimmed across both components:
+- The fresh equity issue has been pared down from Rs 500 crore to Rs 450 crore, comprising 4.05 crore shares.
+- The Offer for Sale (OFS) component has been slashed from Rs 300 crore to Rs 181.69 crore, covering 1.64 crore shares.
+- Under the revised terms, selling shareholders Brainbees Solutions and promoter entity Anadya Bon Merchari LLP will divest shares worth Rs 90.84 crore each (with Brainbees lowering its planned sale from Rs 150 crore).
+
+This marks the second downward revision for Swara Baby’s listing plans: the company had originally proposed a Rs 1,000 crore IPO in its July SEBI draft prospectus before sizing it down to Rs 800 crore ahead of launch.
+
+Founded in 2018, Swara Baby Products is a major contract manufacturer of baby diapers, adult diapers, sanitary napkins, and panty liners for clients including FirstCry, Piramal Pharma, and Himalaya Wellness, alongside marketing its own in-house brands Cuddles and Shields. Despite muted primary market sentiment, the company posted resilient FY26 fundamentals, with operating revenue climbing 23.4% year-on-year to Rs 1,163.9 crore and net profit growing 18.5% to Rs 95.6 crore.`,
+  },
+  {
     id: "kedaara-capital-invests-in-mosaic-wellness",
     title: "Kedaara Capital Acquires Secondary Stake in Profitable Mosaic Wellness as Revenue Crosses Rs 1,259 Cr",
     date: "05-12-2026",

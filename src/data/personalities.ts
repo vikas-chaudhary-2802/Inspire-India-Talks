@@ -40,6 +40,53 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "radhakishan-damani-dmart",
+    name: "Radhakishan Damani",
+    title: "Founder, DMart (Avenue Supermarts)",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/radhakishan-damani-dmart.jpg",
+    born: "India",
+    profession: "Retail Entrepreneur & Value Investor",
+    knownFor: "Founding DMart in Powai in 2002 after an illustrious career in public markets investing, building India's most disciplined and profitable grocery and value retail chain around everyday low prices and operational consistency.",
+    quote: "For a repeat-purchase business, ordinary consistency on an ordinary day is the true product—not launch-day excitement.",
+    story: `While flashy retail concepts often chase headlines with aggressive expansion and short-lived discounts, Radhakishan Damani quietly built one of India’s most formidable consumer empires through sheer operational discipline.
+
+Before stepping into physical retail, Damani had already earned legendary status as a sharp, patient value investor in India’s equity markets. Watching consumer businesses closely from the outside taught him a timeless retail truth: grocery and household staples are governed by routine frequency, thin margins, and unglamorous execution.
+
+In 2002, Damani opened the very first DMart store in Mumbai’s Powai neighborhood under parent company Avenue Supermarts. Rather than spreading rapidly across dozens of cities before mastering store economics, he spent years refining every inch of the supermarket floor—focusing on fast-moving everyday essentials, disciplined assortment, rapid supplier payments, and owning store real estate where practical to keep fixed lease costs low.
+
+DMart’s core value proposition was engineered for repeated household confidence. Instead of flashy flash sales on one headline item while overcharging elsewhere, DMart aimed to deliver reliable everyday affordability across the entire monthly family basket. Behind the shelves sat relentless attention to replenishment cycles, aisle layout, quick billing queues, and minimal overhead waste.
+
+That patience paid off handsomely. When Avenue Supermarts went public in 2017, it became one of the most celebrated retail listings in Indian market history—turning a quiet, media-shy investor into a towering icon of brick-and-mortar discipline. Radhakishan Damani’s DMart journey proves that when a business serves routine everyday needs, keeping the core promise consistently on every single visit builds an unbeatable moat.`,
+    achievements: [
+      "Founded DMart in Powai, Mumbai in 2002, building India’s benchmark profitable value-retail supermarket chain",
+      "Transitioned from an iconic stock-market value investor into a visionary retail operator under Avenue Supermarts",
+      "Pioneered an everyday-low-cost, fast-inventory-turnover operating model centered on repeat household trust",
+      "Led Avenue Supermarts to a landmark 2017 IPO, establishing one of India's highest-valued retail enterprises"
+    ],
+    authorName: "Inspire India Talks",
+    addedAt: "2026-12-07",
+    imageAlt: "Radhakishan Damani beside green DMart supermarket aisles and shopping basket with headline The Discipline of Retail",
+    imageCaption: "Radhakishan Damani turned everyday value and relentless store discipline into India's benchmark supermarket giant, DMart.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/radhakishan-damani-dmart",
+    sources: [
+      {
+        title: "Founderline: Radhakishan Damani - The DMart Founder Story, The Discipline of Retail",
+        url: "https://www.founderline.org/stories/radhakishan-damani-dmart",
+        publishedAt: "2026-09-26",
+        accessedAt: "2026-12-07"
+      },
+      {
+        title: "DMart: Corporate History and Annual Reporting",
+        url: "https://www.dmartindia.com/about-us",
+        publishedAt: "2026-09-26",
+        accessedAt: "2026-12-07"
+      }
+    ]
+  },
+  {
     id: "dinesh-agarwal-indiamart",
     name: "Dinesh Agarwal",
     title: "Founder & CEO, IndiaMART",
