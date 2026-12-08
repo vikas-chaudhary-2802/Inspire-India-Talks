@@ -46,8 +46,6 @@ const FoundersStories = () => {
                     style={
                       leadStory.id === "shreeram-ravichandran-modulus-housing-2026"
                         ? { objectPosition: "center top" }
-                        : leadStory.id === "khushi-jain-acme-agencies"
-                        ? { objectPosition: "center 18%" }
                         : undefined
                     }
                   />

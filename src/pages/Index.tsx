@@ -90,8 +90,6 @@ const Index = () => {
                     style={
                       mainStory.id === "shreeram-ravichandran-modulus-housing-2026"
                         ? { objectPosition: "center top" }
-                        : mainStory.id === "khushi-jain-acme-agencies"
-                        ? { objectPosition: "center 18%" }
                         : undefined
                     }
                   />

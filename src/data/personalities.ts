@@ -74,6 +74,8 @@ The idea had been on her mind since January. She had even prepared a few things,
 
 It was a fitting date. Acme Agencies was founded in 1997 by her father, Sharad Jain, who built trusted names for household brands such as Brihans, Hipolin, Donear and Indore Sahakari Dugdh Sangh. Khushi grew up around that work, and around its values of patience and trust. Now, as CEO, she was ready to carry them into a new era of marketing.
 
+![Khushi Jain executive portrait|Khushi Jain, CEO of Acme Agencies — carrying forward a 1997 Indore marketing legacy into a new digital era.](/images/founder-stories/khushi-jain-arms-crossed.jpg)
+
 ## It started with ₹2,000
 
 Khushi has been working since 2019, her first year of college, when she earned her first ₹2,000. From sales internships at More Store and Central to freelance content writing and teaching English on Superprof, she said yes to almost every chance to learn.
@@ -143,7 +145,7 @@ Key: “You rarely have to give up on a dream. You just find a middle ground to 
     authorName: "Inspire India Talks",
     authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
     addedAt: "2026-12-08",
-    imageAlt: "Khushi Jain, CEO of Acme Agencies, in a tailored black blazer",
+    imageAlt: "Khushi Jain, CEO of Acme Agencies, editorial cover featuring The Business of Honesty (Est. 1997, Reborn 2025)",
     imageCaption: "Khushi Jain, CEO of Acme Agencies — bringing a 1997 Indore marketing legacy into a digital-first era.",
     imageCredit: "Acme Agencies",
   },
