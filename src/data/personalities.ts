@@ -4,6 +4,13 @@ export interface Personality extends EditorialImageMetadata {
   id: string;
   name: string;
   title: string;
+  headline?: string;
+  dek?: string;
+  partnershipLabel?: string;
+  partnershipDisclosure?: string;
+  atAGlance?: { label: string; value: string }[];
+  partnerLogo?: string;
+  partnerLinks?: { label: string; value: string; url: string }[];
   category: string;
   categorySlug: string;
   image: string;
@@ -39,6 +46,107 @@ export const categories: Category[] = [
 ];
 
 export const personalities: Personality[] = [
+  {
+    id: "khushi-jain-acme-agencies",
+    name: "Khushi Jain",
+    title: "CEO, Acme Agencies",
+    headline: "The Father's Day Decision: How Khushi Jain Brought a 1997 Legacy Back to Life",
+    dek: "Her father built Acme Agencies in Indore long before social media existed. Twenty-eight years later, Khushi Jain relaunched it as a modern marketing and strategy studio, one that listens first, stays honest and treats every client's brand as its own.",
+    partnershipLabel: "Partnership Feature",
+    partnershipDisclosure: "This is a partnership feature published by Inspire India Talks.",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/khushi-jain-acme-agencies.jpg",
+    born: "Indore, Madhya Pradesh",
+    profession: "CEO & Marketing Strategist, Acme Agencies",
+    knownFor: "Relaunching her father Sharad Jain's 1997 agency Acme Agencies in June 2025 into a modern marketing and strategy studio serving 18 active brand partners across India, the USA, and the UAE.",
+    quote: "We'd rather lose a sale than sell a brand something it doesn't need. Honest work brings its own growth: trust, credibility, referrals and, yes, the money too.",
+    atAGlance: [
+      { label: "Founder", value: "Khushi Jain, CEO, Acme Agencies" },
+      { label: "Based In", value: "Indore, Madhya Pradesh" },
+      { label: "The Legacy", value: "Founded by Sharad Jain in 1997; relaunched by Khushi in June 2025" },
+      { label: "What Acme Does", value: "Marketing and strategy studio: branding, social media, SEO, performance marketing, content and e-commerce growth" },
+      { label: "Today", value: "18 active brand partners across India, the USA and the UAE, and a team of six" }
+    ],
+    story: `On Father's Day in June 2025, Khushi Jain came home from a family dinner, and something just clicked.
+
+The idea had been on her mind since January. She had even prepared a few things, but had never quite found the right moment, or the courage, to take the leap. That night, almost on a whim, she created Acme's pages and officially brought the agency back to life.
+
+It was a fitting date. Acme Agencies was founded in 1997 by her father, Sharad Jain, who built trusted names for household brands such as Brihans, Hipolin, Donear and Indore Sahakari Dugdh Sangh. Khushi grew up around that work, and around its values of patience and trust. Now, as CEO, she was ready to carry them into a new era of marketing.
+
+## It started with ₹2,000
+
+Khushi has been working since 2019, her first year of college, when she earned her first ₹2,000. From sales internships at More Store and Central to freelance content writing and teaching English on Superprof, she said yes to almost every chance to learn.
+
+Her first big leap came at Riansh Corporate, where she joined as an intern and was promoted to Team Manager, leading a team of 10. She went on to write EIC reports for nine companies at Strategic Execution Consultants, learned the full product lifecycle in vivo's product management team, led marketing as Marketing Manager at Rainvas, and rose to Associate Director, Operations and Client Relations, at UrbanTap.io, later working in its Founder's Office. Along the way, she completed a BBA in Retail Management at Symbiosis University of Applied Sciences and an MBA in Marketing at Avantika University.
+
+![Khushi Jain outdoors portrait|Khushi Jain. Her mentors' advice still guides her: “Work will happen, but live your life too.”](/images/founder-stories/khushi-jain-outdoor.jpg)
+
+What shaped her most, though, were her mentors. They pushed her beyond what she thought she could do, yet they genuinely cared. Whenever she felt burnt out, they would tell her: “Go for it. Work will happen, but live your life too.” That balance of ambition and care would later become the heart of how she runs her own company.
+
+## Clarity, not more content
+
+By the time Khushi stepped in, marketing had changed completely. Many brands were busy posting, boosting and guessing: lots of activity, very little direction. They didn't need more content; they needed clarity. She also saw agencies selling fixed packages and extra services whether a brand needed them or not.
+
+Her answer was simple: bring Acme's old values together with modern, digital-first marketing. Treat every client's brand as if it were her own, recommend only what truly fits, and measure success by real business growth, not just posts and likes.
+
+The early months weren't easy. Khushi was still working full-time at UrbanTap.io, so she ran her job and Acme side by side, learning to make every hour count. Instead of rushing for clients, she spent that time shaping the agency's services. She began selling in November 2025, signed Acme's first client in December, and from there, one happy client began recommending Acme to the next.
+
+## Why clients stay
+
+Acme listens before it pitches. It never sells a service a brand doesn't need. And its clients don't go through layers of account managers: when they call or message, Khushi is there, whether it's a quick question, a new idea or a last-minute fix before a launch. She often shares ideas well beyond the agreed scope, because she believes a client should grow from every side.
+
+She is just as clear about originality. AI can help polish an idea, she says, but the stories that truly connect come from real creativity and understanding.
+
+Today Acme offers personal branding, social media management, SEO, performance marketing, content creation and e-commerce growth, for brands in footwear, fashion, jewellery, skincare, Ayurveda, healthcare, luxury lighting, steel construction, sustainable food, travel and the arts. Its partners include Trishula India (EATmee), Bake Cosmetics, Setu Ayurveda, Ayursh Ayurveda, Kiraa Ateliers, Amaita Jewels, CoreBuilt Steel and creator Tanya Dosaj. More than 10 of its clients have crossed 500K organic views on social media, and one lead-generation campaign brought in leads at ₹169 each.
+
+## The season that taught the most
+
+Acme's biggest test came in its first big Diwali season. Almost every client wanted a strong festive campaign, and the Black Friday rush followed right after. The team couldn't find the right extra hands in time, so everyone stretched to deliver. Some days, Khushi couldn't even sit down for a proper meal.
+
+Most campaigns went live and did well. But one client's campaign didn't go as it should have, and Acme lost that client, a moment Khushi says still stays with her. It taught the team that ideas are only half the job and execution is the rest, and that giving clients 200% shouldn't mean giving up 100% of yourself. Acme now plans festive campaigns well in advance, builds its team before the busy season, and takes on only what it can execute brilliantly.
+
+## A leader who protects family time
+
+Khushi leads the way her mentors led her. She pushes people to grow, but genuinely cares about them. Her team of six, all in their twenties, works side by side, discusses ideas openly and learns something new almost every day, from each other, from clients, and even from YouTube and Instagram.
+
+Instead of big, intimidating targets, Acme sets small, achievable ones. Every time the team hits one, everyone celebrates, and bonuses come without anyone having to ask.
+
+She is equally firm about personal time. Festive seasons, she says, are meant for family, yet marketers rarely get them off. At Acme, the team plans ahead so that everyone gets the family time they deserve, without compromising on the work.
+
+![Khushi Jain executive portrait|Khushi Jain, CEO of Acme Agencies, leading a young studio built on clear milestones and people-first values.](/images/founder-stories/khushi-jain-blazer.jpg)
+
+## A researcher, too
+
+Alongside the agency, Khushi is building the foundation for her PhD. She has co-authored two book chapters: “The Future of Indian Wear: AI and Consumer Behaviour”, published by Excel Media Publishers, and “Advancing Sustainable Agriculture through Artificial Intelligence”, in a Scopus-indexed Bentham Science publication.
+
+## What comes next
+
+Khushi wants Acme to become the go-to growth partner for founder-led brands in India and beyond, and she is getting there the way she runs her team, with small, achievable targets: from 18 clients to 50+, from a team of 6 to 12, and from 3 countries to 5+. After that, Acme plans to expand offline alongside its digital work, without losing what defines it.
+
+Her advice to young founders, especially women, is just as down to earth. Keep learning, and don't think of anything as failure. Don't let imperfect English, or any one language, define your ability. And don't believe you must choose between a business and a family. “You can do both, side by side,” she says. “Don't let the idea of handling a family stop you.”
+
+Key: “You rarely have to give up on a dream. You just find a middle ground to make your dream come true.” — Khushi Jain`,
+    achievements: [
+      "Relaunched her father Sharad Jain's 1997 agency Acme Agencies in June 2025 into a modern marketing and strategy studio",
+      "Scaled Acme Agencies to 18 active brand partners across India, the USA, and the UAE with a dedicated team of six",
+      "Delivered 500K+ organic views for more than 10 brand partners alongside high-efficiency lead generation campaigns",
+      "Co-authored two academic book chapters on AI and consumer behaviour and sustainable agriculture while preparing for her PhD"
+    ],
+    partnerLogo: "/images/founder-stories/acme-agencies-logo.jpg",
+    partnerLinks: [
+      { label: "Website", value: "acme-agencies.vercel.app", url: "https://acme-agencies.vercel.app" },
+      { label: "Acme Agencies LinkedIn", value: "linkedin.com/company/acme-agencies", url: "https://www.linkedin.com/company/acme-agencies" },
+      { label: "Instagram", value: "@acme.agencies", url: "https://www.instagram.com/acme.agencies/" },
+      { label: "Khushi Jain LinkedIn", value: "linkedin.com/in/khushi-jain21", url: "https://www.linkedin.com/in/khushi-jain21" }
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-08",
+    imageAlt: "Khushi Jain, CEO of Acme Agencies, in a tailored black blazer",
+    imageCaption: "Khushi Jain, CEO of Acme Agencies — bringing a 1997 Indore marketing legacy into a digital-first era.",
+    imageCredit: "Acme Agencies",
+  },
   {
     id: "radhakishan-damani-dmart",
     name: "Radhakishan Damani",

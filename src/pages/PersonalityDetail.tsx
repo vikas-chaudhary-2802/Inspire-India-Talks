@@ -87,16 +87,16 @@ const PersonalityDetail = () => {
   return (
     <Layout>
       <Helmet>
-        <title>{person.name} — Inspire India Talks</title>
-        <meta name="description" content={person.story.substring(0, 160) + "..."} />
+        <title>{person.headline || person.name} — Inspire India Talks</title>
+        <meta name="description" content={person.dek || person.story.substring(0, 160) + "..."} />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={`https://inspireindiatalks.com/personality/${person.id}`} />
-        <meta property="og:title" content={`${person.name} — Inspire India Talks`} />
-        <meta property="og:description" content={`${person.title}. ${person.knownFor}`} />
+        <meta property="og:title" content={`${person.headline || person.name} — Inspire India Talks`} />
+        <meta property="og:description" content={person.dek || `${person.title}. ${person.knownFor}`} />
         <meta property="og:image" content={`https://inspireindiatalks.com${person.image}`} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content={`https://inspireindiatalks.com/personality/${person.id}`} />
-        <meta name="twitter:title" content={`${person.name} — Inspire India Talks`} />
+        <meta name="twitter:title" content={`${person.headline || person.name} — Inspire India Talks`} />
         <meta name="twitter:description" content={person.quote} />
         <meta name="twitter:image" content={`https://inspireindiatalks.com${person.image}`} />
       </Helmet>
@@ -106,15 +106,22 @@ const PersonalityDetail = () => {
           {/* ===== Main article column ===== */}
           <article className="lg:col-span-8">
             {/* Breadcrumb / section tag */}
-            <div className="flex items-center gap-2 text-sm mb-5">
-              <Link to="/founders-talk" className="text-primary font-bold hover:underline">
-                Founders Stories
-              </Link>
-              {person.category && (
-                <>
-                  <span className="text-border">/</span>
-                  <span className="text-muted-foreground">{person.category}</span>
-                </>
+            <div className="flex flex-wrap items-center justify-between gap-2 text-sm mb-5">
+              <div className="flex items-center gap-2">
+                <Link to="/founders-talk" className="text-primary font-bold hover:underline">
+                  Founders Stories
+                </Link>
+                {person.category && (
+                  <>
+                    <span className="text-border">/</span>
+                    <span className="text-muted-foreground">{person.category}</span>
+                  </>
+                )}
+              </div>
+              {person.partnershipLabel && (
+                <span className="font-mono text-[10px] uppercase tracking-[0.2em] px-2.5 py-1 border border-primary/40 text-primary bg-primary/5 font-semibold">
+                  {person.partnershipLabel}
+                </span>
               )}
             </div>
 
@@ -125,13 +132,13 @@ const PersonalityDetail = () => {
               transition={{ duration: 0.4 }}
               className="font-serif text-3xl md:text-[2.5rem] font-extrabold leading-[1.15] tracking-tight text-foreground"
             >
-              {person.name}
+              {person.headline || person.name}
             </motion.h1>
 
             {/* Dek / standfirst */}
-            {person.knownFor && (
+            {(person.dek || person.knownFor) && (
               <p className="mt-4 text-lg md:text-xl text-muted-foreground leading-relaxed font-serif italic">
-                {person.title}. {person.knownFor}
+                {person.dek || `${person.title}. ${person.knownFor}`}
               </p>
             )}
 
@@ -194,8 +201,26 @@ const PersonalityDetail = () => {
               </figcaption>
             </figure>
 
-            {/* Fact box — Born / Profession / Known For */}
-            {facts.length > 0 && (
+            {/* Fact box — At a Glance or Born / Profession / Known For */}
+            {person.atAGlance && person.atAGlance.length > 0 ? (
+              <div className="mt-8 border border-border bg-secondary/30 p-6 md:p-7 rounded-xl">
+                <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-primary font-bold mb-4">
+                  At a Glance
+                </p>
+                <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
+                  {person.atAGlance.map(({ label, value }) => (
+                    <div key={label} className={label === "What Acme Does" || label === "Today" ? "sm:col-span-2" : ""}>
+                      <dt className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground mb-1">
+                        {label}
+                      </dt>
+                      <dd className="font-serif text-sm md:text-base text-foreground leading-snug">
+                        {value}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            ) : facts.length > 0 ? (
               <div className={`mt-8 border-t border-b border-border grid grid-cols-1 ${facts.length === 3 ? "sm:grid-cols-3" : facts.length === 2 ? "sm:grid-cols-2" : ""} divide-y sm:divide-y-0 sm:divide-x divide-border`}>
                 {facts.map(({ label, value }) => (
                   <div key={label} className="py-5 sm:px-6 first:sm:pl-0">
@@ -204,18 +229,40 @@ const PersonalityDetail = () => {
                   </div>
                 ))}
               </div>
-            )}
+            ) : null}
 
             {/* Body */}
             <div className="mt-10">
               {paragraphs.map((para, idx) => {
-                const isHighlight = para.trim().startsWith("Key:") || para.trim().startsWith("Crucially:");
+                const trimmed = para.trim();
+                const isHighlight = trimmed.startsWith("Key:") || trimmed.startsWith("Crucially:");
+                const isHeading = trimmed.startsWith("## ");
+                const imgMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
 
                 return (
                   <Fragment key={idx}>
-                    {isHighlight ? (
+                    {isHeading ? (
+                      <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mt-10 mb-4 tracking-tight">
+                        {trimmed.slice(3).trim()}
+                      </h2>
+                    ) : imgMatch ? (
+                      <figure className="my-8">
+                        <div className="relative mx-auto w-full max-w-2xl overflow-hidden rounded-xl border border-border bg-muted shadow-sm">
+                          <img
+                            src={imgMatch[2].trim()}
+                            alt={(imgMatch[1].split("|")[0] || person.name).trim()}
+                            className="mx-auto block max-h-[640px] w-full object-contain"
+                          />
+                        </div>
+                        {imgMatch[1].includes("|") && (
+                          <figcaption className="mt-2.5 text-xs md:text-sm text-muted-foreground border-l-2 border-primary pl-3 max-w-2xl mx-auto italic">
+                            {imgMatch[1].split("|").slice(1).join("|").trim()}
+                          </figcaption>
+                        )}
+                      </figure>
+                    ) : isHighlight ? (
                       <blockquote className="my-10 border-l-4 border-primary bg-secondary/40 py-6 px-6 md:px-8 font-serif text-xl md:text-2xl italic font-medium text-foreground leading-relaxed">
-                        {renderRichText(para.replace(/^(Key:|Crucially:)\s*/, ""))}
+                        {renderRichText(trimmed.replace(/^(Key:|Crucially:)\s*/, ""))}
                       </blockquote>
                     ) : (
                       <motion.p
@@ -239,13 +286,56 @@ const PersonalityDetail = () => {
                           “{person.quote}”
                         </blockquote>
                         <figcaption className="mt-4 text-primary text-xs uppercase tracking-[0.2em] font-bold">
-                          {person.name}
+                          {person.name} — {person.title}
                         </figcaption>
                       </figure>
                     )}
                   </Fragment>
                 );
               })}
+
+              {(person.partnerLinks?.length || person.partnerLogo) && (
+                <section className="mt-10 rounded-xl border border-border bg-secondary/25 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-6">
+                  {person.partnerLogo && (
+                    <img
+                      src={person.partnerLogo}
+                      alt={`${person.title} logo`}
+                      className="h-24 w-24 shrink-0 rounded-lg border border-border object-cover shadow-sm"
+                    />
+                  )}
+                  <div className="min-w-0 flex-1">
+                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-primary font-bold mb-1">
+                      Featured Studio
+                    </p>
+                    <h2 className="font-serif text-xl font-bold text-foreground mb-3">
+                      {person.title.includes(",") ? person.title.split(",").slice(1).join(",").trim() : person.title}
+                    </h2>
+                    {person.partnerLinks && (
+                      <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+                        {person.partnerLinks.map((link) => (
+                          <li key={link.url} className="truncate">
+                            <span className="text-muted-foreground mr-1.5">{link.label}:</span>
+                            <a
+                              href={link.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-primary font-medium underline underline-offset-2 hover:no-underline"
+                            >
+                              {link.value}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                </section>
+              )}
+
+              {person.partnershipDisclosure && (
+                <p className="mt-6 text-xs uppercase tracking-[0.12em] text-muted-foreground border-l-2 border-primary/60 pl-3 py-0.5">
+                  {person.partnershipDisclosure}
+                </p>
+              )}
 
               <ArticleSources sources={person.sources} />
 

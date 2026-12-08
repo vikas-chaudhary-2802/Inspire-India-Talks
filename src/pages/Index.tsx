@@ -80,14 +80,20 @@ const Index = () => {
               </div>
               <Link to={`/personality/${mainStory.id}`} className="group block">
                 <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-black text-foreground leading-[1.1] text-balance mb-6 group-hover:text-primary transition-colors">
-                  {mainStory.name.replace(/\s+([A-Z]\.?)$/, '\u00a0$1')} {mainStory.title.toLowerCase().includes('founder') ? '' : '— ' + mainStory.title}
+                  {mainStory.headline || `${mainStory.name.replace(/\s+([A-Z]\.?)$/, '\u00a0$1')} ${mainStory.title.toLowerCase().includes('founder') ? '' : '— ' + mainStory.title}`}
                 </h2>
                 <div className="aspect-[16/9] mb-6 overflow-hidden bg-muted">
                   <img
                     src={mainStory.image}
                     alt={mainStory.name}
                     className="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-700"
-                    style={mainStory.id === "shreeram-ravichandran-modulus-housing-2026" ? { objectPosition: "center top" } : undefined}
+                    style={
+                      mainStory.id === "shreeram-ravichandran-modulus-housing-2026"
+                        ? { objectPosition: "center top" }
+                        : mainStory.id === "khushi-jain-acme-agencies"
+                        ? { objectPosition: "center 18%" }
+                        : undefined
+                    }
                   />
                 </div>
                 <p className="text-xl md:text-2xl text-foreground/80 font-serif leading-relaxed mb-4">

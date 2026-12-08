@@ -43,19 +43,27 @@ const FoundersStories = () => {
                     src={leadStory.image}
                     alt={leadStory.name}
                     className="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700"
-                    style={leadStory.id === "shreeram-ravichandran-modulus-housing-2026" ? { objectPosition: "center top" } : undefined}
+                    style={
+                      leadStory.id === "shreeram-ravichandran-modulus-housing-2026"
+                        ? { objectPosition: "center top" }
+                        : leadStory.id === "khushi-jain-acme-agencies"
+                        ? { objectPosition: "center 18%" }
+                        : undefined
+                    }
                   />
                 </Link>
               </div>
             </div>
             <div className="lg:col-span-5 flex flex-col justify-center">
-              <span className="text-primary text-[10px] font-bold uppercase tracking-widest mb-3">Feature</span>
+              <span className="text-primary text-[10px] font-bold uppercase tracking-widest mb-3">
+                {leadStory.partnershipLabel || "Feature"}
+              </span>
               <Link to={`/personality/${leadStory.id}`} className="group">
                 <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-black text-foreground leading-[1.1] text-balance mb-6 group-hover:text-primary transition-colors">
-                  {leadStory.name.replace(/\s+([A-Z]\.?)$/, '\u00a0$1')}
+                  {leadStory.headline || leadStory.name.replace(/\s+([A-Z]\.?)$/, '\u00a0$1')}
                 </h2>
                 <p className="text-xl text-foreground/80 font-serif leading-relaxed mb-6">
-                  {leadStory.title}{leadStory.knownFor && `. ${leadStory.knownFor}`}
+                  {leadStory.dek || `${leadStory.title}${leadStory.knownFor ? `. ${leadStory.knownFor}` : ""}`}
                 </p>
                 <div className="flex items-center gap-2 text-[11px] uppercase tracking-wider text-muted-foreground font-medium">
                   <span>By Editorial Desk</span>
