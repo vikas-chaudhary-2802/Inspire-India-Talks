@@ -47,6 +47,56 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "kiran-mazumdar-shaw-biocon",
+    name: "Kiran Mazumdar-Shaw",
+    title: "Founder & Executive Chairperson, Biocon",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/kiran-mazumdar-shaw-biocon.jpg",
+    born: "1953, Bangalore",
+    profession: "Biotechnology Entrepreneur & Business Leader",
+    knownFor: "Founding Biocon India in 1978 in a rented garage with Rs 10,000, scaling from industrial enzyme extraction into a global biopharmaceutical powerhouse pioneering affordable biosimilars.",
+    quote: "In a science-led venture, repeatability and evidence are what turn a promising laboratory result into an enduring enterprise.",
+    story: `Kiran Mazumdar-Shaw’s path to building one of Asia’s foremost biotechnology powerhouses began in an unexpected arena: fermentation science and brewing. Raised in Bangalore, she graduated in zoology before earning her postgraduate qualification in malting and brewing from Ballarat College in Australia—making her one of the rare women trained as a master brewer at the time.
+
+Returning to India, however, she encountered widespread reluctance from established breweries to hire a woman into technical operations. Rather than abandoning her scientific training, she turned that rejection into the catalyst for entrepreneurship.
+
+In 1978, at age 25, Mazumdar-Shaw started Biocon India out of a rented garage in Bangalore with Rs 10,000 in initial capital. The venture began by extracting industrial enzymes—such as papain from papaya—for export, navigating banks hesitant to lend to a young woman founder and a domestic market where biotechnology was virtually unknown.
+
+What distinguished Biocon was its obsessive focus on building repeatable scientific and manufacturing capabilities. Unlike software, a science-led business cannot survive on pitch decks alone; every promising laboratory finding has to be reproduced reliably at scale with trained specialists, rigorous quality documentation, and compliant production facilities.
+
+Over the following decades, Mazumdar-Shaw leveraged Biocon’s fermentation mastery to make a monumental leap from industrial enzymes into biopharmaceuticals. Under her steady leadership, Biocon developed affordable biosimilar insulins and life-saving oncology drugs for global emerging markets, debuting on Indian stock exchanges in 2004 as the country’s first listed biotechnology company.
+
+Beyond Biocon’s commercial scale, she founded the Mazumdar Shaw Medical Center to expand access to advanced cancer care and received both the Padma Shri and Padma Bhushan. Kiran Mazumdar-Shaw’s journey stands as an enduring blueprint for deep-tech builders: anchor ambition in repeatable scientific evidence, build real institutional capabilities step by step, and let execution dismantle every barrier.`,
+    achievements: [
+      "Founded Biocon India in 1978 with Rs 10,000 in a rented garage, pioneering India's biotechnology industry",
+      "Led Biocon through a landmark 2004 IPO, becoming India’s first publicly listed biotech company",
+      "Expanded global access to affordable biosimilar insulins and oncology biologics across emerging markets",
+      "Awarded the Padma Shri and Padma Bhushan and established the Mazumdar Shaw Medical Center for accessible cancer treatment"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-09",
+    imageAlt: "Kiran Mazumdar-Shaw beside laboratory flasks, microscope, and molecular graphics with headline Building with Science",
+    imageCaption: "Kiran Mazumdar-Shaw transformed a garage enzyme startup in 1978 into a global biopharmaceutical leader at Biocon.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/kiran-mazumdar-shaw-biocon",
+    sources: [
+      {
+        title: "Founderline: Kiran Mazumdar-Shaw - The Biocon Founder Story, Building with Science",
+        url: "https://www.founderline.org/stories/kiran-mazumdar-shaw-biocon",
+        publishedAt: "2026-09-24",
+        accessedAt: "2026-12-09"
+      },
+      {
+        title: "Biocon: Company Origins and Legacy",
+        url: "https://www.biocon.com/about-us/our-legacy/",
+        publishedAt: "2026-09-24",
+        accessedAt: "2026-12-09"
+      }
+    ]
+  },
+  {
     id: "khushi-jain-acme-agencies",
     name: "Khushi Jain",
     title: "CEO, Acme Agencies",
@@ -3174,24 +3224,6 @@ For aspiring entrepreneurs and leaders, his life offers timeless lessons: pursue
     authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
     addedAt: "2026-06-17",
   },
-
-  {
-  id: "kiran-mazumdar-shaw",
-  name: "Kiran Mazumdar Shaw",
-  title: "Founder & Executive Chairperson, Biocon Limited",
-  category: "Entrepreneurs & Founders",
-  categorySlug: "entrepreneurs",
-  image: "/images/founder-stories/kiran-mazumdar-shaw.jpeg",
-  born: "1953, Bangalore",
-  profession: "Entrepreneur & Biotechnologist",
-  knownFor: "Building Biocon into one of Asia's leading biopharmaceutical companies",
-  quote: "As you become more successful, the gender barrier disappears. The credibility challenges you have during your growing up years start disappearing when you start demonstrating success.",
-  story: "Kiran Mazumdar Shaw is one of India's most remarkable entrepreneurs — a woman who defied convention, confronted scepticism, and built a world-class biotechnology empire from the ground up. As the founder and Executive Chairperson of Biocon Limited, she transformed a small enzyme manufacturing startup into one of Asia's leading biopharmaceutical companies, rewriting the rules of Indian industry along the way.\n\n**Early Life and an Unlikely Beginning**\n\nBorn in Bangalore in 1953, Kiran Mazumdar Shaw grew up with an interest in science nurtured by her father, the head brewmaster at United Breweries. She pursued a degree in Zoology from Bangalore University, followed by a postgraduate qualification in Malting and Brewing from Ballarat College in Melbourne, Australia — making her one of the few women to qualify as a master brewer.\n\nHowever, despite her credentials, she struggled to find employment in the brewing industry, which remained largely unwilling to hire women in technical roles. This rejection, frustrating as it was, proved to be a turning point.\n\n**Building Biocon**\n\nIn 1978, at the age of 25, Kiran Mazumdar Shaw co-founded Biocon India in a rented garage with just ₹10,000 in seed capital. The company began by extracting enzymes from papaya for export to the Irish firm Biocon Biochemicals. The early years were far from easy — banks refused loans, vendors were reluctant to work with a young woman entrepreneur, and the concept of biotechnology was barely understood in India at the time.\n\nUndeterred, she persisted. Over the decades, Biocon expanded its portfolio into biopharmaceuticals, developing affordable biosimilar versions of insulin and cancer-fighting drugs that are today accessible to patients across emerging markets. In 2004, Biocon became the first Indian biotechnology company to list on the Indian stock exchanges, marking a watershed moment for the sector.\n\n**Recognition and Legacy**\n\nKiran Mazumdar Shaw's contributions have earned her widespread recognition. She has been featured on Forbes' list of the World's 100 Most Powerful Women multiple times and has received India's highest civilian honours, including the Padma Shri and the Padma Bhushan. She is also a vocal advocate for affordable healthcare, believing that life-saving medicines must not remain the privilege of the wealthy.\n\nBeyond business, she has invested significantly in cancer care through the Mazumdar Shaw Medical Center in Bangalore, making advanced oncology treatment accessible to patients from all economic backgrounds.\n\n**A Lasting Inspiration**\n\nKiran Mazumdar Shaw's story is not merely one of entrepreneurial success — it is a testament to resilience, vision, and the transformative power of believing in an idea when few others do. She turned rejection into resolve, and a garage startup into a global enterprise, proving that innovation has no gender, and that determination, above all, is the most powerful currency in business.",
-  achievements: ["Co-founded Biocon India in 1978 with ₹10,000 in a rented garage", "Developed affordable biosimilar insulin and cancer drugs for emerging markets", "Received the Padma Shri and Padma Bhushan", "Featured multiple times on Forbes' World's 100 Most Powerful Women", "Established the Mazumdar Shaw Medical Center for accessible cancer care"],
-  authorName: "Siya Aswal",
-  authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
-  addedAt: "2026-06-19",
-},
   {
     id: "vijay-shekhar-sharma",
     name: "Vijay Shekhar Sharma",

@@ -35,6 +35,41 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "p-tal-extends-pre-series-a-at-75-valuation-premium",
+    title: "P-TAL Raises Rs 15.78 Cr in Extended Pre-Series A at 75% Valuation Jump to Rs 210 Cr",
+    date: "09-12-2026",
+    category: "D2C & Consumer",
+    image: "/images/business-insights/p-tal-pre-series-a-extension.jpg",
+    excerpt: "Handcrafted cookware and home decor brand P-TAL raised Rs 15.78 crore led by Rainmatter, Venture Catalysts, and Zeropearl, marking a 75% jump in valuation to Rs 210 crore as FY26 revenue grew 40%.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "P-TAL founders Aditya Agrawal, Kirti Goel, and Gaurav Garg with brass cookware and funding illustration",
+    imageCaption: "D2C cookware brand P-TAL secured Rs 15.78 crore led by Rainmatter at a Rs 210 crore valuation following 40% FY26 revenue growth.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: P-TAL extends its pre-Series A at 75% valuation premium",
+        url: "https://entrackr.com/exclusive/exclusive-p-tal-extends-its-pre-series-a-at-75-valuation-premium-12880723",
+        publishedAt: "2026-12-09",
+        accessedAt: "2026-12-09"
+      }
+    ],
+    content: `Handcrafted kitchenware and home decor brand P-TAL has raised Rs 15.78 crore in an extended pre-Series A funding round led by existing backer Rainmatter, alongside continued participation from Venture Catalysts, Zeropearl, Connecticut Innovations, and other investors.
+
+According to regulatory filings reviewed by Entrackr, the company allotted 52,049 compulsorily convertible preference shares (CCPS) at an issue price of Rs 3,031 apiece. Rainmatter spearheaded the tranche with Rs 5 crore, followed by Venture Catalysts at Rs 3.55 crore and Zeropearl at Rs 2.91 crore. Connecticut Innovations and Kiran Vyapar contributed Rs 95 lakh each, while Tarusa Capital, Touchstone Venture LLP, Kronos Venture, Somdutta Singh, Mohit Gadam, and Sankaranarayanan Sangameswaran accounted for the remaining Rs 2.74 crore.
+
+Based on Entrackr estimates, the fresh round assigns P-TAL a post-money valuation of Rs 210 crore—a 75% premium over its previous valuation of roughly Rs 120 crore when it raised 3 million USD in September 2025.
+
+Founded in 2019 by Aditya Agrawal, Kirti Goel, and Gaurav Garg, P-TAL (Punjab Thathera Art Legacy) revives traditional Indian metalcraft by selling handcrafted copper, brass, and kansa cookware, drinkware, and decor. The brand also gained national prominence on Season 3 of Shark Tank India, securing a Rs 1 crore all-five-shark deal from Aman Gupta, Anupam Mittal, Amit Jain, Namita Thapar, and Vineeta Singh.
+
+Post-allotment cap table snapshot:
+- Rainmatter remains the largest external shareholder with an 8.83% stake, followed by Venture Catalysts (4.49%) and Anicut Capital (3.94%).
+- Connecticut Innovations holds 3.70%, while Titan Capital co-founders Kunal Bahl and Rohit Bansal own 2.54% each, and Zeropearl holds 2.16%.
+
+On the financial front, P-TAL’s operating revenue climbed 40% year-on-year to Rs 29.86 crore in FY26 from Rs 21.36 crore in FY25, though net losses widened over 3.3X to Rs 9.4 crore from Rs 2.78 crore as the brand invested in scaling distribution and operations.`,
+  },
+  {
     id: "swara-baby-products-trims-ipo-size-21-percent",
     title: "Swara Baby Products Trims IPO Size by 21% to Rs 631.69 Cr After Weak Investor Response",
     date: "07-12-2026",
