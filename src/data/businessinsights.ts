@@ -35,6 +35,42 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "flipkart-invests-in-ninjacart-at-700-mn-valuation",
+    title: "Flipkart Set to Invest Rs 57.28 Cr in Ninjacart at Flat 700 Mn USD Valuation",
+    date: "10-12-2026",
+    category: "AgriTech & Supply Chain",
+    image: "/images/business-insights/flipkart-ninjacart-investment.jpg",
+    excerpt: "Fresh produce supply chain platform Ninjacart is set to raise Rs 57.28 crore (6 million USD) from Flipkart India in an ongoing Series D round, valuing the firm at around Rs 6,485 crore (700 million USD).",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Ninjacart logo with fresh vegetables, farm, logistics truck, and investment sack",
+    imageCaption: "B2B agritech platform Ninjacart is raising Rs 57.28 crore from Flipkart India as it targets EBITDA profitability and a two-year IPO timeline.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: Flipkart set to invest in Ninjacart at 700 Mn USD valuation",
+        url: "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241",
+        publishedAt: "2026-12-10",
+        accessedAt: "2026-12-10"
+      }
+    ],
+    content: `Fresh produce B2B supply chain startup Ninjacart is set to raise Rs 57.28 crore (6 million USD) in its ongoing Series D financing round from existing strategic investor Flipkart India Pvt Ltd.
+
+According to regulatory filings accessed by Entrackr, Ninjacart has allotted 1,083 Series D1 compulsorily convertible preference shares (CCPS) priced at Rs 5,28,892 apiece to Flipkart India. The fresh capital closely follows an earlier 6 million USD infusion in July 2026 backed by Accel, Tiger Global, and Infosys co-founder Nandan Nilekani.
+
+Based on Entrackr estimates, the new tranche pegs Ninjacart’s post-money valuation at roughly Rs 6,485 crore (approximately 700 million USD), unchanged from its prior round. A Flipkart spokesperson confirmed the follow-on investment while refraining from commenting on valuation figures as the financing round remains open.
+
+Founded in 2015 by Kartheeswaran KK, Thirukumaran Nagarajan, and Ashutosh Vikram, Bengaluru-headquartered Ninjacart operates a full-stack agricultural supply chain linking farmers directly with neighborhood retailers, quick-commerce operators, modern trade chains, exporters, and HoReCa businesses. Back in December 2021, the startup had raised 145 million USD from Walmart and Flipkart at an 815 million USD valuation.
+
+Post-allotment shareholding snapshot:
+- Tiger Global remains the largest external investor with a 17.61% stake, followed by Accel India at 13.09% and Flipkart at 12.29%.
+- Minu Kataria holds 11.40%, while STIC and Syngenta Ventures hold 4.20% and 3.86%, respectively.
+- Co-founders Thirukumaran Nagarajan (2.51%), Ashutosh Vikram (1.61%), Sharath Loganathan (1.54%), Vasudevan Chinnathamb (1.54%), and Kartheeswaran KK (1.42%) hold the founding equity stakes.
+
+In July 2026, Ninjacart reported achieving EBITDA profitability and outlined plans to prepare for a public listing over the next two years. On the statutory ledger, however, FY25 revenue from operations declined to Rs 1,634 crore from Rs 2,007 crore in FY24, while net losses narrowed marginally to Rs 256 crore from Rs 260 crore.`,
+  },
+  {
     id: "p-tal-extends-pre-series-a-at-75-valuation-premium",
     title: "P-TAL Raises Rs 15.78 Cr in Extended Pre-Series A at 75% Valuation Jump to Rs 210 Cr",
     date: "09-12-2026",

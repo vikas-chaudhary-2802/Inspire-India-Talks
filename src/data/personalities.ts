@@ -47,6 +47,54 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "narayana-murthy-infosys",
+    name: "N. R. Narayana Murthy",
+    title: "Co-Founder, Infosys",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/narayana-murthy-infosys.jpg",
+    born: "20 August 1946, Mysore",
+    profession: "IT Industry Pioneer & Software Entrepreneur",
+    knownFor: "Co-founding Infosys in 1981 with Rs 10,000 seed capital borrowed from Sudha Murty, pioneering the Global Delivery Model, and institutionalizing ethical corporate governance and India's IT services revolution.",
+    quote: "Enduring companies are built when technical expertise becomes a shared organizational method—so quality and handovers survive far beyond the founder.",
+    story: `In 1981, in a modest apartment in Pune, N. R. Narayana Murthy joined six fellow software engineers to establish Infosys using Rs 10,000 (then roughly 250 USD) borrowed from his wife, Sudha Murty. At a time when India’s technology ecosystem barely existed and hardware imports required years of bureaucratic clearance, Murthy envisioned building a respectable global software enterprise rooted in meritocracy and uncompromising corporate governance.
+
+Beyond simply winning overseas contracts, Murthy confronted an acute operational puzzle: how can distributed engineering teams collaborate seamlessly across continents while giving distant clients absolute confidence in the final software?
+
+That question gave birth to Infosys’s pioneering Global Delivery Model. Murthy understood early that moving software tasks across time zones is only half the equation; what makes distributed engineering durable is turning individual talent into a repeatable institutional method. Clear project requirements, rigorous testing standards, transparent documentation, and disciplined handovers ensured that delivery never depended on one engineer’s memory or heroics alone.
+
+Under Murthy’s stewardship, Infosys shifted the paradigm of Indian enterprise. By embracing open financial disclosures, employee stock ownership plans (ESOPs), and strict ethical accountability, the firm proved that an Indian technology business could compete head-to-head with global consulting incumbents. In 1999, Infosys achieved a watershed milestone by becoming the first Indian enterprise to list on the NASDAQ.
+
+Widely celebrated as a pioneer of compassionate capitalism and recipient of the Padma Vibhushan, N. R. Narayana Murthy left an indelible blueprint for technology entrepreneurs: build systems where excellence travels reliably across teams, treat governance as a competitive moat, and scale knowledge as an organizational asset.`,
+    achievements: [
+      "Co-founded Infosys in 1981 in Pune with Rs 10,000 (250 USD equivalent) seed capital and six fellow engineers",
+      "Pioneered the Global Delivery Model, establishing the architectural backbone for India’s global IT services industry",
+      "Led Infosys in 1999 to become the first Indian company listed on the NASDAQ stock exchange",
+      "Set global benchmarks in corporate governance, employee wealth sharing, and meritocratic leadership; awarded the Padma Vibhushan"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-10",
+    imageAlt: "N. R. Narayana Murthy beside globe and international city skylines with headline A Global Mindset",
+    imageCaption: "N. R. Narayana Murthy turned distributed engineering discipline and ethical governance into Infosys's global foundation.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/narayana-murthy-infosys",
+    sources: [
+      {
+        title: "Founderline: N. R. Narayana Murthy and Infosys - Make Good Work Survive the Handover",
+        url: "https://www.founderline.org/stories/narayana-murthy-infosys",
+        publishedAt: "2026-09-23",
+        accessedAt: "2026-12-10"
+      },
+      {
+        title: "Infosys: N. R. Narayana Murthy Founder Profile",
+        url: "https://www.infosys.com/about/management-profiles/narayana-murthy.html",
+        publishedAt: "2026-09-23",
+        accessedAt: "2026-12-10"
+      }
+    ]
+  },
+  {
     id: "kiran-mazumdar-shaw-biocon",
     name: "Kiran Mazumdar-Shaw",
     title: "Founder & Executive Chairperson, Biocon",
@@ -2966,23 +3014,6 @@ Beyond aviation, he has remained an influential voice through his autobiography 
     quote: "If you want to walk fast, walk alone. But if you want to walk far, walk together.",
     story: "Gautam Adani's rise from a college dropout to one of the world's wealthiest men is a testament to grit and ambition. Starting as a diamond sorter in Mumbai, he **founded** Adani Enterprises in 1988 as a commodity trading firm.\n\nKey: He identified the potential of infrastructure early on, developing Mundra Port into India's largest private port. Today, the Adani Group spans ports, airports, power, green energy, and cement.\n\nDespite controversies, his focus on building critical infrastructure has made him a central figure in India's economic growth story.",
     achievements: ["Built India's largest private port at Mundra", "Manages 7 major Indian airports", "World's largest solar energy developer", "First-generation billionaire entrepreneur", "Major player in green energy transition"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-02-15",
-  },
-  {
-    id: "narayana-murthy",
-    name: "N.R. Narayana Murthy",
-    title: "Co-founder, Infosys",
-    category: "Entrepreneurs & Founders",
-    categorySlug: "entrepreneurs",
-    image: "/images/founder-stories/Narayana-Murthy-co-founder-infosys.jpg",
-    born: "20 August 1946, Mysore",
-    profession: "IT Industry Pioneer",
-    knownFor: "Co-founding Infosys and pioneering India's IT revolution",
-    quote: "In God we trust, everybody else brings data to the table.",
-    story: "Narayana Murthy is widely regarded as the 'Father of the Indian IT sector,' but his journey began with a humble $250 borrowed from his wife, Sudha Murty. In 1981, along with six other engineers, he **founded** Infosys in a small bedroom in Pune. Murthy’s vision was not just to build a software company, but to create a 'respectable' corporation that followed the highest standards of ethics and corporate governance — a rarity in the Indian business landscape of the early 80s.\n\nKey: He **pioneered** the Global Delivery Model, which became the backbone of the Indian IT outsourcing industry, allowing Indian engineers to serve global clients from domestic soil. Under his leadership, Infosys became the first Indian company to be listed on NASDAQ, putting India firmly on the global technology map. Beyond business metrics, Murthy is known for his simple lifestyle and his practice of 'compassionate capitalism.' He believed that the real purpose of a corporation is to create wealth for its shareholders while being a source of social good. His legacy continues to inspire a generation of young entrepreneurs to build businesses based on meritocracy, transparency, and values, proving that you can be successful without compromising on your soul.",
-    achievements: ["Co-founded Infosys with just $250", "Pioneered India's IT services model", "Padma Vibhushan recipient", "Father of Indian IT sector", "Global icon of corporate governance"],
     authorName: "Inspire India",
     authorLinkedin: "https://www.linkedin.com/company/inspire-india",
     addedAt: "2026-02-15",
