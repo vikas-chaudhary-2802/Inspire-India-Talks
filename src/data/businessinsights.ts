@@ -35,6 +35,42 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "accel-trims-stake-in-blackbuck-block-deal",
+    title: "Accel Trims Stake in BlackBuck Through Rs 136 Cr Block Deal Bought by SBI Mutual Fund",
+    date: "11-12-2026",
+    category: "Logistics & Public Markets",
+    image: "/images/business-insights/accel-trims-blackbuck-stake.jpg",
+    excerpt: "Early backer Accel India offloaded 27 lakh shares (1.48% stake) in logistics tech company BlackBuck for Rs 136.35 crore at Rs 505 per share, with SBI Mutual Fund picking up the entire block.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "BlackBuck leadership with branded freight truck background",
+    imageCaption: "Accel India pared its holding in BlackBuck down to roughly 4.2% via a Rs 136.35 crore block trade absorbed by SBI Mutual Fund.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/accel-trims-stake-in-blackbuck-through-rs-136-cr-block-deal-12882718",
+    sources: [
+      {
+        title: "Entrackr: Accel trims stake in BlackBuck through Rs 136 Cr block deal",
+        url: "https://entrackr.com/news/accel-trims-stake-in-blackbuck-through-rs-136-cr-block-deal-12882718",
+        publishedAt: "2026-12-10",
+        accessedAt: "2026-12-11"
+      }
+    ],
+    content: `Venture capital firm Accel India has executed another secondary block sale in listed logistics technology firm BlackBuck, offloading 27 lakh equity shares worth Rs 136.35 crore on the open market.
+
+According to stock exchange bulk and block deal disclosures, Accel India IV (Mauritius) divested the shares at Rs 505 apiece—representing roughly a 1.48% ownership stake in the Bengaluru-headquartered freight tech pioneer. Domestic institutional powerhouse SBI Mutual Fund absorbed the entire block.
+
+This transaction marks Accel’s second major secondary trim in BlackBuck within three months. Earlier in September 2026, the venture backer sold 27 lakh shares worth Rs 155.5 crore at Rs 576.05 per share to Abakkus Investment Managers, lowering its holding from 7.17% to 5.69%. Following the latest sale, Accel’s residual shareholding eases to approximately 4.2%. Having first invested in BlackBuck in 2015, Accel had previously booked partial liquidity during the company’s November 2024 IPO.
+
+Founded in 2015, BlackBuck operates India’s leading digital ecosystem for commercial truck operators, spanning FASTag tolling, fuel payments, GPS telematics, digital freight matching, and commercial vehicle financing.
+
+Strong Q2 FY27 operational performance continues to anchor institutional interest:
+- Operating revenue jumped 56% year-on-year to Rs 235 crore in Q2 FY27, up from Rs 151 crore in the year-ago quarter.
+- Truck operator services generated Rs 232 crore, contributing nearly 99% of top-line revenue.
+- Net profit expanded 42% year-on-year to Rs 41.4 crore from Rs 29.2 crore, even as quarterly expenses increased 64% to Rs 210 crore.
+
+Trading around Rs 519.2 per share on the day of the transaction, BlackBuck commands a market capitalization of roughly Rs 9,462 crore (1.02 billion USD).`,
+  },
+  {
     id: "flipkart-invests-in-ninjacart-at-700-mn-valuation",
     title: "Flipkart Set to Invest Rs 57.28 Cr in Ninjacart at Flat 700 Mn USD Valuation",
     date: "10-12-2026",

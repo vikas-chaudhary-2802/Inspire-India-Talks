@@ -47,6 +47,54 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "shiv-nadar-hcl",
+    name: "Shiv Nadar",
+    title: "Founder, HCL Technologies",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/shiv-nadar-hcl.jpg",
+    born: "14 July 1945, Tamil Nadu",
+    profession: "Technology Pioneer & Philanthropist",
+    knownFor: "Co-founding HCL in a Delhi garage in 1976 with Rs 1.87 lakh, building India's first indigenous 8-bit microcomputer in 1978, scaling HCL into a global IT powerhouse, and committing over 1.1 billion USD to education.",
+    quote: "A technical breakthrough only becomes an enduring company when you build the manufacturing, service, and field support systems to sustain it beyond the demonstration.",
+    story: `Long before India’s technology industry became synonymous with software outsourcing, Shiv Nadar made an audacious bet on building indigenous computer hardware inside India. In 1976, alongside five co-founding partners and a modest pooled investment of Rs 1.87 lakh, Nadar started Hindustan Computers Limited (HCL) out of a small Delhi garage.
+
+Just two years later, in 1978—around the same era Apple was introducing microcomputers in California—HCL engineered an indigenous 8-bit microprocessor-based computer. Yet Nadar’s early hardware journey quickly taught the founding team a foundational lesson: inventing a working prototype in the lab is fundamentally different from running a dependable technology enterprise.
+
+Selling computers to enterprises meant taking the product far beyond the initial demonstration. Sourcing reliable components, manufacturing at consistent quality, installing hardware inside real client offices, stocking spare parts, and training field engineers to diagnose failures became the backbone of HCL’s early culture. Field feedback looped directly back into engineering design, creating durable problem-solving capabilities that outlasted any single hardware model.
+
+As global computing evolved, Nadar’s foresight enabled HCL to adapt repeatedly—pivoting from domestic hardware into global software services, engineering R&D, and enterprise technology transformation, growing HCL Technologies into an enterprise employing over 220,000 professionals across dozens of countries.
+
+Equally transformative has been Nadar’s philanthropic legacy. Through the Shiv Nadar Foundation, the Padma Bhushan recipient has committed over 1.1 billion USD toward transformative educational institutions—including Shiv Nadar University and VidyaGyan, a residential academy uplifting gifted rural students from underprivileged backgrounds. Shiv Nadar’s journey remains a towering blueprint for technology builders: anchor ambition in real-world execution, build enduring customer trust beyond the demo, and treat education as the ultimate lever for national transformation.`,
+    achievements: [
+      "Founded HCL in 1976 in a Delhi garage with Rs 1.87 lakh alongside five partners",
+      "Engineered India’s early indigenous 8-bit microprocessor-based computer in 1978, pioneering domestic computing hardware",
+      "Guided HCL’s multi-decade evolution into a global technology and R&D powerhouse employing over 220,000 people",
+      "Committed over 1.1 billion USD through the Shiv Nadar Foundation to Shiv Nadar University and VidyaGyan; Padma Bhushan recipient"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-11",
+    imageAlt: "Shiv Nadar beside vintage microcomputer and circuit graphics with headline The First Computer Bet",
+    imageCaption: "Shiv Nadar took HCL from building indigenous 1978 microcomputers in a Delhi garage to becoming a global technology titan.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/shiv-nadar-hcl",
+    sources: [
+      {
+        title: "Founderline: Shiv Nadar and HCL - Take the Product Beyond the Demonstration",
+        url: "https://www.founderline.org/stories/shiv-nadar-hcl",
+        publishedAt: "2026-09-21",
+        accessedAt: "2026-12-11"
+      },
+      {
+        title: "HCL Group: Founding and Computing Milestones",
+        url: "https://hcl.com/about/",
+        publishedAt: "2026-09-21",
+        accessedAt: "2026-12-11"
+      }
+    ]
+  },
+  {
     id: "narayana-murthy-infosys",
     name: "N. R. Narayana Murthy",
     title: "Co-Founder, Infosys",
@@ -3014,23 +3062,6 @@ Beyond aviation, he has remained an influential voice through his autobiography 
     quote: "If you want to walk fast, walk alone. But if you want to walk far, walk together.",
     story: "Gautam Adani's rise from a college dropout to one of the world's wealthiest men is a testament to grit and ambition. Starting as a diamond sorter in Mumbai, he **founded** Adani Enterprises in 1988 as a commodity trading firm.\n\nKey: He identified the potential of infrastructure early on, developing Mundra Port into India's largest private port. Today, the Adani Group spans ports, airports, power, green energy, and cement.\n\nDespite controversies, his focus on building critical infrastructure has made him a central figure in India's economic growth story.",
     achievements: ["Built India's largest private port at Mundra", "Manages 7 major Indian airports", "World's largest solar energy developer", "First-generation billionaire entrepreneur", "Major player in green energy transition"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-02-15",
-  },
-  {
-    id: "shiv-nadar",
-    name: "Shiv Nadar",
-    title: "Founder, HCL Technologies",
-    category: "Entrepreneurs & Founders",
-    categorySlug: "entrepreneurs",
-    image: "/images/founder-stories/shiv-nadar.png",
-    born: "14 July 1945, Tamil Nadu",
-    profession: "Technology Pioneer",
-    knownFor: "Founding HCL and revolutionizing India's hardware industry",
-    quote: "Education is the most powerful tool to change the world.",
-    story: "Key: Shiv Nadar’s rise from a modest village in Tamil Nadu to founding HCL, a $12 billion global enterprise, is a classic story of Indian entrepreneurial grit. In 1976, along with five partners, Nadar started HCL in a Delhi garage with an initial investment of just Rs 1.87 lakh. While Steve Jobs and Steve Wozniak were building Apple in a US garage, Nadar was manufacturing India's first indigenous microcomputers at the same time, driven by a vision to make computing accessible in India.\n\nNadar’s ability to anticipate technology shifts allowed HCL to pivot multiple times — from hardware to software services and eventually to complex R&D. Today, HCL Technologies employs over 220,000 people across 60 countries. However, Nadar often says that his most important work is not in technology but in education. Through the Shiv Nadar Foundation, he has invested over $1.1 billion in creating world-class educational institutions like Shiv Nadar University and VidyaGyan, a transformative school for exceptionally gifted children from rural underprivileged families. He believes that education is the most powerful tool for individual and national transformation, and his journey from a garage to global impact continues to serve as a beacon for aspiring tech leaders.",
-    achievements: ["Founded HCL in a garage", "Built India's first indigenous microcomputer", "Donated over $1 billion to education", "Padma Bhushan recipient", "Created world-class educational institutions"],
     authorName: "Inspire India",
     authorLinkedin: "https://www.linkedin.com/company/inspire-india",
     addedAt: "2026-02-15",
