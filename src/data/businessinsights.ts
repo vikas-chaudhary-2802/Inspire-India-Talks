@@ -35,6 +35,41 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "navi-swings-to-rs-131-cr-profit-h1-fy27-revenue-doubles",
+    title: "Navi Swings to Rs 131 Cr Profit in H1 FY27 Ahead of Rs 3,000 Cr IPO; Revenue Doubles",
+    date: "12-12-2026",
+    category: "Fintech & Public Markets",
+    image: "/images/business-insights/navi-h1-fy27-profit-revenue.jpg",
+    excerpt: "Ahead of its proposed Rs 3,000 crore all-fresh IPO, Sachin Bansal-founded Navi Technologies doubled operating revenue to Rs 2,533 crore in H1 FY27 and swung to a net profit of Rs 131 crore.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Navi founder Sachin Bansal with Navi app growth charts and financial icons",
+    imageCaption: "Navi Technologies filed its DRHP for a Rs 3,000 crore fresh IPO after doubling H1 FY27 revenue to Rs 2,533 crore and swinging to Rs 131 crore profit.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/fintrackr/navi-swings-to-rs-131-cr-profit-in-h1-fy27-revenue-doubles-12898265",
+    sources: [
+      {
+        title: "Entrackr: Navi swings to Rs 131 Cr profit in H1 FY27, revenue doubles",
+        url: "https://entrackr.com/fintrackr/navi-swings-to-rs-131-cr-profit-in-h1-fy27-revenue-doubles-12898265",
+        publishedAt: "2026-12-11",
+        accessedAt: "2026-12-12"
+      }
+    ],
+    content: `Fintech powerhouse Navi Technologies has filed its draft red herring prospectus (DRHP) for a Rs 3,000 crore initial public offering (IPO), backing its public market debut with a sharp operational turnaround in the first half of FY27 (H1 FY27).
+
+Founded by Sachin Bansal in 2018, Bengaluru-based Navi spans lending (primarily via Navi Finserv), UPI payments, general insurance, and asset management—with its payments app serving as a high-frequency acquisition funnel across its financial suite. Prior to filing its DRHP, the company raised 100 million USD in a Series B round led by Elevation Capital and Prosus.
+
+According to DRHP financial disclosures for the six months ended September 2026 (H1 FY27), Navi’s operating revenue doubled year-on-year to Rs 2,533 crore from Rs 1,260 crore in H1 FY26. Including Rs 65 crore in non-operating income, total income reached Rs 2,598 crore.
+
+Revenue engines across H1 FY27:
+- Interest income remained the core pillar (76.7% share), climbing 77.6% year-on-year to Rs 1,943 crore across personal and housing loans.
+- Net gains on financial instruments jumped nearly 5X to Rs 243 crore, while service revenue rose to Rs 149 crore and insurance premium income grew 72.5% to Rs 119 crore.
+
+Meanwhile, total expenditure expanded at a significantly slower 45.7% pace to Rs 2,349 crore—led by finance costs (Rs 784 crore, up 57.4%), marketing (Rs 445 crore, up 84.6%), employee benefits (Rs 339 crore), and expected credit loss provisions (Rs 315 crore). Consequently, Navi swung decisively into the black with a Rs 131 crore net profit in H1 FY27 versus a Rs 269 crore loss a year earlier, rebounding sharply from its Rs 466 crore loss in full-year FY26.
+
+Holding Rs 13,792 crore in current assets (including Rs 2,913 crore in cash and bank balances), Navi proposes an all-fresh Rs 3,000 crore IPO—earmarking Rs 1,200 crore for Navi Finserv, Rs 500 crore for debt repayment, Rs 620 crore for customer acquisition, and the remainder for general corporate needs.`,
+  },
+  {
     id: "accel-trims-stake-in-blackbuck-block-deal",
     title: "Accel Trims Stake in BlackBuck Through Rs 136 Cr Block Deal Bought by SBI Mutual Fund",
     date: "11-12-2026",

@@ -47,6 +47,54 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "ashok-soota-happiest-minds",
+    name: "Ashok Soota",
+    title: "Founder & Executive Chairman, Happiest Minds Technologies",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/ashok-soota-happiest-minds.jpg",
+    born: "India",
+    profession: "IT Industry Veteran & Serial Entrepreneur",
+    knownFor: "Founding Happiest Minds Technologies in April 2011 around cloud, mobility, analytics, and security after already leading Wipro Infotech and co-founding Mindtree, proving that experience is sharpest when paired with a fresh starting point.",
+    quote: "Use decades of experience to ask a sharper starting question—never assume yesterday’s reputation or methods settle tomorrow’s customer needs.",
+    story: `Most technology executives who have already led one corporate titan and co-founded another spend their later years advising from boardrooms. Ashok Soota chose to start all over again.
+
+In April 2011, after previously steering Wipro’s IT business for over a decade and co-founding Mindtree in 1999, Soota launched Happiest Minds Technologies in Bengaluru alongside an accomplished founding team of seasoned industry leaders.
+
+Yet Soota understood a subtle trap that trips up many experienced repeat founders: reputation can open an initial client meeting, but it cannot earn lasting adoption on its own. Rather than simply copying the traditional IT outsourcing playbook he already knew, he gave Happiest Minds a clean, forward-looking starting point tailored to the next decade of enterprise software.
+
+At launch, the founding team deliberately anchored its positioning in emerging technology pillars—cloud computing, mobility, analytics, social technologies, and cybersecurity—across software product engineering, IT services, and infrastructure management. By narrowing focus to what was changing for enterprise buyers right then, experience acted as an accelerator for clear customer prioritization rather than an excuse to repeat old organizational habits.
+
+Built around the dual cultural ethos of "Happiest People. Happiest Customers," Soota paired clearly separated leadership responsibilities with disciplined customer execution—taking Happiest Minds public in a landmark September 2020 IPO that cemented his status as one of Indian technology’s most respected institution builders.`,
+    achievements: [
+      "Founded Happiest Minds Technologies in April 2011 with an experienced founding team focused on cloud, analytics, mobility, and security",
+      "Led Happiest Minds to a landmark, oversubscribed Indian IPO in September 2020",
+      "Previously co-founded Mindtree and led Wipro’s IT business during its formative growth era",
+      "Built a celebrated people-first enterprise engineering culture anchored around 'Happiest People. Happiest Customers'"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-12",
+    imageAlt: "Ashok Soota beside open doorway and winding road graphics with headline Starting Again",
+    imageCaption: "Ashok Soota launched Happiest Minds in 2011, proving how seasoned leadership can reinvent itself around emerging technology.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/ashok-soota-happiest-minds",
+    sources: [
+      {
+        title: "Founderline: Ashok Soota and Happiest Minds - Give a New Company Its Own Starting Point",
+        url: "https://www.founderline.org/stories/ashok-soota-happiest-minds",
+        publishedAt: "2026-09-20",
+        accessedAt: "2026-12-12"
+      },
+      {
+        title: "Happiest Minds: Announcement of Ashok Soota’s Founding Team (2011)",
+        url: "https://www.happiestminds.com/press-releases/ashok-soota-announces-founding-team-of-happiest-minds/",
+        publishedAt: "2011-04-01",
+        accessedAt: "2026-12-12"
+      }
+    ]
+  },
+  {
     id: "shiv-nadar-hcl",
     name: "Shiv Nadar",
     title: "Founder, HCL Technologies",
