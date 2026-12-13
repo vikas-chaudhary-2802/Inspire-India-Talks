@@ -47,6 +47,54 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "anand-deshpande-persistent",
+    name: "Anand Deshpande",
+    title: "Founder, Chairman & Managing Director, Persistent Systems",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/anand-deshpande-persistent.jpg",
+    born: "India",
+    profession: "Computer Scientist & Software Entrepreneur",
+    knownFor: "Founding Persistent Systems in Pune in 1990 after his research work at Hewlett-Packard Laboratories in California, turning deep software engineering expertise into a globally trusted digital-engineering enterprise.",
+    quote: "An engineering company becomes enduring when technical expertise stops depending on one hero—and becomes a shared organizational capability customers can rely on.",
+    story: `In 1990, after working as a researcher at Hewlett-Packard Laboratories in California, computer scientist Anand Deshpande returned to Pune with a clear goal: build a deeply technical software engineering company rooted in strong computer science fundamentals.
+
+At a time when most Indian software outfits chased generic low-cost outsourcing contracts, Persistent Systems carved a more specialized path—helping global technology companies architect complex database engines, middleware, and next-generation software products.
+
+Yet Deshpande quickly uncovered a pivotal challenge that defines every expertise-driven company: research credentials can win an initial client project, but sustaining growth across decades requires turning specialist knowledge into a repeatable organizational capability.
+
+At Persistent, engineering learning was woven directly into everyday delivery. Rather than letting critical insights vanish when an individual engineer rotated onto a new assignment, Deshpande institutionalized design documentation, structured mentoring, defect reviews, and safe technical handovers. This discipline allowed Persistent’s engineering teams to preserve deep architectural reasoning while evolving fluidly across new technology paradigms—from early data systems to cloud-native platforms and modern AI engineering.
+
+That long-term institutional mindset carried Persistent Systems from a modest Pune startup to a landmark Indian stock exchange listing in 2010 and global leadership in digital engineering. Alongside building Persistent, Deshpande has dedicated decades to advancing computer science education and startup ecosystems across India, proving that playing the long software game starts with making excellence shareable.`,
+    achievements: [
+      "Founded Persistent Systems in Pune in 1990 after working at Hewlett-Packard Laboratories in California",
+      "Built Persistent into a globally recognized outsourced software product and digital-engineering leader",
+      "Led Persistent Systems through a landmark 2010 IPO on Indian stock exchanges",
+      "Championed computer science research, engineering education, and ecosystem mentorship across Pune and India"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-13",
+    imageAlt: "Anand Deshpande beside architectural bridge and engineering notebook graphics with headline The Long Software Game",
+    imageCaption: "Anand Deshpande founded Persistent Systems in 1990, turning specialist computer science expertise into an enduring global organization.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/anand-deshpande-persistent",
+    sources: [
+      {
+        title: "Founderline: Anand Deshpande and Persistent - Make Expertise a Company Capability",
+        url: "https://www.founderline.org/stories/anand-deshpande-persistent",
+        publishedAt: "2026-09-19",
+        accessedAt: "2026-12-13"
+      },
+      {
+        title: "Persistent Systems: Anand Deshpande’s Biography",
+        url: "https://www.persistent.com/company-overview/board-of-directors/anand-deshpande/",
+        publishedAt: "2026-09-19",
+        accessedAt: "2026-12-13"
+      }
+    ]
+  },
+  {
     id: "ashok-soota-happiest-minds",
     name: "Ashok Soota",
     title: "Founder & Executive Chairman, Happiest Minds Technologies",

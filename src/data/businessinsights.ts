@@ -35,6 +35,37 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "qpiai-raises-50-cr-pennives-valuation",
+    title: "QpiAI Raises Rs 50 Cr from Pennives Venture and Investors at Rs 2,050 Cr Valuation",
+    date: "13-12-2026",
+    category: "DeepTech & Quantum AI",
+    image: "/images/business-insights/qpiai-funding-round.jpg",
+    excerpt: "Bengaluru-based quantum computing and AI startup QpiAI raised Rs 50 crore via CCDs led by Pennives Venture at an estimated Rs 2,050 crore (215 million USD) valuation as it advances toward a 64-qubit system.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "QpiAI founder Nagendra Nagaraja beside quantum processor and AI neural graphics",
+    imageCaption: "Bengaluru quantum-AI startup QpiAI raised Rs 50 crore via CCDs led by Pennives Venture while scaling toward a 1,000-qubit roadmap by 2030.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+        url: "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+        publishedAt: "2026-12-11",
+        accessedAt: "2026-12-13"
+      }
+    ],
+    content: `Quantum computing and enterprise artificial intelligence startup QpiAI has raised Rs 50 crore in a fresh financing tranche led by Pennives Venture, alongside participation from Kailash Ramanlal Jhaveri and Swapnil Dhondu Goriwale, Riverstone Holding, and other investors.
+
+According to regulatory filings reviewed by Entrackr, QpiAI allotted 10,793 compulsory convertible debentures (CCDs) at a face value of Rs 46,320 apiece. Pennives Venture anchored the round with Rs 15 crore, followed collectively by Kailash Ramanlal Jhaveri and Swapnil Dhondu Goriwale at Rs 14 crore. Riverstone Holding, Madan Lal Jain, and Jignesh Vijay Shah invested Rs 5 crore each, while Wallfort Diversified Fund and Wallfort WAM added Rs 4 crore and Rs 2 crore, respectively.
+
+The round arrives swiftly after QpiAI raised Rs 50 crore in debt financing from InnoVen Capital in October 2026, building on its 32 million USD (around Rs 279 crore) Series A round in July 2025 co-led by Avataar Ventures and the National Quantum Mission. Entrackr estimates QpiAI’s valuation at roughly Rs 2,050 crore (215 million USD).
+
+Founded in 2019 in Bengaluru by Nagendra Nagaraja, QpiAI engineers full-stack quantum computing hardware and software paired with applied AI platforms serving enterprise workloads across pharmaceuticals, drug discovery, materials science, manufacturing, and finance.
+
+On the hardware roadmap, the startup has already built a 25-qubit quantum computer, is actively advancing toward a 64-qubit machine, and targets scaling to 1,000 qubits by 2030. While FY26 financial filings remain pending, QpiAI remained in an early pre-revenue commercialization phase during FY25, reporting approximately Rs 2 crore in operating revenue against a Rs 16.67 crore net loss.`,
+  },
+  {
     id: "navi-swings-to-rs-131-cr-profit-h1-fy27-revenue-doubles",
     title: "Navi Swings to Rs 131 Cr Profit in H1 FY27 Ahead of Rs 3,000 Cr IPO; Revenue Doubles",
     date: "12-12-2026",
