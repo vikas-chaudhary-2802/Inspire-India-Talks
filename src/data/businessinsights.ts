@@ -35,6 +35,37 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "octopus-energy-acquires-majority-stake-flock-energy",
+    title: "Octopus Energy Acquires Majority Stake in Flock Energy to Expand India Presence",
+    date: "14-12-2026",
+    category: "CleanTech & Energy",
+    image: "/images/business-insights/octopus-energy-flock-energy.jpg",
+    excerpt: "Global clean energy tech giant Octopus Energy acquired a majority stake in Noida-based Flock Energy to launch a consumer-led virtual power plant (VPP) and expand grid flexibility in India.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Octopus Energy and Flock Energy leadership with solar panels, wind turbines, and logos",
+    imageCaption: "Octopus Energy partnered with Noida-based Flock Energy to build a consumer-led virtual power plant uniting households, businesses, and Indian DISCOMs.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/snippets/octopus-energy-acquires-majority-stake-in-flock-energy-to-expand-india-presence-12900108",
+    sources: [
+      {
+        title: "Entrackr: Octopus Energy acquires majority stake in Flock Energy to expand India presence",
+        url: "https://entrackr.com/snippets/octopus-energy-acquires-majority-stake-in-flock-energy-to-expand-india-presence-12900108",
+        publishedAt: "2026-12-11",
+        accessedAt: "2026-12-14"
+      }
+    ],
+    content: `Global clean energy and technology powerhouse Octopus Energy has acquired a majority stake in Noida-based energy technology startup Flock Energy, marking its formal entry into India’s fast-evolving energy flexibility market.
+
+Through the strategic partnership, the two companies intend to build what they describe as India’s largest consumer-led virtual power plant (VPP)—connecting households, commercial businesses, and electricity distribution companies (DISCOMs) to optimize demand, stabilize power grids, and reward consumers for shifting usage toward periods of abundant renewable generation.
+
+The expansion arrives as India’s electricity demand grows over 6% annually this decade alongside an ambitious national target of 500 GW in non-fossil fuel capacity by 2030. Integrating intermittent solar and wind energy reliably requires agile demand-side flexibility across both urban and industrial feeders.
+
+Founded in 2023 by Ankur Sharma and headquartered in Noida, Flock Energy operates an AI-driven platform enabling homes and enterprises to monitor electricity consumption down to the appliance level and automate smart load shifting without sacrificing comfort. For DISCOMs, its analytics support sharper demand forecasting and distribution planning.
+
+Backed by Innovate UK and already collaborating with Indian DISCOMs, the Ministry of Power, and REC Limited on smart metering initiatives, Flock Energy previously won the Ministry of Power’s Powerthon 2.0 and GEAPP’s ENTICE 2.0 programs. Combining Flock’s utility ecosystem with Octopus Energy’s global flexibility software—serving roughly 11 million households across 27 countries alongside a £7 billion renewable energy portfolio—positions the partnership to lower electricity bills and curb renewable energy curtailment across India.`,
+  },
+  {
     id: "qpiai-raises-50-cr-pennives-valuation",
     title: "QpiAI Raises Rs 50 Cr from Pennives Venture and Investors at Rs 2,050 Cr Valuation",
     date: "13-12-2026",

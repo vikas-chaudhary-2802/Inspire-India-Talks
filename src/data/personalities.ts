@@ -47,6 +47,52 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "girish-mathrubootham-freshworks",
+    name: "Girish Mathrubootham",
+    title: "Founder, Freshworks",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/girish-mathrubootham-freshworks.jpg",
+    born: "India",
+    profession: "SaaS Entrepreneur & Technology Founder",
+    knownFor: "Co-founding Freshdesk (now Freshworks) in Chennai in October 2010 with Shan Krishnasamy, transforming bloated enterprise customer support software into intuitive cloud tools and leading India’s first SaaS IPO on the NASDAQ.",
+    quote: "Prior industry experience gives you a sharp hypothesis, but real conversations with frustrated users show you how to make support software genuinely effortless for a whole team.",
+    story: `In October 2010, Girish Mathrubootham and co-founder Shan Krishnasamy walked away from steady corporate jobs in Chennai to challenge legacy enterprise software incumbents. Drawing on years of direct experience in helpdesk software—and sparked by candid online discussions revealing widespread frustration with clunky, overpriced customer support portals—they launched Freshdesk.
+
+Rather than locking themselves in a room to build a massive feature checklist from memory, Mathrubootham used targeted advertisements and simple registration pages to talk directly with prospective buyers. Those early customer conversations quickly revealed a concrete, underserved wedge: organizations running customer service across multiple brands needed clarity—preserving full ticket context across team handovers without burying support agents inside complex administrative menus.
+
+Mathrubootham recognized that simplicity in business software is never merely cosmetic. Support software connects a distressed customer with a team trying to solve their issue; if permissions, setup, and everyday handovers feel cumbersome, teams quickly revert to messy spreadsheets and ad-hoc workarounds.
+
+By combining intuitive consumer-grade design with transparent cloud pricing and nimble execution from Chennai, Freshdesk caught fire globally—evolving into multi-product SaaS powerhouse Freshworks across customer support, IT service management, and CRM. In September 2021, Freshworks made history by debuting on the NASDAQ as the first Indian-born SaaS company to list on a US exchange, inspiring a generation of global software founders across India.`,
+    achievements: [
+      "Co-founded Freshdesk in Chennai in October 2010 with Shan Krishnasamy, later rebranding to Freshworks",
+      "Led Freshworks to a historic September 2021 NASDAQ listing as the first Indian SaaS unicorn on a US exchange",
+      "Pioneered global product-led SaaS adoption from India, scaling Freshworks across tens of thousands of businesses worldwide",
+      "Mentored and backed dozens of emerging SaaS founders through initiatives like SaaSBoomi"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-14",
+    imageAlt: "Girish Mathrubootham beside telephone cord turning into digital chat interface with headline Support Becomes Software",
+    imageCaption: "Girish Mathrubootham turned customer support frustration into Freshworks, proving world-class enterprise SaaS can be built from Chennai.",
+    imageCredit: "Founderline",
+    imageSourceUrl: "https://www.founderline.org/stories/girish-mathrubootham-freshworks",
+    sources: [
+      {
+        title: "Founderline: Girish Mathrubootham and Freshworks - Support Becomes Software",
+        url: "https://www.founderline.org/stories/girish-mathrubootham-freshworks",
+        publishedAt: "2026-09-18",
+        accessedAt: "2026-12-14"
+      },
+      {
+        title: "Freshworks: Girish Mathrubootham’s Account of the Freshdesk Story",
+        url: "https://www.freshworks.com/company-news/the-freshdesk-story/",
+        publishedAt: "2026-09-18",
+        accessedAt: "2026-12-14"
+      }
+    ]
+  },
+  {
     id: "anand-deshpande-persistent",
     name: "Anand Deshpande",
     title: "Founder, Chairman & Managing Director, Persistent Systems",
