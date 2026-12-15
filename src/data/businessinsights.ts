@@ -35,6 +35,37 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "country-delight-raises-25-mn-from-temasek",
+    title: "Country Delight Raises 25 Million USD from Temasek Ahead of Next Equity Round",
+    date: "15-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/country-delight-temasek-funding.jpg",
+    excerpt: "Direct-to-home dairy and daily kitchen essentials brand Country Delight secured 25 million USD from Singapore-based Temasek via a convertible instrument to expand processing, supply chain capacity, and natural protein-rich foods.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Country Delight co-founders holding fresh produce and pouring milk beside a blue Country Delight delivery scooter",
+    imageCaption: "Country Delight raised 25 million USD from Temasek via a convertible instrument ahead of its next priced equity round.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
+    sources: [
+      {
+        title: "Entrackr: Country Delight raises 25 Mn USD from Temasek",
+        url: "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
+        publishedAt: "2026-12-15",
+        accessedAt: "2026-12-15"
+      }
+    ],
+    content: `Direct-to-home (D2H) dairy and daily kitchen essentials platform Country Delight has raised 25 million USD from Singapore-based investment firm Temasek through a convertible instrument ahead of its next priced equity round. Temasek is an existing backer of the company and has participated across multiple prior funding rounds.
+
+According to a press release, Country Delight plans to deploy the fresh capital primarily toward capital expenditure, expanding processing and supply chain capacity, scaling overall operations, and strengthening its footprint across India’s dairy and protein-rich food segment.
+
+Founded in 2013, Country Delight is steadily widening its portfolio beyond fresh milk into protein-rich dairy offerings developed through natural formulations without relying on added protein powders. Management noted that nearly three in four Indians face a daily protein deficit, making accessible dairy nutrition a high-conviction category, particularly for vegetarian households.
+
+Across its broader consumer basket—spanning milk, dairy derivatives, fruits, vegetables, groceries, and kitchen staples—Country Delight states that it operates with over 2,500 employees and a distribution network exceeding 10,000 partners nationwide. Its dairy products undergo more than 140 quality checks, supported by ISO, USFDA (FSVP-FSMA), and FSSC certifications.
+
+The round reinforces sustained investor appetite for subscription-led farm-to-home supply chains in India. Earlier in 2026, Akshayakalpa Organic raised Rs 175 crore in a Series D round led by ABC Impact Fund in March, Sid’s Farm secured over Rs 81 crore in a pre-Series B round led by Omnivore in July, and Doodhvale Farms raised 1 million USD from Atomic Capital in July following its 3 million USD Series A round in November 2024.`,
+  },
+  {
     id: "octopus-energy-acquires-majority-stake-flock-energy",
     title: "Octopus Energy Acquires Majority Stake in Flock Energy to Expand India Presence",
     date: "14-12-2026",

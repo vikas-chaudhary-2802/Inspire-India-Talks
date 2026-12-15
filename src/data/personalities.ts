@@ -47,6 +47,36 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "jaspreet-singh-druva",
+    name: "Jaspreet Singh",
+    title: "Co-founder & CEO, Druva",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/jaspreet-singh-druva.jpg",
+    born: "India",
+    profession: "Enterprise SaaS Entrepreneur & Cloud Technology Founder",
+    knownFor: "Co-founding Druva in 2008 alongside Milind Borate and Ramani Kothandaraman, building a cloud-native data protection and resiliency platform from India to global enterprise scale",
+    quote: "A managed data-protection service is tested when something goes wrong—which makes defining responsibility and recovery evidence essential before an incident ever occurs.",
+    story: `In a technology landscape frequently drawn to consumer apps, **Jaspreet Singh** built an enterprise infrastructure powerhouse. Drawing on prior infrastructure experience at Veritas and Ensim, Singh co-founded **Druva** in 2008 alongside **Milind Borate** and **Ramani Kothandaraman**, naming the company after Dhruva—the pole star—as a symbol of reliability in enterprise data management.
+
+At a time when most organizations were wary of placing critical backups off-premise, Druva made a bold contrarian commitment to **cloud-native SaaS data protection**. Starting from Pune before later establishing headquarters in Sunnyvale, California with deep engineering roots remaining in India, the team turned an everyday operational burden that companies do not view as core work into a dependable, managed cloud service.
+
+Building around data protection carries a distinct responsibility compared to everyday productivity software: its real value is proven during crises an enterprise hopes never happen. Rather than treating protection as a feature checklist or relying solely on a reassuring green status screen, Druva’s model centers on operational clarity—separating what the service provider handles from what remains with the customer across storage, monitoring, security governance, and incident response.
+
+As enterprises confront ransomware and sprawling hybrid workloads, routine backup alerts alone do not establish readiness. A rigorous recovery approach traces which business workflow must resume first, which team triggers restoration, what dependencies apply, and what concrete recovery test proves data can actually be restored under pressure.
+
+Backed by Sequoia, Nexus Venture Partners, and Viking Global, Druva achieved unicorn status in 2019 and scaled into a global data-resiliency cloud serving large enterprises worldwide—demonstrating how clear operational boundaries and early cloud conviction can turn infrastructure software from India into a category leader.`,
+    achievements: [
+      "Co-founded Druva in 2008 alongside Milind Borate and Ramani Kothandaraman after infrastructure work at Veritas and Ensim",
+      "Pioneered a fully SaaS, cloud-native data protection and resiliency platform years ahead of mainstream enterprise adoption",
+      "Scaled Druva from Pune engineering roots to global enterprise adoption and unicorn status in 2019",
+      "Championed clear managed-service accountability separating routine backup alerts from verified enterprise recovery outcomes"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-15",
+  },
+  {
     id: "girish-mathrubootham-freshworks",
     name: "Girish Mathrubootham",
     title: "Founder, Freshworks",
@@ -2612,23 +2642,6 @@ In 2024, Meena Bindra chronicled her pathbreaking journey in her memoir, 'A Stit
     quote: "The next hundred million Indian shoppers won't look like the first ten million — so you can't build the same store for them.",
     story: "Most of India's e-commerce was built for the metros — for people with credit cards, big-city addresses, and a comfort with buying online. **Vidit Aatrey** and his co-founder **Sanjeev Barnwal** set out to serve everyone else: the small-town shopper, the neighbourhood reseller, the first-time internet user. The company they built, **Meesho**, became one of India's most-used shopping platforms by refusing to copy the playbook of those who came before it.\n\nBoth Vidit and Sanjeev are graduates of **IIT Delhi**, and both spent their early careers at product-and-technology roles — Vidit at InMobi and elsewhere — before the itch to build something of their own took over. In **2015**, they launched a startup called **Fashnear**, a hyperlocal fashion-delivery idea. It didn't work. But in that failure they noticed something far more interesting: small shop owners and individual sellers were using **WhatsApp and Facebook** to sell to their own networks, entirely outside any formal platform.\n\nThat observation became the pivot that defined them. They rebuilt the company as **Meesho** — a contraction of \"Meri Shop\" — a **social-commerce platform** that let anyone, especially homemakers and small entrepreneurs in smaller towns, resell products to friends, family, and neighbours through their phones. Suddenly, a woman in a tier-3 town could run a business from her living room with zero inventory and zero upfront capital. It was entrepreneurship, democratised.\n\nThe idea struck a chord — and drew serious backing. Meesho became a graduate of **Y Combinator** and attracted marquee investors including **SoftBank, Prosus, Sequoia (now Peak XV), Elevation Capital**, and Facebook, which chose Meesho for one of its **first equity investments in an Indian startup.** The company crossed into unicorn territory in **2021** and kept climbing.\n\nAs it scaled, Meesho made another bold call: it evolved from a reseller-led model into a **full horizontal e-commerce marketplace** with a **zero-commission** proposition for sellers — betting that low prices and a vast, affordable selection would win India's value-conscious majority. Millions of small sellers and unbranded manufacturers found a national audience, and shoppers in places the big platforms underserved found a store built for them.\n\nThe partnership at the heart of it all matters. **Sanjeev Barnwal**, as co-founder and chief technology officer, built the engineering backbone that let Meesho serve enormous volumes at rock-bottom costs, while Vidit shaped the vision and strategy as CEO. Theirs was a classic founder pairing — a product-and-market mind and a deep technologist — who stuck together through a failed first idea and into a company that reshaped Indian commerce.\n\nVidit Aatrey's journey is a lesson in listening to what the market is already doing rather than imposing what you assume it wants. By building for Bharat rather than just India's metros, he and Sanjeev opened the doors of online commerce to millions of buyers and sellers who had been left outside.",
     achievements: ["Co-founded Meesho in 2015 with Sanjeev Barnwal (pivoting from Fashnear)", "Built India's largest social-commerce and value e-commerce platforms", "Empowered millions of small resellers and homemakers to sell online with no inventory", "Secured Facebook's first equity investment in an Indian startup; Y Combinator alum", "Led Meesho to unicorn status in 2021; IIT Delhi graduate"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-08-07",
-  },
-  {
-    id: "jaspreet-singh",
-    name: "Jaspreet Singh",
-    title: "Co-founder & CEO, Druva",
-    category: "Entrepreneurs & Founders",
-    categorySlug: "entrepreneurs",
-    image: "/images/founder-stories/jaspreet-singh.webp",
-    born: "India",
-    profession: "Entrepreneur & Cloud Technology Founder",
-    knownFor: "Co-founding Druva and pioneering SaaS-based data protection from India to Silicon Valley",
-    quote: "We bet the company on a simple idea: that data protection belonged in the cloud, years before the world agreed.",
-    story: "In a startup world obsessed with consumer apps, **Jaspreet Singh** built something quieter but formidable — a global enterprise-software company that protects the data of some of the world's biggest organisations. **Druva**, the company he co-founded, grew from a Pune startup into a Silicon Valley leader in cloud-based data protection, and stands as one of India's most successful deep-technology exports.\n\nJaspreet co-founded Druva in **2008** alongside **Milind Borate** and **Ramani Kothandaraman**, naming the company after **Dhruva**, the pole star — a fitting symbol for a business built on being a fixed, reliable point in a chaotic world of data. The founding team was unusually technical: **Milind Borate**, who became chief technology officer, brought deep engineering pedigree from his years at data-management giant Veritas, and that expertise shaped Druva's architecture from day one.\n\nThe company's early products tackled a real and growing pain — backing up and protecting data on the laptops and devices that employees increasingly carried everywhere. But Jaspreet and Milind made a far bigger bet that would define Druva: that the **future of data protection was not on-premise hardware, but the cloud.** At a time when most enterprises were deeply sceptical of putting critical backups on someone else's servers, Druva committed to a **fully SaaS, cloud-native model** — a contrarian call that took years to be vindicated.\n\nVindicated it was. As the world moved decisively to the cloud, Druva's early conviction became its greatest advantage. The company built what it calls a **data-resiliency cloud**, helping enterprises back up, secure, govern, and recover their data across endpoints, data centres, and cloud workloads — increasingly vital in an era of ransomware and relentless cyber threats. Along the way, Druva shifted its headquarters to **Sunnyvale, California**, while retaining deep engineering roots in India.\n\nThe milestones followed. Backed by investors including **Sequoia, Nexus Venture Partners, Viking Global**, and others, Druva became a **unicorn in 2019** and went on to be valued well above that — a rare Indian-founded enterprise-software company to reach such scale serving global customers. Jaspreet became a prominent voice for building world-class SaaS companies out of India.\n\nWhat gives the story weight is its foundation as a **technical partnership.** Druva was never a solo founder's tale; it was Jaspreet's vision and leadership as CEO combined with **Milind Borate's** engineering depth and the early team's willingness to bet on an unpopular idea. Together they proved that a hard, infrastructure-level technology company — not just a flashy app — could be built from India for the world.\n\nJaspreet Singh's journey shows that the most durable companies are often built on unfashionable convictions held long enough to become obvious. By betting early on the cloud and sticking with it, he and his co-founders turned a Pune startup into a global guardian of enterprise data.",
-    achievements: ["Co-founded Druva in 2008 with Milind Borate and Ramani Kothandaraman", "Pioneered a fully SaaS, cloud-native model for enterprise data protection", "Built Druva into a global 'data-resiliency cloud' serving large enterprises worldwide", "Led Druva to unicorn status in 2019, backed by Sequoia, Nexus and Viking Global", "Became a leading voice for building world-class SaaS companies from India"],
     authorName: "Inspire India",
     authorLinkedin: "https://www.linkedin.com/company/inspire-india",
     addedAt: "2026-08-07",
