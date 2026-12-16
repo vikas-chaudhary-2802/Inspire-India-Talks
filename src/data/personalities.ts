@@ -47,6 +47,36 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "abhinav-asthana-postman",
+    name: "Abhinav Asthana",
+    title: "Co-founder & CEO, Postman",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/abhinav-asthana-postman.jpg",
+    born: "India",
+    profession: "Software Entrepreneur & API Platform Founder",
+    knownFor: "Co-founding Postman in 2014 alongside Ankit Sobti and Abhijit Kane, turning an individual developer API testing and debugging tool into a global collaborative API platform",
+    quote: "A repeated individual workaround can reveal a shared problem, but the product must earn adoption both from the first developer and the wider team.",
+    story: `During his engineering career—including time spent working at Yahoo—**Abhinav Asthana** repeatedly ran into friction while building, testing, and debugging application programming interfaces (APIs). What began as a practical side utility to make his own API workflow faster and cleaner eventually laid the foundation for **Postman Inc.**, which he co-founded in **2014** alongside **Ankit Sobti** and **Abhijit Kane**.
+
+Postman’s early traction came from earning a reliable place inside an individual developer’s daily workflow. Rather than overwhelming engineers with an abstract feature list, the free tool delivered an immediate, predictable result for testing requests and inspecting responses—giving developers a concrete reason to replace ad-hoc workarounds.
+
+Yet Asthana and his co-founders recognized a deeper product truth: API work rarely stays solo for long. Engineers, testers, and partner teams constantly pass interfaces across projects, bringing questions around version history, author intent, permissions, and missing context. When developers copy requests manually and explain setups over chat, individual speed breaks down into organizational friction.
+
+Transitioning from a beloved developer tool into a team collaboration platform meant solving a distinct set of problems without losing the simplicity that won the first user. By making API documentation, shared collections, conventions, and team handovers structured and visible, Postman turned scattered developer workarounds into coherent organizational workflows.
+
+The journey highlights why raw downloads alone never guarantee an enduring enterprise business: commercial adoption, team governance, and dependable support must be built deliberately after initial developer enthusiasm takes hold.`,
+    achievements: [
+      "Created Postman initially as a free developer utility to simplify everyday API testing and debugging",
+      "Co-founded Postman Inc. in 2014 alongside Ankit Sobti and Abhijit Kane",
+      "Expanded Postman from an individual engineering tool into an organization-wide API collaboration platform",
+      "Established clear team conventions for API handovers, shared documentation, and consistent testing workflows"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-16",
+  },
+  {
     id: "jaspreet-singh-druva",
     name: "Jaspreet Singh",
     title: "Co-founder & CEO, Druva",

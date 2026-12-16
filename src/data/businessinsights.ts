@@ -35,6 +35,37 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "nykaa-acquires-55-stake-in-deepika-padukones-82e",
+    title: "Nykaa Acquires 55% Stake in Deepika Padukone’s 82°E for Up to Rs 40.4 Crore",
+    date: "16-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/nykaa-acquires-82e.jpg",
+    excerpt: "FSN E-Commerce Ventures, parent of beauty and fashion retailer Nykaa, is acquiring a 55% stake in Deepika Padukone’s skincare brand 82°E for up to Rs 40.4 crore in cash and will rebrand it as 82 East under House of Nykaa.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Nykaa leadership Falguni Nayar and Adwaita Nayar alongside 82°E founder Deepika Padukone",
+    imageCaption: "Nykaa agreed to acquire a 55% stake in Deepika Padukone’s skincare brand 82°E for up to Rs 40.4 crore in an all-cash deal.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-404-cr-12913280",
+    sources: [
+      {
+        title: "Entrackr: Nykaa acquires 55% stake in Deepika Padukone’s 82°E for Rs 40.4 Cr",
+        url: "https://entrackr.com/news/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-404-cr-12913280",
+        publishedAt: "2026-12-16",
+        accessedAt: "2026-12-16"
+      }
+    ],
+    content: `FSN E-Commerce Ventures, the parent company behind omnichannel beauty and fashion platform Nykaa, has agreed to acquire a 55% controlling stake in actor Deepika Padukone’s skincare label 82°E for up to Rs 40.4 crore.
+
+The transaction will be executed entirely in cash and is expected to close by January 31, 2027. Following the acquisition, the label will be rebranded as 82 East and integrated into the House of Nykaa portfolio, which spans beauty and lifestyle brands developed in-house alongside acquired labels.
+
+Incorporated in May 2021, 82°E sells skincare, beauty, and personal care products. After posting Rs 23.66 crore in revenue during FY24, the company’s topline softened to Rs 15.16 crore in FY25 and Rs 5.67 crore in FY26—making Nykaa’s distribution muscle and merchandising engine a timely strategic catalyst.
+
+Nykaa stated that the partnership combines Padukone’s brand vision with Nykaa’s consumer insights, formulation capabilities, and nationwide retail reach. Both parties will collaborate on a brand relaunch and refreshed product lineup over the coming months.
+
+Adwaita Nayar, co-founder and executive director of Nykaa and CEO of House of Nykaa, noted that the deal aligns with Nykaa’s strategy of backing founder-led consumer brands. With 82 East joining labels such as Dot & Key (acquired in 2021), Kay Beauty, Aminu, and Simply Nam, House of Nykaa continues consolidating high-recall beauty propositions under its omnichannel umbrella.`,
+  },
+  {
     id: "country-delight-raises-25-mn-from-temasek",
     title: "Country Delight Raises 25 Million USD from Temasek Ahead of Next Equity Round",
     date: "15-12-2026",
