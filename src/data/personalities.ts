@@ -47,6 +47,36 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "paras-chopra-wingify",
+    name: "Paras Chopra",
+    title: "Founder, Wingify (VWO)",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/paras-chopra-wingify.jpg",
+    born: "India",
+    profession: "SaaS Entrepreneur & Experimentation Platform Founder",
+    knownFor: "Founding Wingify in early 2009 and building VWO into a widely used digital experimentation platform for websites and applications",
+    quote: "Run a test that can genuinely alter your next product decision—with the hypothesis, expected customer benefit, and failure criteria defined before seeing the result.",
+    story: `When **Paras Chopra** started **Wingify** in early **2009**, he set out to help businesses meaningfully improve customer experiences across websites and applications. Out of that mission emerged **VWO**, a platform built around controlled digital experimentation.
+
+At the core of Wingify’s founding philosophy is a discipline many product teams overlook: treating a compelling design or feature idea as an open question rather than settled proof. Simply because an interface looks sharper or generates extra clicks does not mean it delivers real customer value or business impact.
+
+Chopra’s story illustrates how a rigorous method can become repeatable software without replacing human judgment. An experimentation tool cannot rescue a vague business question on its own; teams still have to define the target audience, state why a proposed change should alter behavior, and specify in advance what outcome would invalidate their assumption.
+
+Recording the hypothesis before looking at results prevents teams from inventing post-hoc stories around flattering dashboard numbers—and encourages monitoring unintended side effects, such as higher form submissions coming at the cost of lower lead quality. Just as importantly, effective builders recognize when live traffic and context justify a quantitative test versus when direct user observation or customer interviews reveal far more.
+
+By pairing strong founder conviction with an open, evidence-driven willingness to be proven wrong, Paras Chopra turned experimentation discipline into a global SaaS product from India.`,
+    achievements: [
+      "Founded Wingify in early 2009 to help teams systematically improve web and application experiences",
+      "Built VWO into a globally adopted experimentation and conversion optimization platform from India",
+      "Turned structured hypothesis testing—defining customer impact and guardrails before running experiments—into repeatable software",
+      "Championed evidence-based product decision-making over opinion-driven launches and vanity metrics"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-17",
+  },
+  {
     id: "abhinav-asthana-postman",
     name: "Abhinav Asthana",
     title: "Co-founder & CEO, Postman",

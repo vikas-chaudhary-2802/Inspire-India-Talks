@@ -35,6 +35,37 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "rio-innobev-set-to-raise-41-cr-at-2x-valuation",
+    title: "Rio Innobev Set to Raise Rs 41.26 Crore from S.R. Foundation at Over 2X Valuation Jump",
+    date: "17-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/rio-innobev-funding.jpg",
+    excerpt: "Beverage maker Rio Innobev is raising Rs 41.26 crore (about 4.5 million USD) from S.R. Foundation at an estimated Rs 108 crore valuation—more than double its April 2025 pre-Series A valuation.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Rio Innobev co-founders Rahul Sangoi, Rajiv Sangoi, and Rohan Sangoi with RIO beverage can and growth graphics",
+    imageCaption: "Rio Innobev is raising Rs 41.26 crore from S.R. Foundation through CCPS allotment alongside a secondary share transfer.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump",
+        url: "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
+        publishedAt: "2026-12-17",
+        accessedAt: "2026-12-17"
+      }
+    ],
+    content: `Rio Innobev, the company behind the RIO line of sparkling fruit drinks and energy beverages, is set to raise Rs 41.26 crore (approximately 4.5 million USD) from S.R. Foundation—marking its first major equity raise in over 1.5 years since its Rs 10 crore pre-Series A round led by Atomic Capital in April 2025.
+
+According to regulatory filings reviewed by Entrackr, Rio Innobev’s board has approved issuing 8,931 compulsorily convertible preference shares (CCPS) to S.R. Foundation at an issue price of Rs 46,199.55 apiece. In a separate secondary component of the transaction, S.R. Foundation will also purchase 200 equity shares from existing shareholders, giving it control of the company while the promoters retain a 41.93% fully diluted stake.
+
+Entrackr estimates the round values Rio Innobev at roughly Rs 108 crore—more than double the Rs 50 crore valuation at which it closed its April 2025 pre-Series A round.
+
+Founded in 2014 by brothers Rahul Sangoi, Rajiv Sangoi, and Rohan Sangoi, Rio Innobev manufactures and distributes consumer beverages across India under the RIO brand. Post-allotment (excluding the secondary transfer), S.R. Foundation will become the largest external shareholder with a 38.47% stake, followed by Atomic Capital at 12.58%. The three co-founders will collectively hold 41.93% (around 13.98% each), alongside a 6.15% ESOP pool.
+
+While Rio Innobev has yet to file its FY26 statements with the Registrar of Companies (RoC), filings show operating revenue climbed from Rs 21 crore in FY24 to Rs 25.60 crore in FY25, with net losses widening from Rs 39 lakh in FY24 to Rs 2.80 crore in FY25.`,
+  },
+  {
     id: "nykaa-acquires-55-stake-in-deepika-padukones-82e",
     title: "Nykaa Acquires 55% Stake in Deepika Padukone’s 82°E for Up to Rs 40.4 Crore",
     date: "16-12-2026",
