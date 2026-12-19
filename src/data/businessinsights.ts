@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "wealthq-raises-22-cr-seed-round-chiratae-ventures",
+    title: "WealthQ Raises Rs 22 Crore in Maiden Seed Round Led by Chiratae Ventures",
+    date: "19-12-2026",
+    category: "FinTech & WealthTech",
+    image: "/images/business-insights/wealthq-seed-funding.jpg",
+    excerpt: "Bengaluru-based AI wealthtech platform WealthQ raised Rs 21.81 crore (about 2.4 million USD) in its maiden seed round led by Chiratae Ventures alongside Zeropearl VC at an estimated Rs 96 crore valuation.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "WealthQ co-founders Shivam Chandak and Anmol Sinha beside WealthQ app interface and growth graphics",
+    imageCaption: "WealthQ raised Rs 21.81 crore in a seed round led by Chiratae Ventures with participation from Zeropearl VC.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+        url: "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+        publishedAt: "2026-12-18",
+        accessedAt: "2026-12-19"
+      }
+    ],
+    content: `AI-powered personal finance startup WealthQ has raised Rs 21.81 crore (around 2.4 million USD, or roughly Rs 22 crore) in its maiden funding round, led by Chiratae Ventures with participation from Zeropearl VC.
+
+According to Registrar of Companies (RoC) filings for parent company WealthQ AI Pvt Ltd accessed by Entrackr, the board approved issuing 33,930 seed compulsory convertible preference shares (CCPS) priced at Rs 6,430 per share. Chiratae Ventures anchored the round with Rs 16 crore (about 1.73 million USD) across two funds, while Zeropearl VC invested Rs 5.81 crore. Entrackr estimates Bengaluru-based WealthQ’s post-money valuation at approximately Rs 96 crore (10.4 million USD).
+
+Founded in 2026 by Shivam Chandak and Anmol Sinha, WealthQ is developing an AI-driven wealth platform focused on helping individuals and households make sharper financial decisions. By factoring in family cash flows, existing investments, and long-term financial goals, the platform aims to widen access to structured, personalized advice. Following the seed allotment, co-founders Chandak and Sinha hold a combined 67.1% stake, while Chiratae Ventures owns 16.69% and Zeropearl VC holds 6.07%.
+
+The deal reflects strong investor appetite for wealth management innovation in India beyond retail broking. Per Entrackr tracking, Indian wealthtech startups raised roughly 320 million USD through September 2026—highlighted by PowerUp Money’s 10 million USD round led by Flourish Ventures, Ionic Wealth’s Rs 177 crore raise, and ZFunds’ Rs 50 crore Series A led by Elevation Capital.`,
+  },
+  {
     id: "rio-innobev-set-to-raise-41-cr-at-2x-valuation",
     title: "Rio Innobev Set to Raise Rs 41.26 Crore from S.R. Foundation at Over 2X Valuation Jump",
     date: "17-12-2026",

@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "harshil-mathur-razorpay",
+    name: "Harshil Mathur",
+    title: "Co-founder & CEO, Razorpay",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/harshil-mathur-razorpay.jpg",
+    born: "India",
+    profession: "FinTech Entrepreneur & Payments Infrastructure Founder",
+    knownFor: "Co-founding Razorpay alongside Shashank Kumar and building developer-first digital payment acceptance and financial infrastructure for Indian businesses",
+    quote: "A payment product only becomes truly useful to a merchant when integration, order records, and failure resolution are as clear as the checkout button itself.",
+    story: `When customers pay online, they only see a single button. Behind that click lies a maze of banking integrations, sandbox testing, compliance checks, and order reconciliation. Co-founded by **Harshil Mathur** and **Shashank Kumar**, **Razorpay** emerged to solve the full operational journey surrounding digital payments—not merely the checkout screen.
+
+Drawing on complementary founding strengths, Mathur and Kumar built Razorpay around a practical reality: a business-facing payments service succeeds only when another builder can launch it quickly and an operations team can trust its records afterward. Clear API documentation, straightforward testing workflows, and understandable error states matter just as much as transaction success rates.
+
+In most growing companies, product engineers, finance teams, and customer support interact with the exact same payment event for completely different reasons. Whenever transaction records fail to sync with order IDs or uncertain payment statuses force teams into manual spreadsheets, businesses lose hours chasing clarity.
+
+Razorpay’s founding insight came from noticing that hidden manual effort across setup, reconciliation, and exception handling. By unifying payment acceptance with clear merchant dashboards, status tracking, and streamlined integration paths from onboarding to first live transaction, Harshil Mathur helped transform Indian digital payments infrastructure into a cohesive merchant operating layer.`,
+    achievements: [
+      "Co-founded Razorpay alongside Shashank Kumar to modernize digital payment acceptance for Indian businesses",
+      "Built developer-first API documentation and onboarding flows that simplified merchant payment integration",
+      "Unified payment gateway workflows with order tracking, reconciliation records, and exception handling across finance and product teams",
+      "Helped establish Razorpay as a foundational fintech infrastructure platform serving businesses across India"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-19",
+  },
+  {
     id: "paras-chopra-wingify",
     name: "Paras Chopra",
     title: "Founder, Wingify (VWO)",
