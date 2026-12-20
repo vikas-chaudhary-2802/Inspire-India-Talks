@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "vidit-aatrey-meesho",
+    name: "Vidit Aatrey",
+    title: "Co-founder & CEO, Meesho",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/vidit-aatrey-meesho.jpg",
+    born: "India",
+    profession: "Entrepreneur & E-Commerce Marketplace Founder",
+    knownFor: "Co-founding Meesho in 2015 alongside Sanjeev Barnwal (pivoting from Fashnear) and redesigning Indian e-commerce around small sellers, budget smartphones, and value-conscious shoppers",
+    quote: "Wider marketplace participation starts with understanding your seller’s actual devices, bandwidth, language, and daily preparation work—not just changing the marketing message.",
+    story: `Most early Indian e-commerce platforms were engineered for metropolitan shoppers with credit cards and established retail brands. When IIT Delhi graduates **Vidit Aatrey** and **Sanjeev Barnwal** launched **Fashnear** in **2015** as a hyperlocal fashion delivery experiment, it failed to click—but revealed a vital insight: small shopkeepers and individual resellers were already conducting commerce across WhatsApp and Facebook completely outside formal software.
+
+Pivoting directly around that real-world behavior, Aatrey and Barnwal built **Meesho** ("Meri Shop") as a social-commerce and zero-commission marketplace built for smaller sellers and value-focused shoppers across India. Rather than assuming a new audience simply needed different marketing, their founding premise treated participation itself as a practical product design problem.
+
+Designing for small entrepreneurs meant confronting constraints traditional marketplaces overlooked: modest smartphones, patchy mobile bandwidth, regional languages, and the offline effort sellers perform before opening an app—photographing inventory, answering customer messages, and packing orders from a single phone. Simply removing screen clicks accomplishes little if catalogue creation, order handling, or return workflows still require specialist know-how.
+
+Just as critically, Aatrey’s team recognized that simplifying seller onboarding cannot leave buyers confused about product quality or order clarity. Backed by Y Combinator, Meta, SoftBank, Prosus, Peak XV, and Elevation Capital, Meesho scaled to unicorn status in **2021**—proving that true marketplace inclusion comes from building around your user’s actual working day.`,
+    achievements: [
+      "Co-founded Meesho in 2015 alongside CTO Sanjeev Barnwal after pivoting from Fashnear",
+      "Built one of India’s largest value e-commerce marketplaces centered on small sellers and zero-commission selling",
+      "Redesigned cataloguing and mobile commerce workflows for budget smartphones, regional languages, and low-bandwidth environments",
+      "Secured backing from Y Combinator, Meta, SoftBank, Prosus, and Peak XV while scaling Meesho to unicorn status in 2021"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-20",
+  },
+  {
     id: "harshil-mathur-razorpay",
     name: "Harshil Mathur",
     title: "Co-founder & CEO, Razorpay",
@@ -2717,23 +2745,6 @@ In 2024, Meena Bindra chronicled her pathbreaking journey in her memoir, 'A Stit
     ]
   },
   // ===== ENTREPRENEURS & FOUNDERS =====
-  {
-    id: "vidit-aatrey",
-    name: "Vidit Aatrey",
-    title: "Co-founder & CEO, Meesho",
-    category: "Entrepreneurs & Founders",
-    categorySlug: "entrepreneurs",
-    image: "/images/founder-stories/vidit-aatrey.webp",
-    born: "India",
-    profession: "Entrepreneur & E-commerce Founder",
-    knownFor: "Co-founding Meesho and building India's marketplace for the next hundred million shoppers",
-    quote: "The next hundred million Indian shoppers won't look like the first ten million — so you can't build the same store for them.",
-    story: "Most of India's e-commerce was built for the metros — for people with credit cards, big-city addresses, and a comfort with buying online. **Vidit Aatrey** and his co-founder **Sanjeev Barnwal** set out to serve everyone else: the small-town shopper, the neighbourhood reseller, the first-time internet user. The company they built, **Meesho**, became one of India's most-used shopping platforms by refusing to copy the playbook of those who came before it.\n\nBoth Vidit and Sanjeev are graduates of **IIT Delhi**, and both spent their early careers at product-and-technology roles — Vidit at InMobi and elsewhere — before the itch to build something of their own took over. In **2015**, they launched a startup called **Fashnear**, a hyperlocal fashion-delivery idea. It didn't work. But in that failure they noticed something far more interesting: small shop owners and individual sellers were using **WhatsApp and Facebook** to sell to their own networks, entirely outside any formal platform.\n\nThat observation became the pivot that defined them. They rebuilt the company as **Meesho** — a contraction of \"Meri Shop\" — a **social-commerce platform** that let anyone, especially homemakers and small entrepreneurs in smaller towns, resell products to friends, family, and neighbours through their phones. Suddenly, a woman in a tier-3 town could run a business from her living room with zero inventory and zero upfront capital. It was entrepreneurship, democratised.\n\nThe idea struck a chord — and drew serious backing. Meesho became a graduate of **Y Combinator** and attracted marquee investors including **SoftBank, Prosus, Sequoia (now Peak XV), Elevation Capital**, and Facebook, which chose Meesho for one of its **first equity investments in an Indian startup.** The company crossed into unicorn territory in **2021** and kept climbing.\n\nAs it scaled, Meesho made another bold call: it evolved from a reseller-led model into a **full horizontal e-commerce marketplace** with a **zero-commission** proposition for sellers — betting that low prices and a vast, affordable selection would win India's value-conscious majority. Millions of small sellers and unbranded manufacturers found a national audience, and shoppers in places the big platforms underserved found a store built for them.\n\nThe partnership at the heart of it all matters. **Sanjeev Barnwal**, as co-founder and chief technology officer, built the engineering backbone that let Meesho serve enormous volumes at rock-bottom costs, while Vidit shaped the vision and strategy as CEO. Theirs was a classic founder pairing — a product-and-market mind and a deep technologist — who stuck together through a failed first idea and into a company that reshaped Indian commerce.\n\nVidit Aatrey's journey is a lesson in listening to what the market is already doing rather than imposing what you assume it wants. By building for Bharat rather than just India's metros, he and Sanjeev opened the doors of online commerce to millions of buyers and sellers who had been left outside.",
-    achievements: ["Co-founded Meesho in 2015 with Sanjeev Barnwal (pivoting from Fashnear)", "Built India's largest social-commerce and value e-commerce platforms", "Empowered millions of small resellers and homemakers to sell online with no inventory", "Secured Facebook's first equity investment in an Indian startup; Y Combinator alum", "Led Meesho to unicorn status in 2021; IIT Delhi graduate"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-08-07",
-  },
   {
     id: "lalit-keshre",
     name: "Lalit Keshre",

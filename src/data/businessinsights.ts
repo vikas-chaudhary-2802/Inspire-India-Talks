@@ -35,6 +35,37 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "cred-reports-2846-cr-revenue-159-cr-operating-loss-fy26",
+    title: "CRED Reports Rs 2,846 Crore Revenue in FY26 as Operating Losses Shrink 46% to Rs 159 Crore",
+    date: "20-12-2026",
+    category: "FinTech & Financials",
+    image: "/images/business-insights/cred-fy26-financials.jpg",
+    excerpt: "Fintech unicorn CRED posted Rs 2,846 crore in FY26 operating revenue (+4% YoY) while slashing operating losses 46% to Rs 159 crore, crossing 2 crore annual transacting users and Rs 9 lakh crore in transaction value.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "CRED logo, smartphone app, stacked coins, and financial growth chart graphics",
+    imageCaption: "CRED recorded its third straight year of revenue growth alongside narrowing operating losses in FY26.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209",
+    sources: [
+      {
+        title: "Entrackr: CRED reports Rs 2,846 Cr revenue and Rs 159 Cr operating loss in FY26",
+        url: "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209",
+        publishedAt: "2026-12-18",
+        accessedAt: "2026-12-20"
+      }
+    ],
+    content: `Fintech unicorn CRED reported Rs 2,846 crore in operating revenue for FY26—a 4% year-on-year rise—while trimming its operating losses by 46% to Rs 159 crore, according to a company press release.
+
+This represents CRED’s third consecutive fiscal year of expanding revenue alongside narrowing operating losses. By comparison, revenue had grown 16% to Rs 2,735 crore in FY25 with operating losses at Rs 298 crore, underscoring a deliberate push toward cost efficiency even as top-line growth moderated.
+
+Beyond its core credit card bill payments funnel, CRED’s multi-product financial suite gained meaningful scale in FY26. Its lending vertical surpassed Rs 23,000 crore in assets under management (AUM), while its insurance vertical reached 10 lakh members. Meanwhile, wealth management platform Kuvera—acquired in February 2024—received product upgrades in April 2026 focused on asset allocation and portfolio tracking, and CRED secured final Reserve Bank of India (RBI) authorisation to operate as a payment aggregator in March 2026.
+
+User depth also strengthened across the platform: CRED crossed 2 crore annual transacting users and 1.4 crore monthly transacting users (MTUs), handling over Rs 9 lakh crore in total transaction volume during FY26. Roughly 30% of active members adopted five or more products, pushing average revenue per user (ARPU) above Rs 2,000 per MTU even as CRED raised member reward investments by 24%.
+
+Interim CEO Miten Sampat described FY25-26 as an inflection point toward operating profitability, building momentum ahead of CRED’s 900 million USD investment from Meta in July 2026 at an estimated 4.54 billion USD valuation.`,
+  },
+  {
     id: "wealthq-raises-22-cr-seed-round-chiratae-ventures",
     title: "WealthQ Raises Rs 22 Crore in Maiden Seed Round Led by Chiratae Ventures",
     date: "19-12-2026",
