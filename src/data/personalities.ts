@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "vineeta-singh-sugar",
+    name: "Vineeta Singh",
+    title: "Co-founder & CEO, SUGAR Cosmetics",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/vineeta-singh-sugar.jpg",
+    born: "India",
+    profession: "Beauty Entrepreneur & Consumer Brand Founder",
+    knownFor: "Co-founding SUGAR Cosmetics in 2015 alongside Kaushik Mukherjee after building beauty subscription startup FABBAG in 2012",
+    quote: "Turn recurring customer evidence into a concrete product brief—and remember that brand identity works only when everyday product use holds up on its own terms.",
+    story: `Before **Vineeta Singh** co-founded **SUGAR Cosmetics** in **2015** alongside **Kaushik Mukherjee**, the pair spent years listening closely to beauty buyers through **FABBAG**, the cosmetics subscription venture they launched in **2012**. Rather than starting from guesswork, that earlier venture put the founders face-to-face with what everyday buyers liked, skipped, and wished existed.
+
+Through those ongoing customer interactions, Singh observed recurring gaps shaped by Indian complexions and humid local climates—areas where global makeup assortments often fell short. Turning those observations into SUGAR required translating broad market enthusiasm into concrete product decisions: which shades deserved space in an opening range, how formulas wore through the day, how products were presented, and where shoppers wanted to try them.
+
+At the same time, building an original beauty brand taught the team why friendly feedback from early subscribers can mislead if taken at face value. Moving from a subscription box into product manufacturing fundamentally changes formulation, inventory planning, and distribution accountability—requiring founders to compare enthusiastic feedback against unused products, alternatives buyers tried instead, and actual repeat purchases.
+
+By separating recurring customer difficulties from isolated requests and testing each product line on its own merits, Vineeta Singh turned firsthand consumer listening into one of India’s most recognizable homegrown beauty brands.`,
+    achievements: [
+      "Launched beauty subscription venture FABBAG in 2012 with Kaushik Mukherjee, building deep customer insight across Indian beauty preferences",
+      "Co-founded SUGAR Cosmetics in 2015 to address shade, climate, and wear-time needs tailored to Indian consumers",
+      "Translated direct customer feedback and repurchase behavior into a scalable omni-channel D2C beauty product portfolio",
+      "Built SUGAR Cosmetics into one of India’s most prominent homegrown makeup and personal care brands"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-21",
+  },
+  {
     id: "vidit-aatrey-meesho",
     name: "Vidit Aatrey",
     title: "Co-founder & CEO, Meesho",

@@ -35,6 +35,37 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "lahori-zeera-fy26-revenue-784-cr-fy27-projection",
+    title: "Lahori Zeera Reports Rs 784 Crore FY26 Revenue; Targets Rs 1,150 Crore in FY27",
+    date: "21-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/lahori-zeera-fy26-revenue.jpg",
+    excerpt: "Archian Foods-operated beverage brand Lahori Zeera clocked Rs 784 crore in FY26 revenue with Rs 63 crore EBITDA and Rs 54 crore profit before tax, while eyeing Rs 1,150 crore sales in FY27.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Lahori Zeera co-founder Nikhil Doda beside Lahori Zeera bottles and green financial growth charts",
+    imageCaption: "Lahori Zeera expanded to nearly 20 states on the back of its Rs 10 jeera drink and localized co-bottling model.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/lahori-zeeras-fy26-revenue-grows-to-rs-784-cr-coo-projects-rs-1150-cr-sales-in-fy27-12931837",
+    sources: [
+      {
+        title: "Entrackr: Lahori Zeera’s FY26 revenue grows to Rs 784 Cr; COO projects Rs 1,150 Cr sales in FY27",
+        url: "https://entrackr.com/news/lahori-zeeras-fy26-revenue-grows-to-rs-784-cr-coo-projects-rs-1150-cr-sales-in-fy27-12931837",
+        publishedAt: "2026-12-21",
+        accessedAt: "2026-12-21"
+      }
+    ],
+    content: `Homegrown carbonated beverage brand Lahori Zeera, operated by Archian Foods, recorded Rs 784 crore in revenue for the financial year ended March 2026 (including year-end revenue cut-off adjustments), according to documents accessed by Entrackr.
+
+Operating EBITDA reached Rs 63 crore at an approximate 8% margin, while Rs 9.46 crore in interest income lifted total EBITDA to Rs 72.21 crore and profit before tax (PBT) to Rs 54 crore. This builds directly on FY25, when revenue jumped 73% year-on-year to Rs 540 crore alongside a Rs 25 crore net profit.
+
+Founded in 2017 in Punjab, Lahori Zeera has scaled across nearly 20 states with its signature Rs 10 jeera beverage—carving out meaningful shelf share against Coca-Cola, PepsiCo, and Reliance-backed Campa. Speaking with Entrackr, co-founder and COO Nikhil Doda highlighted a steady 30–40% annual CAGR (climbing from Rs 20 crore in year three through Rs 80 crore, Rs 235 crore, Rs 312 crore, and Rs 540 crore) and projected FY27 revenue of roughly Rs 1,150 crore.
+
+To tame beverage freight costs, the company is aggressively scaling an asset-light co-bottling model: adding five partner plants alongside three company-owned facilities in Punjab, Gujarat, and Lucknow, with plans to reach 15 locations by April 2027. Doda noted that supplying within a 100–200 km plant radius yields 14–15% EBITDA, compared with roughly 10% across 500–600 km routes.
+
+Currently generating 45% of revenue from North India and 55% from other markets—with Uttar Pradesh, Delhi, and Maharashtra leading—Lahori is deepening South India reach across Bengaluru, Hyderabad, and Chennai, alongside quick-commerce launches such as a Rs 20 stevia-based sugar-free jeera bottle. Having raised around 46 million USD to date from investors including Verlinvest and Motilal Oswal, the profitable brand does not require fresh capital as it targets revenue past Rs 2,000 crore.`,
+  },
+  {
     id: "cred-reports-2846-cr-revenue-159-cr-operating-loss-fy26",
     title: "CRED Reports Rs 2,846 Crore Revenue in FY26 as Operating Losses Shrink 46% to Rs 159 Crore",
     date: "20-12-2026",
