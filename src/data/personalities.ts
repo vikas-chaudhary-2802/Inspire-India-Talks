@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "ghazal-alagh-mamaearth",
+    name: "Ghazal Alagh",
+    title: "Co-founder, Honasa Consumer (Mamaearth)",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/ghazal-alagh-mamaearth.jpg",
+    born: "1988, Chandigarh",
+    profession: "Consumer Brand Entrepreneur & Investor",
+    knownFor: "Co-founding Honasa Consumer (Mamaearth) in 2016 alongside Varun Alagh, scaling a parent-inspired clean-care brand past a Rs 10,000 crore valuation and public listing",
+    quote: "Let lived personal experience open the investigation, then let wider household research, transparent ingredient labels, and substantiated testing shape the brand.",
+    story: `In **2016**, after welcoming their first child, **Ghazal Alagh** and her husband **Varun Alagh** found themselves importing baby care essentials because locally available options fell short of their safety expectations. Drawing on Ghazal’s background across technology, corporate training, and fine arts, the duo co-founded **Honasa Consumer** and launched **Mamaearth** to bridge that gap for Indian parents.
+
+Rather than assuming one family’s frustration automatically spoke for every household, Alagh engaged directly with parent communities and product formulators to test which concerns recurred across differing budgets and lifestyles. Becoming India’s first brand to earn **Made Safe certification** anchored Mamaearth’s positioning around ingredient transparency and cleaner formulations.
+
+As Honasa expanded from baby care into skincare, haircare, and personal wellness, the company’s evolution underscored an essential brand discipline: an authentic founder story creates initial curiosity, but customer trust depends on clear ingredient labeling, suitability instructions, sourcing rigor, and honest explanations that never outrun product evidence.
+
+Backed by strong consumer adoption among conscious buyers, Mamaearth crossed a Rs 10,000 crore valuation and debuted on Indian stock exchanges—establishing Ghazal Alagh as one of India’s most visible D2C builders and a mentor to early-stage founders on Shark Tank India.`,
+    achievements: [
+      "Co-founded Honasa Consumer (Mamaearth) in 2016 alongside Varun Alagh",
+      "Built India’s first Made Safe certified baby and personal care consumer brand",
+      "Scaled Honasa Consumer beyond a Rs 10,000 crore valuation through to a public listing on Indian stock exchanges",
+      "Mentored and backed emerging consumer founders as an angel investor and Shark Tank India judge"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-22",
+  },
+  {
     id: "vineeta-singh-sugar",
     name: "Vineeta Singh",
     title: "Co-founder & CEO, SUGAR Cosmetics",
@@ -3897,25 +3925,6 @@ For aspiring entrepreneurs and leaders, his life offers timeless lessons: pursue
     authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
     addedAt: "2026-06-18",
   },
-  {
-    id: "ghazal-alagh",
-    name: "Ghazal Alagh",
-    title: "Co-founder, Mamaearth",
-    category: "She Talks",
-    categorySlug: "she-talks",
-    image: "/images/founder-stories/ghazal-alagh.jpg",
-    born: "1988, Chandigarh",
-    profession: "Entrepreneur & Investor",
-    knownFor: "Building Mamaearth into a ₹10,000 crore consumer brand",
-    quote: "When your why is strong enough, the how will follow.",
-    story: "In the crowded world of Indian entrepreneurship, few stories are as refreshingly human as that of Ghazal Alagh. Co-founder of Mamaearth, Ghazal did not build her empire chasing trends or venture capital; she built it chasing something far more personal: safety for her child. Her journey from a first-time mother searching for toxin-free baby products to leading one of India's most celebrated consumer brands is a testament to what happens when purpose meets perseverance.\n\nKey: **The Spark Behind the Brand** — In 2016, Ghazal and her husband Varun Alagh welcomed their first child and were immediately confronted with a troubling reality: most baby care products available in India were loaded with harmful chemicals. Unable to find safe, certified alternatives locally, the couple began importing products from abroad. But rather than settle for a workaround, Ghazal saw a gap that millions of Indian parents were silently suffering through. She decided to close it.\n\nMamaearth was born — a brand built on the radical idea that what you put on your body should be as clean as what you put in it. The company became India's first to earn the **Made Safe certification**, guaranteeing that every ingredient used was thoroughly vetted for human safety. It was a bold move in an industry that had long operated without such accountability.\n\n*Growing with Purpose.* What makes Ghazal's story particularly inspiring is how she scaled without losing her soul. With a background in fine arts, she brought a rare creative sensibility to the business, shaping not just products, but a brand identity rooted in trust and transparency. Mamaearth expanded from baby care into skincare, haircare, and wellness, resonating with a new generation of conscious Indian consumers who demanded better.\n\nThe results spoke for themselves. Mamaearth crossed a valuation of **over ₹10,000 crore** and became one of the fastest-growing consumer brands to list on Indian stock exchanges. Through it all, Ghazal remained the conscience of the company, ensuring that growth never came at the cost of values.\n\nGhazal Alagh's story is a reminder that the most powerful businesses are often born from the most ordinary moments — a mother wanting the best for her child. She has redefined what modern entrepreneurship looks like in India: bold, values-driven, and deeply human. For anyone building something from scratch, her journey offers one enduring truth: when your why is strong enough, the how will follow.",
-    achievements: ["Co-founded Mamaearth in 2016", "Built India's first Made Safe certified brand", "Scaled Mamaearth past a ₹10,000 crore valuation", "Took the brand to a public listing on Indian stock exchanges", "Shark Tank India investor and mentor to founders"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-06-23",
-  },
-
-
   // ===== TEACHERS & EDUCATORS =====
   {
     id: "sonam-wangchuk",

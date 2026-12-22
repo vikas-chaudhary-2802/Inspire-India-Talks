@@ -35,6 +35,37 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "madras-hc-allows-lokal-revised-brand-names-matrimony-dispute",
+    title: "Madras HC Allows Lokal to Use Revised Brand Names and Butterfly Logo in Matrimony.com Dispute",
+    date: "22-12-2026",
+    category: "Legal & Consumer Tech",
+    image: "/images/business-insights/madras-hc-lokal-matrimony.jpg",
+    excerpt: "The Madras High Court granted temporary relief to Lokal’s parent Behtar Technology in its trademark dispute with Matrimony.com, letting it operate under revised names such as 'Tamil Local Matrimonial' and a Butterfly logo.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Madras High Court facade flanked by Lokal Matrimony and Matrimony.com logos behind a gavel",
+    imageCaption: "An interim Madras High Court order lets Lokal’s parent Behtar Technology continue with revised naming and a Butterfly logo while trademark arguments proceed.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/madras-hc-allows-lokal-to-use-revised-brand-names-amid-matrimonycom-dispute-12933294",
+    sources: [
+      {
+        title: "Entrackr: Madras HC allows Lokal to use revised brand names amid Matrimony.com dispute",
+        url: "https://entrackr.com/news/madras-hc-allows-lokal-to-use-revised-brand-names-amid-matrimonycom-dispute-12933294",
+        publishedAt: "2026-12-21",
+        accessedAt: "2026-12-22"
+      }
+    ],
+    content: `The Madras High Court has granted interim relief to Behtar Technology Pvt Ltd, parent company of hyperlocal consumer platform Lokal, allowing it to continue operating its matchmaking vertical under revised brand names and an updated Butterfly logo while its trademark dispute with Matrimony.com Ltd continues.
+
+The legal dispute centers on six regional and community matchmaking brands previously run by Behtar: Tamil Lokal Matrimony, Marathi Lokal Matrimony, Kannada Lokal Matrimony, Telugu Lokal Matrimony, Gujarati Lokal Matrimony, and Muslim Lokal Matrimony. On November 12, the court had initially granted interim injunction relief to Matrimony.com—which objected to Behtar’s use of regional and community qualifiers alongside 'Matrimony' and its earlier branding artwork.
+
+After Behtar moved to vacate those injunctions, Justice P.B. Balaji passed a common order dated November 27 recording Matrimony.com’s no-objection to Behtar switching its emblem from a Heart logo to a Butterfly logo, alongside a revised naming format. Under the interim tweak, Behtar places 'Lokal' (or 'Local') between the first and third words and replaces 'Matrimony' with 'Matrimonial'—permitting titles such as 'Tamil Local Matrimonial' for now.
+
+The court also noted Matrimony.com’s assurance that it will not initiate contempt proceedings against Behtar over alleged non-compliance with the November 12 order. This interim framework remains active until the court delivers final rulings on the injunction applications and Behtar’s vacating pleas, with further hearings listed for December 10, 2026.
+
+Targeting users across smaller Indian cities and towns, Lokal’s matrimony vertical has reportedly grown roughly tenfold over the past year—making uninterrupted brand continuity critical as competition intensifies in regional matchmaking.`,
+  },
+  {
     id: "lahori-zeera-fy26-revenue-784-cr-fy27-projection",
     title: "Lahori Zeera Reports Rs 784 Crore FY26 Revenue; Targets Rs 1,150 Crore in FY27",
     date: "21-12-2026",
