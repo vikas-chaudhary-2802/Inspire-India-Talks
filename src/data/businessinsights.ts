@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "hocco-raises-460-cr-from-sofina",
+    title: "Ice Cream Brand Hocco Raises Rs 460 Crore from Sofina to Accelerate Pan-India Expansion",
+    date: "23-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/hocco-sofina-funding.jpg",
+    excerpt: "Hocco raised Rs 460 crore (around 49.5 million USD) from Belgium-based Sofina across primary and secondary tranches to expand manufacturing, cold chain capacity, and reach a pan-India footprint by 2028.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Hocco leadership alongside Hocco Ice Cream logo and red ice cream cup",
+    imageCaption: "Hocco secured Rs 460 crore from Sofina—comprising Rs 290 crore primary and Rs 170 crore secondary capital—taking cumulative primary funding to Rs 782 crore.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
+    sources: [
+      {
+        title: "Entrackr: Ice cream brand Hocco raises Rs 460 Cr from Sofina",
+        url: "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
+        publishedAt: "2026-12-23",
+        accessedAt: "2026-12-23"
+      }
+    ],
+    content: `Ice cream maker Hocco has raised Rs 460 crore (approximately 49.5 million USD) from Belgium-based investment firm Sofina, comprising Rs 290 crore in primary equity and Rs 170 crore in secondary share sales. The fresh primary infusion lifts Hocco’s cumulative primary funding to Rs 782 crore.
+
+The capital will be deployed toward expanding manufacturing capacity, entering new geographies, and strengthening cold chain logistics as Hocco works toward a pan-India presence by 2028. Founded in 2023 by third-generation entrepreneur Ankit Chona and his family, Hocco marks the Chona family’s return to the category after selling Havmor to South Korea’s Lotte Confectionery in 2017 for Rs 1,020 crore.
+
+Operating under the Hocco, Huber & Holly, and Chillfi labels with roughly 200 SKUs, the company spans 20 states through over 50,000 retail touchpoints and 400 exclusive distributors. Traditional offline retail generates 80% of sales, with quick commerce contributing the remaining 20%. According to media reports, Hocco crossed Rs 530 crore in net sales during FY26 while competing alongside Walko Foods’ NIC, Hangyo, and NOTO Ice Cream.
+
+The Sofina round follows back-to-back backing from Sauce VC—Rs 115 crore at a Rs 2,000 crore valuation in September 2025 and Rs 100 crore in an April 2026 Series C round at a Rs 2,500 crore valuation—amid brisk sector consolidation as India’s ice cream market tracks toward an IBEF-projected Rs 50,000 crore by 2028.`,
+  },
+  {
     id: "madras-hc-allows-lokal-revised-brand-names-matrimony-dispute",
     title: "Madras HC Allows Lokal to Use Revised Brand Names and Butterfly Logo in Matrimony.com Dispute",
     date: "22-12-2026",

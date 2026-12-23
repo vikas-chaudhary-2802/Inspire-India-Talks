@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "aman-gupta-boat",
+    name: "Aman Gupta",
+    title: "Co-founder & CMO, boAt (Imagine Marketing)",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/aman-gupta-boat.jpg",
+    born: "1982, New Delhi",
+    profession: "Consumer Tech Entrepreneur & Brand Builder",
+    knownFor: "Co-founding Imagine Marketing (boAt) in 2016 alongside Sameer Mehta and pairing cultural brand identity with everyday consumer audio and wearables",
+    quote: "A recognizable brand helps a customer notice your device for the first time, but everyday comfort, usability, and dependable after-sales support earn their reason to stay.",
+    story: `In a consumer electronics market long dominated by expensive global imports or unbranded accessories, **Aman Gupta** paired commercial and electronics industry experience—including finance roles at Citibank and KPMG alongside lifestyle audio experience at Harman—with co-founder **Sameer Mehta** to launch **Imagine Marketing (boAt)** in **2016**.
+
+Starting with durable charging cables and accessible earphones before expanding into headphones, speakers, and smartwatches, boAt framed electronics around lifestyle identity as well as technical specs. Collaborations across cricket, music, and youth culture made the brand instantly recognizable, helping boAt reach unicorn status and capture over 30% of India’s hearables market.
+
+Yet Gupta’s company-building journey highlights why strong awareness alone cannot carry a hardware business over time. An audio device is worn and carried across commutes, workouts, and workdays: visual identity shapes the first purchase, while fit, effortless setup, clear instructions, and responsive warranty support decide whether buyers keep using the product.
+
+As boAt scaled across a wide portfolio of SKUs, maintaining trust meant tracking product feedback alongside service requests—making sure the everyday experience after unboxing matches the bold promise that first won the customer’s attention.`,
+    achievements: [
+      "Co-founded Imagine Marketing (boAt) in 2016 alongside Sameer Mehta after prior roles across finance and Harman lifestyle audio",
+      "Built boAt into a consumer-tech unicorn capturing over 30% share of India’s hearables market",
+      "Positioned everyday audio and wearables around lifestyle identity paired with accessible pricing for young Indian buyers",
+      "Prominent startup ecosystem mentor and investor on Shark Tank India"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-23",
+  },
+  {
     id: "ghazal-alagh-mamaearth",
     name: "Ghazal Alagh",
     title: "Co-founder, Honasa Consumer (Mamaearth)",
@@ -3273,23 +3301,6 @@ Beyond aviation, he has remained an influential voice through his autobiography 
     authorName: "Inspire India",
     authorLinkedin: "https://www.linkedin.com/company/inspire-india",
     addedAt: "2026-06-30",
-  },
-  {
-    id: "aman-gupta",
-    name: "Aman Gupta",
-    title: "Co-founder & CMO, boAt",
-    category: "Entrepreneurs & Founders",
-    categorySlug: "entrepreneurs",
-    image: "/images/founder-stories/aman-gupta.jpg",
-    born: "1982, New Delhi",
-    profession: "Entrepreneur & Brand Builder",
-    knownFor: "Building boAt into India's leading audio and wearables brand",
-    quote: "I want boAt to be a global brand that was born in India.",
-    story: "In a country where imported brands long ruled the electronics market, one man dared to ask a simple but powerful question: **Why can't India have its own?** Aman Gupta, co-founder and CMO of boAt, built a company around it. Today, boAt is India's leading audio and wearables brand, and Aman Gupta is one of the most recognizable faces in the Indian startup ecosystem. His story is not just about building a business; it's about building a **brand identity for an entire generation.**\n\nBorn in New Delhi in 1982, Aman Gupta came from a business family but chose to carve his own path. Armed with strong academic credentials, he worked with companies like **Citibank and KPMG** before joining the family business. But the entrepreneur in him was restless.\n\nIn 2016, Aman Gupta co-founded boAt alongside **Sameer Mehta**. The idea was straightforward: to offer durable, stylish, and affordable audio products to young Indians who were tired of paying premium prices for foreign brands or settling for cheap, low-quality alternatives. Starting with mobile charging cables and earphones, boAt quickly expanded into headphones, smartwatches, and speakers.\n\nWhat set boAt apart was not just its products, but its **branding.** Aman understood the pulse of young India — they wanted products that looked good, felt premium, and didn't burn a hole in their pockets. boAt positioned itself as a lifestyle brand, collaborating with cricketers, musicians, and influencers to build cultural relevance. The strategy worked. boAt became a **unicorn** and captured over **30% of India's hearables market**, outselling global giants like Sony and JBL in several categories.\n\nAman's visibility skyrocketed further when he joined **Shark Tank India** as an investor. His sharp questions, candid feedback, and memorable phrase \"Hum log toh doob gaye\" made him a household name well beyond the startup world.\n\nAman Gupta's journey is a masterclass in brand building, market understanding, and relentless execution. He didn't just find a gap in the market — he filled it with **style, strategy, and swagger.** For aspiring entrepreneurs, his story is proof that you don't need to reinvent the wheel; sometimes, you just need to make it louder.",
-    achievements: ["Co-founded boAt in 2016 with Sameer Mehta", "Built India's leading audio and wearables brand", "Captured 30%+ of India's hearables market, outselling Sony and JBL", "Grew boAt into a unicorn", "Investor on Shark Tank India"],
-    authorName: "Inspire India",
-    authorLinkedin: "https://www.linkedin.com/company/inspire-india",
-    addedAt: "2026-06-29",
   },
   {
     id: "kumar-mangalam-birla",
