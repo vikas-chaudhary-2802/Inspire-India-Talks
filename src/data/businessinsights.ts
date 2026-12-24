@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "bounce-raises-27-mn-led-by-sofina-eicher-motors",
+    title: "Bounce Raises 27 Million USD Led by Sofina as Eicher Motors Joins Strategic Round",
+    date: "24-12-2026",
+    category: "EV & Mobility",
+    image: "/images/business-insights/bounce-sofina-funding.jpg",
+    excerpt: "Electric two-wheeler startup Bounce raised 27 million USD (around Rs 240 crore) led by Belgium-based Sofina alongside Eicher Motors, Razor Capital, Accel, and B Capital to expand its rental fleet from 15,000 to 1 lakh scooters.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Bounce co-founders Vivekananda Hallekere, Anil G, and Varun Agni beside a yellow electric scooter",
+    imageCaption: "Bounce secured 27 million USD led by Sofina alongside a strategic manufacturing and supply chain partnership with Royal Enfield parent Eicher Motors.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
+    sources: [
+      {
+        title: "Entrackr: Bounce raises 27 Mn USD led by Sofina, Eicher Motors joins the round",
+        url: "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
+        publishedAt: "2026-12-23",
+        accessedAt: "2026-12-24"
+      }
+    ],
+    content: `Electric two-wheeler startup Bounce has raised 27 million USD (approximately Rs 240 crore) in an equity round led by Belgium-based investment firm Sofina, with participation from Eicher Motors, Razor Capital, and existing investors Accel and B Capital.
+
+Alongside its capital commitment, Royal Enfield parent Eicher Motors—making its sole startup investment in the commercial rental segment—has entered a strategic partnership with Bounce covering manufacturing and supply chain capabilities. Bounce intends to scale its electric scooter fleet from 15,000 vehicles to 1 lakh over the next 24 months.
+
+Founded by Vivekananda Hallekere, Anil G, and Varun Agni, Bounce (WickedRide Adventure Services) designs, manufactures at its Bhiwadi plant in Rajasthan, and operates electric scooters tailored for India’s gig and delivery workforce. Its rental and battery-swapping model eliminates upfront vehicle purchase costs for delivery riders across Bengaluru, Delhi-NCR, Hyderabad, and Mumbai—collectively logging over 3.5 crore kilometres monthly at more than 100 kilometres per scooter daily.
+
+Having pivoted back toward scooter rentals after an earlier direct-sales phase, Bounce had scaled to nearly 14,000 rental scooters generating an annualized revenue run rate near 15 million USD by September. For full-year FY26, Bounce posted consolidated operating revenue of Rs 44.05 crore (Rs 35.78 crore from rentals), reported EBITDA of Rs 9.59 crore (adjusted EBITDA loss of Rs 1.83 crore after ESOP and non-cash items), and a consolidated net loss of Rs 5.48 crore.`,
+  },
+  {
     id: "hocco-raises-460-cr-from-sofina",
     title: "Ice Cream Brand Hocco Raises Rs 460 Crore from Sofina to Accelerate Pan-India Expansion",
     date: "23-12-2026",

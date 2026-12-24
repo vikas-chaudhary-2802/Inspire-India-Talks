@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "peyush-bansal-lenskart",
+    name: "Peyush Bansal",
+    title: "Co-founder & CEO, Lenskart",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/peyush-bansal-lenskart.jpg",
+    born: "India",
+    profession: "Entrepreneur & Omnichannel Retail Founder",
+    knownFor: "Co-founding Lenskart (incorporated as Valyoo Technologies in 2008 alongside Neha Bansal, Amit Chaudhary, and Sumeet Kapahi) and unifying online eyewear discovery with physical retail service",
+    quote: "Organize digital and physical channels around the customer’s complete purchase—especially the questions about fit, comfort, and assistance that a screen alone leaves open.",
+    story: `Incorporated as Valyoo Technologies in **2008** with a founding team naming **Peyush Bansal**, **Neha Bansal**, **Amit Chaudhary**, and **Sumeet Kapahi**, **Lenskart** launched online operations in India in **2010** before opening its first physical retail store in New Delhi in **2013**.
+
+That progression from online storefront to physical retail reflects a core product reality in eyewear: a digital catalogue makes browsing styles, comparing prices, and shortlisting frames effortless, yet a screen alone cannot settle how a frame fits, feels across a long workday, or aligns with precise vision needs.
+
+Rather than treating e-commerce and retail outlets as disconnected channels competing for credit, Lenskart’s evolution focused on mapping one continuous customer journey—from online discovery and vision checks through fitting, ordering, and post-purchase support. When browsing history, prescriptions, and service notes travel cleanly between teams, customers do not have to repeat themselves at every step.
+
+Expanding physical touchpoints introduces real operational complexity alongside wider reach, requiring disciplined handovers across online and store teams. By keeping the focus on resolving every uncertainty standing between browsing and daily wear, Peyush Bansal helped define omnichannel consumer retail in India.`,
+    achievements: [
+      "Co-founded Lenskart (originally Valyoo Technologies, incorporated in 2008) alongside Neha Bansal, Amit Chaudhary, and Sumeet Kapahi",
+      "Launched online eyewear operations in 2010 followed by Lenskart’s first New Delhi retail store in 2013",
+      "Built an integrated online-to-offline eyewear model linking digital discovery, vision checks, fitting, and post-sale support",
+      "Unified online discovery, store handovers, fitting assistance, and post-purchase service into one customer eyewear journey"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-24",
+  },
+  {
     id: "aman-gupta-boat",
     name: "Aman Gupta",
     title: "Co-founder & CMO, boAt (Imagine Marketing)",
