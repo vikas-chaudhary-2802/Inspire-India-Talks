@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "supam-maheshwari-firstcry",
+    name: "Supam Maheshwari",
+    title: "Co-founder & CEO, FirstCry",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/supam-maheshwari-firstcry.jpg",
+    born: "India",
+    profession: "Entrepreneur & Specialist Commerce Founder",
+    knownFor: "Co-founding FirstCry in 2010 following his earlier venture Brainvisa with Amitava Saha, building India’s flagship baby, kids, and parenting retail platform",
+    quote: "Build around the customer’s next need, and verify what changes between stages before assuming they simply want more of what they bought last time.",
+    story: `Launched in **2010**, **FirstCry** emerged from co-founder **Supam Maheshwari’s** firsthand perspective as a parent following his earlier entrepreneurial stint building **Brainvisa** with **Amitava Saha**. From the outset, FirstCry framed baby-care retail as more than warehouse logistics—combining products with educational resources, community, and guided category discovery.
+
+What distinguishes parenting commerce from single-SKU retail is constant customer transition. A household buying newborn consumables this month quickly shifts to new apparel sizes, gear, and unfamiliar developmental categories months later. Each phase carries new questions, distinct safety expectations, and different trade-offs that generic merchandising misses.
+
+Maheshwari’s category-building approach highlights why breadth alone never wins loyalty without clarity. A deep catalogue earns trust when clear product descriptions, transparent usage explanations distinct from medical assurances, and responsive post-purchase support make comparing unfamiliar choices straightforward for first-time parents.
+
+By tracking the real questions and life stages preceding each new order—rather than simply pushing identical repeat purchases—FirstCry turned shifting childhood needs into an enduring multi-year retail relationship.`,
+    achievements: [
+      "Co-founded FirstCry in 2010 after previously co-founding enterprise learning firm Brainvisa with Amitava Saha",
+      "Built India’s leading specialist parenting and baby-care commerce ecosystem pairing product retail with educational guidance",
+      "Designed category navigation and customer lifecycle merchandising tailored to changing household needs as children grow",
+      "Demonstrated how vertical retail specialization builds repeat engagement across distinct buying stages"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-25",
+  },
+  {
     id: "peyush-bansal-lenskart",
     name: "Peyush Bansal",
     title: "Co-founder & CEO, Lenskart",

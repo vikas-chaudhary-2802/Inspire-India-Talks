@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "palmonas-fy26-revenue-6x-to-231-cr-ad-cost-7x",
+    title: "Palmonas Clocks 6X FY26 Revenue Growth to Rs 231 Crore as Ad Spend Jumps 7X",
+    date: "25-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/palmonas-fy26-revenue.jpg",
+    excerpt: "Demi-fine jewellery D2C brand Palmonas surged nearly 6X in FY26 operating revenue to Rs 231 crore while staying EBITDA-positive at Rs 3.75 crore, even as ad spending soared nearly 7X to Rs 112 crore.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Palmonas co-founders Pallavi Mohadikar and Amol Patwari beside Palmonas ring and jewellery boxes",
+    imageCaption: "Palmonas crossed Rs 231 crore in operating revenue within three years of launch while closing a 40 million USD Series B round entering FY27.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569",
+    sources: [
+      {
+        title: "Entrackr: Palmonas clocks 6X revenue growth to Rs 231 Cr in FY26, ad cost balloons 7X",
+        url: "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569",
+        publishedAt: "2026-12-24",
+        accessedAt: "2026-12-25"
+      }
+    ],
+    content: `Demi-fine jewellery brand Palmonas surged nearly six-fold in operating revenue to Rs 231 crore during FY26, up sharply from Rs 39 crore in FY25, according to annual filings reviewed by Entrackr. Factoring in Rs 3 crore of interest income, total revenue climbed to Rs 233 crore compared with Rs 39.5 crore a year earlier.
+
+Founded in 2022 in Pune by Amol Patwari and Pallavi Mohadikar, Palmonas sells 18K gold-vermeil coated stainless steel necklaces, rings, bracelets, earrings, and mangalsutras—with jewellery sales representing 100% of its FY26 operating revenue. Material procurement required just Rs 61 crore against Rs 231 crore in sales, underscoring healthy gross product economics.
+
+However, scaling customer visibility required aggressive marketing spend: advertising expenses jumped nearly seven-fold from Rs 17 crore in FY25 to Rs 112 crore in FY26, while employee benefit costs increased 9.6X to Rs 24 crore. Consequently, total expenses climbed 7.2X year-on-year to Rs 246 crore (vs Rs 34 crore in FY25), pushing Palmonas to a net loss of Rs 11 crore compared with a Rs 4 crore profit in FY25—though EBITDA remained positive at Rs 3.75 crore (2% margin).
+
+At the unit level, Palmonas spent Rs 1.06 to earn every rupee of operating revenue and ended FY26 with Rs 295 crore in current assets, including Rs 1.72 crore in cash and bank balances. Entering FY27, the company closed a 40 million USD Series B round led by Xponentia Capital and Vertex Growth Fund with Vertex Ventures participating—positioning it to build repeat-purchase loyalty while competing against GIVA, BlueStone, COLUXE, Fiona Diamonds, and Jewelbox.`,
+  },
+  {
     id: "bounce-raises-27-mn-led-by-sofina-eicher-motors",
     title: "Bounce Raises 27 Million USD Led by Sofina as Eicher Motors Joins Strategic Round",
     date: "24-12-2026",
