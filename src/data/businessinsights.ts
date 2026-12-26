@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "pilgrims-revenue-jumps-69-to-691-cr-fy26",
+    title: "Pilgrim’s Revenue Surges 69% to Rs 691 Crore in FY26 as Losses Stay Elevated at Rs 73 Crore",
+    date: "26-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/pilgrim-fy26-revenue.jpg",
+    excerpt: "Mumbai-based beauty and personal care brand Pilgrim scaled FY26 operating revenue 69.36% to Rs 691 crore—nearly 9.5X its FY23 base—while net losses rose 6.5% to Rs 73 crore.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Pilgrim founder Anurag Kedia beside Pilgrim logo and growth bar charts",
+    imageCaption: "Pilgrim expanded revenue to Rs 691 crore across 90+ SKUs and 25,000+ pin codes in FY26 while focusing on cost discipline ahead of scale.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+    sources: [
+      {
+        title: "Entrackr: Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
+        url: "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+        publishedAt: "2026-12-25",
+        accessedAt: "2026-12-26"
+      }
+    ],
+    content: `Beauty and personal care (BPC) startup Pilgrim grew its operating revenue 69.36% year-on-year to Rs 691 crore in FY26, up from Rs 408 crore in FY25—representing a nearly 9.5X expansion from Rs 73 crore in FY23, according to Registrar of Companies (RoC) filings reviewed by Entrackr.
+
+Founded in 2019 by Anurag Kedia, the Mumbai-based brand sells over 90 SKUs spanning skincare, haircare, face care, and fragrances across more than 25,000 pin codes. Its top line comes entirely from product sales distributed across general trade, salons, exports, modern trade, online marketplaces, third-party seller channels, and direct-to-consumer platforms.
+
+Scaling omnichannel distribution carried heavy operating outlays: total expenses climbed to Rs 773 crore in FY26 compared with Rs 486 crore in FY25. Material procurement remained the largest line item at Rs 235 crore, followed by employee benefits at Rs 64 crore, transportation at Rs 48.5 crore, and commissions at Rs 45.78 crore alongside legal and administrative overheads. As a result, net losses widened 6.5% to Rs 73 crore (from Rs 69 crore in FY25), with an EBITDA margin of -11% and ROCE of -74.6%—equating to Rs 1.12 spent for every rupee of operating revenue.
+
+Pilgrim ended FY26 with Rs 288 crore in total current assets, including Rs 83 crore in cash and bank balances. Having raised over 50 million USD to date—including a Rs 200 crore round in March 2025 at roughly a Rs 3,000 crore pre-money valuation backed by Vertex Ventures, Fireside Ventures, and Narotam Sekhsaria Family Office—the brand competes alongside Minimalist, Mamaearth, and The Derma Co inside an Indian BPC market projected by 1Lattice to expand from 27 billion USD in FY25 to 39 billion USD by FY30.`,
+  },
+  {
     id: "palmonas-fy26-revenue-6x-to-231-cr-ad-cost-7x",
     title: "Palmonas Clocks 6X FY26 Revenue Growth to Rs 231 Crore as Ad Spend Jumps 7X",
     date: "25-12-2026",

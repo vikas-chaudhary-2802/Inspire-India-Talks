@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "richa-kar-zivame",
+    name: "Richa Kar",
+    title: "Co-founder, Zivame",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/richa-kar-zivame.jpg",
+    born: "India",
+    profession: "Consumer Tech Entrepreneur & Retail Founder",
+    knownFor: "Co-founding Zivame in 2011 and transforming intimate-wear shopping in India through fit guidance, discreet support, and plain packaging",
+    quote: "Resolve the barrier around the customer’s question as carefully as the question itself—because confidence comes from clear guidance, comfort, and discreet support.",
+    story: `When **Richa Kar** co-founded **Zivame** in **2011**, buying intimate wear in traditional retail stores left many women uncomfortable asking basic questions about sizing, styles, or fit. Simply shifting product photos onto a website, however, was not enough to solve the underlying hesitation.
+
+Kar’s early vision connected multiple practical layers into one thoughtful shopping experience. Structured fit guidance helped buyers evaluate unfamiliar sizing terminology, discreet access to product specialists replaced awkward in-store interactions, and plain delivery packaging ensured privacy extended right to the customer’s doorstep.
+
+Equally important was listening closely to what buyers hesitated to phrase or asked support teams before and after ordering. Repeated questions could point either to a missing product option or to confusing catalogue language—allowing the team to refine both inventory and explanations rather than asking shoppers to figure it out alone.
+
+By removing friction around how questions could be asked comfortably and privately, Richa Kar showed how empathy-driven customer experience can unlock an entire online retail category.`,
+    achievements: [
+      "Co-founded Zivame in 2011 to build a comfortable, self-directed online intimate-wear retail experience in India",
+      "Integrated structured fit guidance, specialist consultation, and plain packaging into a cohesive buyer journey",
+      "Translated everyday customer questions and support conversations directly into clearer sizing language and assortment choices",
+      "Demonstrated how solving privacy and hesitation around a purchase builds lasting consumer trust"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-26",
+  },
+  {
     id: "supam-maheshwari-firstcry",
     name: "Supam Maheshwari",
     title: "Co-founder & CEO, FirstCry",
