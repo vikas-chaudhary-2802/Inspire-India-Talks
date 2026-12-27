@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "upasana-taku-mobikwik",
+    name: "Upasana Taku",
+    title: "Co-founder, MobiKwik",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/upasana-taku-mobikwik.jpg",
+    born: "India",
+    profession: "FinTech Entrepreneur & Product Leader",
+    knownFor: "Co-founding MobiKwik in 2009 after earlier product roles at PayPal and HSBC in the US, building everyday digital wallet, recharge, and bill-payment clarity for Indian consumers",
+    quote: "Make the transaction result and the next step unmistakable—especially when an interrupted payment leaves a first-time user wondering whether to wait, retry, or ask for help.",
+    story: `After building domain expertise across global payments and banking in product roles at **PayPal** and **HSBC** in the United States, **Upasana Taku** returned to India in **2008** and co-founded **MobiKwik** in **2009**.
+
+Bringing global fintech experience into a rapidly emerging domestic payments market taught an immediate lesson: while underlying financial workflows and risk constraints transfer well, everyday user habits, device access, and support expectations have to be learned directly from local customers.
+
+Across recurring tasks such as wallet payments, mobile recharges, and utility bills, completing a flow seamlessly on a demo screen is only half the product challenge. The decisive test happens when a confirmation arrives late or drops mid-way—leaving an everyday user unsure whether their money was debited, whether to wait, or whether trying again could double-charge them.
+
+Taku’s founder perspective underscores connecting product labels, transaction history, and support workflows using plain customer language rather than technical payment jargon—ensuring both the outcome and the next action remain clear to anyone managing routine money tasks.`,
+    achievements: [
+      "Worked in product roles at PayPal and HSBC in the United States before returning to India in 2008",
+      "Co-founded MobiKwik in 2009, helping pioneer digital wallet, recharge, and bill-payment adoption in India",
+      "Championed consumer-friendly payment status clarity and accessible support routes for everyday recurring transactions",
+      "Helped establish MobiKwik as one of India’s earliest homegrown fintech platforms"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-27",
+  },
+  {
     id: "richa-kar-zivame",
     name: "Richa Kar",
     title: "Co-founder, Zivame",

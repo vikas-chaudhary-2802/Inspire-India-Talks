@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "cred-gets-rbi-nod-acquire-remaining-stake-newtap-finance",
+    title: "CRED Gets RBI Nod to Acquire Remaining 74.78% Stake in Newtap Finance",
+    date: "27-12-2026",
+    category: "FinTech & Regulation",
+    image: "/images/business-insights/cred-newtap-finance-rbi.jpg",
+    excerpt: "CRED parent Dreamplug Technologies secured RBI approval to acquire the remaining 74.78% stake in NBFC Newtap Finance—taking its ownership to 100% and making the lender a wholly owned subsidiary.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "CRED and Newtap Finance puzzle pieces joined in front of Reserve Bank of India stamp",
+    imageCaption: "Following RBI approval dated December 22, 2026, CRED will gain full control of Newtap Finance after a three-year regulatory wait.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+    sources: [
+      {
+        title: "Entrackr: CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+        url: "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+        publishedAt: "2026-12-26",
+        accessedAt: "2026-12-27"
+      }
+    ],
+    content: `CRED has secured approval from the Reserve Bank of India (RBI) to acquire the remaining 74.78% stake in Newtap Finance, clearing the path to convert the non-banking financial company (NBFC) into a wholly owned subsidiary.
+
+According to a joint public notice published on December 26, 2026 by Newtap Finance and CRED parent Dreamplug Technologies Pvt Ltd (DTPL), the central bank granted clearance via a letter dated December 22, 2026. Currently holding a 25.22% stake, DTPL will acquire the remaining shares through a combination of secondary purchases from existing investors and a primary equity subscription—reaching 100% paid-up share capital on a fully diluted basis. The transfer takes effect 30 days after notice publication, subject to closing conditions.
+
+The nod marks an important regulatory turnaround over three years after the RBI rejected CRED’s August 2023 application to increase its stake in the lender. Back then, CRED held 23.6% while founder Kunal Shah indirectly controlled the balance via Newtap Technologies after acquiring control in 2022. Newtap Finance (formerly Parfait Financial Investments) subsequently built an independent footprint extending retail loans through digital channels and co-lending partnerships.
+
+Full ownership hands CRED direct control over Newtap’s balance-sheet lending operations, reducing reliance on external NBFC partners while positioning the fintech to expand its credit suite and retain a larger share of lending economics in-house.`,
+  },
+  {
     id: "pilgrims-revenue-jumps-69-to-691-cr-fy26",
     title: "Pilgrim’s Revenue Surges 69% to Rs 691 Crore in FY26 as Losses Stay Elevated at Rs 73 Crore",
     date: "26-12-2026",
