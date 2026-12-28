@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "olyv-reports-500-cr-income-fy26-profits-triple",
+    title: "Olyv Reports Rs 499 Crore Total Income in FY26 as Profit Nearly Triples to Rs 73 Crore",
+    date: "28-12-2026",
+    category: "FinTech & Lending",
+    image: "/images/business-insights/olyv-fy26-income.jpg",
+    excerpt: "Digital lending platform Olyv (formerly Smartcoin) grew FY26 operating revenue 37% to Rs 472 crore and total income to Rs 499 crore, while net profit nearly tripled from Rs 26 crore to Rs 73 crore.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Olyv leadership team in front of green financial growth chart and credit score graphic",
+    imageCaption: "Olyv expanded total income to Rs 499 crore and posted Rs 88 crore EBITDA while spending Re 0.89 per rupee of operating revenue.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690",
+    sources: [
+      {
+        title: "Entrackr: Olyv reports Rs 500 Cr income in FY26; profits tripples",
+        url: "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690",
+        publishedAt: "2026-12-28",
+        accessedAt: "2026-12-28"
+      }
+    ],
+    content: `Bengaluru-based digital lending marketplace Olyv (formerly Smartcoin) grew operating revenue 37% year-on-year to Rs 472 crore in FY26 from Rs 345 crore in FY25, according to annual filings reviewed by Entrackr. Adding Rs 27 crore from fixed deposit interest and brokerage commissions pushed total income to Rs 499 crore.
+
+Founded in 2015, Olyv connects micro-merchants, self-employed workers, small retailers, blue- and grey-collar earners, and salaried borrowers with lending partners including Northern Arc, Vivriti Capital, InCred, and Poonawalla Fincorp. Processing fees anchored nearly 52% of operating revenue at Rs 245 crore (+27% YoY from Rs 193 crore), while financial consultancy and support services rose 42% to Rs 115 crore and consumer loan interest jumped 39% to Rs 86 crore alongside Rs 26 crore from allied charges.
+
+With total expenses expanding at a slower 29% pace to Rs 420 crore—led by Rs 136 crore in miscellaneous costs (credit bureau, collection, verification, and indemnification), Rs 82 crore in advertising (+22.4%), Rs 62 crore in employee benefits (+29.2%), Rs 52 crore in NPA provisions (+30%), and Rs 36 crore in finance costs—net profit nearly tripled to Rs 73 crore from Rs 26 crore in FY25.
+
+Olyv posted Rs 88 crore in EBITDA (18.7% margin, 18.3% ROCE), spent Re 0.89 per rupee of operating revenue, and closed FY26 with Rs 819 crore in current assets including Rs 348 crore in cash reserves—momentum that supported nearly 30 million USD in 2026 funding, highlighted by a 23 million USD round led by Fundamentum.`,
+  },
+  {
     id: "cred-gets-rbi-nod-acquire-remaining-stake-newtap-finance",
     title: "CRED Gets RBI Nod to Acquire Remaining 74.78% Stake in Newtap Finance",
     date: "27-12-2026",

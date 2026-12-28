@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "aditi-gupta-menstrupedia",
+    name: "Aditi Gupta",
+    title: "Co-founder, Menstrupedia",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/aditi-gupta-menstrupedia.jpg",
+    born: "India",
+    profession: "Social Entrepreneur & Educational Storytelling Founder",
+    knownFor: "Co-founding Menstrupedia alongside Tuhin Paul and turning visual comic storytelling into an approachable medium for menstrual education",
+    quote: "Choose a format that removes the barrier before the lesson—helping both the reader and the parent or teacher start an informed conversation.",
+    story: `When an educational topic feels awkward or stigmatized, the biggest hurdle happens long before someone opens a textbook. Co-founded by **Aditi Gupta** alongside **Tuhin Paul**, **Menstrupedia** set out to make menstrual education clear, approachable, and comfortable through illustrated storytelling.
+
+Rather than relying on dense clinical manuals, Gupta and Paul used sequential characters and visual narrative so readers could follow unfamiliar concepts privately at their own pace without having to ask every question aloud. Making the format engaging, however, never meant sacrificing accurate, clear explanations.
+
+Menstrupedia’s approach recognizes that educational material lives inside a shared environment: independent readers, parents, and schoolteachers all open the same pages with different questions. Designing effective learning resources therefore means supporting the facilitator with clear vocabulary and context just as carefully as supporting the learner.
+
+By looking past simple distribution counts toward genuine comprehension—whether readers can explain concepts naturally in their own words—Aditi Gupta demonstrated how thoughtful storytelling design can open difficult conversations with confidence.`,
+    achievements: [
+      "Co-founded Menstrupedia alongside Tuhin Paul to make menstrual education approachable through visual storytelling",
+      "Replaced intimidating clinical jargon with culturally sensitive, illustrated sequences suited to young readers",
+      "Equipped parents, educators, and schools with practical resources to initiate informed conversations",
+      "Showed how communication design lowers social barriers around sensitive health education"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-28",
+  },
+  {
     id: "upasana-taku-mobikwik",
     name: "Upasana Taku",
     title: "Co-founder, MobiKwik",
