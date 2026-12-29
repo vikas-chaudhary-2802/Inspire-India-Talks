@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "suchi-mukherjee-limeroad",
+    name: "Suchi Mukherjee",
+    title: "Founder, LimeRoad",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/suchi-mukherjee-limeroad.jpg",
+    born: "India",
+    profession: "Entrepreneur & Social Commerce Founder",
+    knownFor: "Founding LimeRoad in 2012 around social fashion discovery, curated look collections, and community-driven shopping (later acquired by V-Mart in 2022)",
+    quote: "Make the next step after inspiration as useful as the inspiration itself—connecting curated discovery seamlessly with clear sizing, availability, and reliable fulfilment.",
+    story: `When **Suchi Mukherjee** founded **LimeRoad** in **2012**, most online shopping platforms were organized around search bars meant for buyers who already knew the exact item they wanted. LimeRoad flipped that sequence—building an interactive social fashion discovery platform centered on curated collections, styling combinations, and community creativity.
+
+Shopping for inspiration follows a fundamentally different customer mindset than keyword search. A buyer browsing for a wedding, season, or outfit aesthetic starts with a visual look before narrowing down to individual pieces. Curated collections help spark that imagination—yet attention alone never finishes the purchase.
+
+Mukherjee’s founding proposition highlights the essential handover between community inspiration and commercial execution. Once a shopper clicks on an outfit inside a styled collection, every garment still requires accurate sizing details, clear product photographs, live stock availability, and dependable delivery timelines. Moderation and structured merchandising ensure community creativity supports rather than confuses buying decisions.
+
+Tracing how saved or shared looks convert into completed orders, repeat visits, and low returns demonstrates why inspiring content succeeds in commerce only when the transaction and fulfilment stages behind it work just as well—a model that later saw LimeRoad acquired by **V-Mart** in **2022**.`,
+    achievements: [
+      "Founded LimeRoad in 2012 as one of India’s pioneering social fashion discovery marketplaces",
+      "Built curated lookbooks and interactive collection discovery tailored to browsing-first apparel shoppers",
+      "Connected community-led styling inspiration with structured sizing, availability, and fulfilment workflows",
+      "Led LimeRoad through over a decade of digital fashion evolution ahead of its 2022 acquisition by V-Mart"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-29",
+  },
+  {
     id: "aditi-gupta-menstrupedia",
     name: "Aditi Gupta",
     title: "Co-founder, Menstrupedia",

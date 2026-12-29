@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "uppercase-raises-29-cr-series-b-equentis-accel-co-founders",
+    title: "Uppercase Raises Rs 29.06 Crore in Ongoing Series B Round Led by Equentis",
+    date: "29-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/uppercase-funding.jpg",
+    excerpt: "D2C luggage and travel gear brand Uppercase raised Rs 29.06 crore (over 3 million USD) in an ongoing Series B round led by Equentis with India Accelerator, Accel India, Finvolve, Lead Angels, and co-founders at an estimated Rs 575 crore valuation.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Uppercase founder in front of Uppercase retail storefront and funding chart",
+    imageCaption: "Mumbai-based travel gear brand Uppercase secured Rs 29.06 crore in CCPS funding at an estimated Rs 575 crore post-money valuation.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820",
+    sources: [
+      {
+        title: "Entrackr: Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
+        url: "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820",
+        publishedAt: "2026-12-28",
+        accessedAt: "2026-12-29"
+      }
+    ],
+    content: `Direct-to-consumer (D2C) luggage brand Uppercase has raised Rs 29.06 crore (over 3 million USD) in an ongoing Series B round led by Equentis, with participation from India Accelerator, existing investor Accel India, Finvolve, Lead Angels, company co-founders, and angel investors.
+
+Per regulatory filings accessed by Entrackr, the Mumbai-based company allotted 1,14,980 compulsorily convertible preference shares (CCPS) at Rs 2,527.5 per share. Equentis anchored the round with Rs 6.05 crore, followed by India Accelerator at Rs 5.6 crore, Accel India at Rs 3 crore, and Finvolve alongside co-founder Sukanya Roy Ghose at Rs 2 crore each. Lead Angels invested Rs 1.5 crore, while Shaila Ulhas Kandalgaokar and joint investors Pratibha Kantilal Dedhia and Jugal Bhavanji Gada invested Rs 1 crore each. Co-founder Arnob Kumar Mondal and seven individual angels contributed Rs 50 lakh each.
+
+Entrackr estimates the latest tranche values Uppercase at roughly Rs 575 crore post-money—building on Rs 20 crore raised from existing backers in April 2026 at a Rs 534 crore (57 million USD) valuation.
+
+Operated under Acefour Accessories and founded by Sudip Ghose alongside Uday Sodhi and Arnob Mondal, Uppercase sells sustainable, durability-focused backpacks, suitcases, and travel gear. While FY26 filings are pending, the company grew FY25 operating revenue 34% year-on-year to Rs 83 crore (vs Rs 62 crore in FY24) as losses widened to Rs 35 crore, with fresh proceeds earmarked for growth and expansion.`,
+  },
+  {
     id: "olyv-reports-500-cr-income-fy26-profits-triple",
     title: "Olyv Reports Rs 499 Crore Total Income in FY26 as Profit Nearly Triples to Rs 73 Crore",
     date: "28-12-2026",
