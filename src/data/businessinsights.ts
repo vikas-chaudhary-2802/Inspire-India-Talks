@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "hangyo-posts-329-cr-revenue-fy26-profit-nosedives-87",
+    title: "Hangyo Posts Rs 329 Crore Revenue in FY26 as Net Profit Drops 87% to Rs 1.7 Crore",
+    date: "30-12-2026",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/hangyo-fy26-revenue.jpg",
+    excerpt: "Ice cream maker Hangyo grew FY26 operating revenue 9% year-on-year to Rs 329 crore and total income to Rs 334 crore, while rising raw material and payroll costs pulled net profit down 87% to Rs 1.7 crore.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Hangyo leadership in front of Hangyo plant, logo, and ice cream scoops",
+    imageCaption: "Hangyo reached Rs 329 crore in FY26 operating revenue across general trade, modern trade, and quick commerce while preserving a 7% EBITDA margin.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/fintrackr/hangyo-posts-rs-329-cr-revenue-in-fy26-profit-nosedives-87-12962615",
+    sources: [
+      {
+        title: "Entrackr: Hangyo posts Rs 329 Cr revenue in FY26, profit nosedives 87%",
+        url: "https://entrackr.com/fintrackr/hangyo-posts-rs-329-cr-revenue-in-fy26-profit-nosedives-87-12962615",
+        publishedAt: "2026-12-30",
+        accessedAt: "2026-12-30"
+      }
+    ],
+    content: `Ice cream maker Hangyo recorded a 9% year-on-year increase in operating revenue to Rs 329 crore in FY26, up from Rs 302 crore in FY25, according to Registrar of Companies (RoC) filings reviewed by Entrackr. Adding Rs 5 crore in finance income lifted total FY26 income to Rs 334 crore compared with Rs 304 crore a year earlier.
+
+Founded in 2003 by Pradeep Pai and Dinesh Pai, Hangyo sells cups, cones, sorbets, sticks, tubs, and kulfis across general trade, modern trade, and digital channels including quick commerce. However, cost inflation squeezed profitability sharply during the fiscal year: material procurement—accounting for 56% of total expenditure—climbed 13.4% to Rs 186 crore (from Rs 164 crore in FY25), employee benefits rose 28.1% to Rs 37.25 crore, and advertising accounted for roughly Rs 20 crore alongside freight, legal, and operating overheads.
+
+With total expenditure rising 16.3% to Rs 332 crore (against Rs 286 crore in FY25), Hangyo’s net profit fell 87% to Rs 1.7 crore from Rs 12.9 crore in FY25. On a unit basis, the company spent Rs 1.01 to generate each rupee of operating revenue while maintaining a 7% positive EBITDA margin and 0.7% ROCE, closing FY26 with Rs 147 crore in current assets including Rs 41.3 crore in cash reserves.
+
+Backed by roughly 30 million USD in funding to date—including a 25 million USD round led by Faering Capital in August 2024—Hangyo competes against NIC Ice Creams, Go Zero, and Hocco amid intensifying competition across India’s organized ice cream market.`,
+  },
+  {
     id: "uppercase-raises-29-cr-series-b-equentis-accel-co-founders",
     title: "Uppercase Raises Rs 29.06 Crore in Ongoing Series B Round Led by Equentis",
     date: "29-12-2026",

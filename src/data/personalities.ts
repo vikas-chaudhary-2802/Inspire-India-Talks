@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "vani-kola-kalaari",
+    name: "Vani Kola",
+    title: "Founder, Kalaari Capital",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/vani-kola-kalaari.jpg",
+    born: "India",
+    profession: "Venture Capital Investor & Institution Builder",
+    knownFor: "Founding Kalaari Capital and championing early-stage startup backing centered on founder conviction, problem clarity, and structured institutional partnership",
+    quote: "Understand how an investor relationship handles uncertainty as clearly as you understand the capital it provides.",
+    story: `As the founder of **Kalaari Capital**, **Vani Kola** offers an institution-building perspective on early-stage venture capital—looking past headline fund sizes to examine how investors evaluate risk, support founders, and navigate uncertainty together.
+
+Kola’s published investment philosophy emphasizes backing founders who hold deep clarity around a concrete customer problem alongside genuine conviction to see it through. Because early-stage startups remain works in progress, assessment rests on weighing existing evidence alongside a team’s capacity to learn and adapt as new facts arrive.
+
+Beyond writing cheques that buy operational runway, institutional capital creates real leverage when outside experience resolves specific startup bottlenecks—whether opening doors to key enterprise customers, recruiting senior operators, or sharpening difficult strategic choices.
+
+Just as critically, an enduring venture partnership reveals its value when growth is uneven or market evidence challenges the initial thesis. Clear communication on board accountability, shared assumptions, and follow-on plans ensures both founder and investor navigate hard pivots constructively.`,
+    achievements: [
+      "Founded Kalaari Capital to partner with early-stage technology founders building across India",
+      "Articulated an early-stage investment thesis centered on real problem depth, risk conviction, and team adaptability",
+      "Focused on institutional decision processes pairing candid boardroom debate with practical customer and talent introductions",
+      "Emphasized transparent investor-founder alignment during both high-growth phases and uncertain strategic pivots"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-30",
+  },
+  {
     id: "suchi-mukherjee-limeroad",
     name: "Suchi Mukherjee",
     title: "Founder, LimeRoad",
