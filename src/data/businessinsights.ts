@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "unacademys-revenue-drops-23-fy26-losses-420-cr",
+    title: "Unacademy’s FY26 Operating Revenue Drops 23% to Rs 537.6 Crore as Net Loss Stands at Rs 419.6 Crore",
+    date: "31-12-2026",
+    category: "EdTech & Financials",
+    image: "/images/business-insights/unacademy-fy26-revenue.jpg",
+    excerpt: "Unacademy posted a third straight annual revenue contraction in FY26, with operating revenue falling 23.4% to Rs 537.6 crore and net loss standing at Rs 419.6 crore despite slashing employee costs by 46.3%.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Unacademy executive graphic with online lecture laptop, smartphone, graduation cap, and revenue chart",
+    imageCaption: "Unacademy trimmed total expenditure 13.6% to Rs 1,098.8 crore in FY26 while closing with Rs 740 crore in cash reserves prior to its upGrad acquisition.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/fintrackr/unacademys-revenue-drops-23-in-fy26-losses-stands-at-rs-420-cr-12967996",
+    sources: [
+      {
+        title: "Entrackr: Unacademy’s revenue drops 23% in FY26, losses stands at Rs 420 Cr",
+        url: "https://entrackr.com/fintrackr/unacademys-revenue-drops-23-in-fy26-losses-stands-at-rs-420-cr-12967996",
+        publishedAt: "2026-12-31",
+        accessedAt: "2026-12-31"
+      }
+    ],
+    content: `Edtech platform Unacademy recorded a third consecutive year of contraction in FY26, with operating revenue dropping 23.4% year-on-year to Rs 537.6 crore from Rs 701.8 crore in FY25 (following a 16.4% decline a year earlier), according to Registrar of Companies (RoC) filings reviewed by Entrackr.
+
+Sales from educational services—nearly 99% of Unacademy’s core operations—fell 23.9% to Rs 531.9 crore (from Rs 699.3 crore), complemented by Rs 3.6 crore from online advertising and Rs 2.1 crore from commissions. Including Rs 131.5 crore in non-operating income from fixed deposit and investment interest brought total FY26 income to Rs 669 crore.
+
+Cost rationalization reduced total expenditure by 13.6% to Rs 1,098.8 crore (vs Rs 1,272.3 crore in FY25). Employee benefit expenses dropped sharply by 46.3% to Rs 296.5 crore (from Rs 552.1 crore), aided by ESOP costs falling from Rs 288.6 crore to Rs 105 crore, while advertising slipped 6.4% to Rs 205.2 crore. Miscellaneous expenses—spanning educator payouts, offline partner fees, content development, payment gateways, and bad debts—totaled Rs 311.6 crore, and depreciation and amortization rose 17.3% to Rs 121.4 crore.
+
+Despite lower spending, operating margins stayed strained: EBITDA loss stood at Rs 411.6 crore (-76.56% margin vs -61.19% in FY25), and Unacademy spent Rs 2.04 to earn every rupee of operating revenue. Net loss reached Rs 419.6 crore (marginally below Rs 435.4 crore in FY25), while cash and bank balances contracted 36.6% to Rs 740 crore as of March 2026. The numbers land shortly after upGrad completed its all-stock acquisition of Unacademy in September 2026 at just over 200 million USD—a steep reset from its 3.4 billion USD peak in 2021—followed by Gaurav Munjal transitioning to Executive Chairman and Akhilendra Kumar taking over as CEO in November.`,
+  },
+  {
     id: "hangyo-posts-329-cr-revenue-fy26-profit-nosedives-87",
     title: "Hangyo Posts Rs 329 Crore Revenue in FY26 as Net Profit Drops 87% to Rs 1.7 Crore",
     date: "30-12-2026",

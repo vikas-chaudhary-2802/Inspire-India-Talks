@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "richa-singh-yourdost",
+    name: "Richa Singh",
+    title: "Co-founder & CEO, YourDOST",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/richa-singh-yourdost.jpg",
+    born: "India",
+    profession: "Entrepreneur & Emotional Wellness Platform Founder",
+    knownFor: "Co-founding YourDOST in 2014 alongside Puneet Manuja to make anonymous emotional-wellness support and counselling approachable across campuses, individuals, and workplaces",
+    quote: "Investigate the hesitation before the very first interaction—and make who people will speak with, what is kept private, and what happens next unmistakable.",
+    story: `Co-founded in **2014** by **Richa Singh** and **Puneet Manuja**, **YourDOST** set out to bridge a quiet gap in emotional wellness across India: professional support often existed on paper while social hesitation kept individuals from ever reaching out.
+
+Singh’s founding insight centers on the fragile moments before a first conversation ever starts. Offering online anonymity helps reduce visible stigma, yet registration speed alone does not give a hesitant user confidence. Before clicking connect, someone seeking help wants transparent answers—who they will speak with, what remains strictly confidential, and what the conversation entails.
+
+YourDOST’s journey across individuals, colleges, and corporate teams also exposes an important dual-journey challenge: institutional buyers who sponsor access look at availability, whereas end users care deeply about personal safety, privacy boundaries, and qualified support. Treating those two perspectives separately ensures private experiences stay protected rather than folded into generic marketing claims.
+
+By keeping awareness, approachable access, service boundaries, and qualified counselling continuity aligned, Richa Singh demonstrated how thoughtful trust design lowers the hardest threshold in emotional wellness: taking the first step.`,
+    achievements: [
+      "Co-founded YourDOST in 2014 alongside Puneet Manuja to expand accessible emotional-wellness support in India",
+      "Designed anonymity-first onboarding and transparent privacy explanations tailored to hesitant first-time support seekers",
+      "Expanded institutional emotional-wellness partnerships across Indian colleges, campuses, and employers",
+      "Focused on aligning accessible digital entry points with qualified counselling support and clear service boundaries"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2026-12-31",
+  },
+  {
     id: "vani-kola-kalaari",
     name: "Vani Kola",
     title: "Founder, Kalaari Capital",
