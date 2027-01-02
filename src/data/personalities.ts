@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "geetha-manjunath-niramai",
+    name: "Geetha Manjunath",
+    title: "Founder & CEO, NIRAMAI",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/geetha-manjunath-niramai.jpg",
+    born: "India",
+    profession: "AI Scientist, DeepTech Researcher & HealthTech Founder",
+    knownFor: "Founding NIRAMAI after earning a doctorate from IISc and leading AI research at HP Labs and Xerox, applying AI-assisted thermal imaging to breast screening",
+    quote: "Describe the clinical setting, operator roles, and supporting evidence just as precisely as the underlying AI capability.",
+    story: `Armed with a doctorate from the Indian Institute of Science (IISc) alongside senior research leadership spanning Hewlett Packard Labs and Xerox, **Geetha Manjunath** founded **NIRAMAI** to apply AI-assisted thermal imaging to breast screening.
+
+Her company-building journey spotlights what changes when an image-processing breakthrough leaves a research laboratory and enters real-world healthcare. Unlike a controlled demo, clinical adoption revolves around strict intended use, who operates the equipment in the field, who interprets the output, and what follow-up pathway triggers when a scan appears uncertain.
+
+Moving deep tech into care delivery requires rigorous cross-disciplinary collaboration alongside technical invention. Keeping research studies, validation populations, regulatory milestones, and operational quality checks distinct ensures AI tools augment clinicians responsibly rather than making overbroad claims.
+
+By mapping every step from thermal data capture to clinician review and patient next steps, Geetha Manjunath demonstrates that in health-tech innovation, scientific discipline around the setting of use is just as vital as the algorithm itself.`,
+    achievements: [
+      "Earned a doctorate from the Indian Institute of Science (IISc) and held research leadership roles at HP Labs and Xerox",
+      "Founded NIRAMAI to develop AI-assisted thermal imaging approaches for breast screening",
+      "Bridged deep computer-science research with clinical workflows, operator training, and healthcare quality controls",
+      "Exemplified evidence-led deep-tech entrepreneurship emerging from India’s research ecosystem"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2027-01-02",
+  },
+  {
     id: "sairee-chahal-sheroes",
     name: "Sairee Chahal",
     title: "Founder, SHEROES",

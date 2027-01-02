@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "ola-electric-slips-eighth-ev-two-wheeler-sales-december-2026",
+    title: "Ola Electric Slips to Eighth Spot as India’s EV Two-Wheeler Sales Fall 18% in December 2026",
+    date: "02-01-2027",
+    category: "EV & Mobility",
+    image: "/images/business-insights/ev-two-wheeler-sales-december-2026.jpg",
+    excerpt: "India’s electric two-wheeler sales dropped 18% month-on-month to 1.85 lakh units in December 2026, with TVS Motor leading the market while Ola Electric slipped to eighth place with 6,085 units.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "Electric scooter graphic displaying TVS, Bajaj, Ather, Hero, Greaves Electric Mobility, and Ola Electric logos",
+    imageCaption: "TVS Motor led India’s 22.09 lakh-unit EV two-wheeler market across 2026 ahead of Bajaj Auto and Ather Energy.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/news/ola-electric-slips-to-eighth-spot-as-ev-two-wheeler-sales-fall-18-in-december-12974928",
+    sources: [
+      {
+        title: "Entrackr: Ola Electric slips to eighth spot as EV two-wheeler sales fall 18% in December",
+        url: "https://entrackr.com/news/ola-electric-slips-to-eighth-spot-as-ev-two-wheeler-sales-fall-18-in-december-12974928",
+        publishedAt: "2027-01-01",
+        accessedAt: "2027-01-02"
+      }
+    ],
+    content: `India’s electric two-wheeler market declined 18% month-on-month in December 2026, with overall sales slipping to 1.85 lakh units from 2.25 lakh units in November, according to industry data reported by Entrackr. While nearly every major OEM registered a seasonal drop, TVS Motor held firmly onto the top spot as Ola Electric fell to eighth place.
+
+TVS Motor led December sales with 48,285 units (down 18.41% from 59,179 units in November), capturing a 26.08% market share. Bajaj Auto retained second place at 38,632 units (-26.83% MoM from 52,796 units, 20.86% share), widening TVS Motor’s lead from 6,383 units in November to 9,653 units. Ather Energy stood third with near-flat volume of 33,031 units (vs 33,208 in November, 17.84% share), followed by Hero MotoCorp in fourth at 21,087 units (-25.29%, 11.39% share) and Greaves Electric Mobility in fifth at 8,622 units (-32.04%, 4.66% share).
+
+Further down the table, BGauss Auto climbed 7.56% MoM to 6,647 units, edging past River Mobility (6,110 units, -12.48%) and eighth-ranked Ola Electric, whose volumes dropped 30.89% MoM to 6,085 units (from 8,805 in November, 3.29% share). Smaller challengers Motovolt Mobility (1,768 units) and E-Sprinto Green Energy (1,700 units) posted sharp monthly gains of over 100% and 93.18%, respectively.
+
+Across full-year 2026, India’s electric two-wheeler segment logged 22.09 lakh total sales, with the top five players accounting for 18.23 lakh units (around 82.5% share)—led by TVS Motor (5.8 lakh), Bajaj Auto (4.95 lakh), Ather Energy (3.6 lakh), Hero MotoCorp (2.52 lakh), and Ola Electric (1.35 lakh).`,
+  },
+  {
     id: "the-souled-store-crosses-700-cr-revenue-fy26-profit-26x",
     title: "The Souled Store Crosses Rs 700 Crore Revenue in FY26 as Net Profit Jumps 2.6X to Rs 29.3 Crore",
     date: "01-01-2027",
