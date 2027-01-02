@@ -47,6 +47,34 @@ export const categories: Category[] = [
 
 export const personalities: Personality[] = [
   {
+    id: "sairee-chahal-sheroes",
+    name: "Sairee Chahal",
+    title: "Founder, SHEROES",
+    category: "Entrepreneurs & Founders",
+    categorySlug: "entrepreneurs",
+    image: "/images/founder-stories/sairee-chahal-sheroes.jpg",
+    born: "India",
+    profession: "Entrepreneur & Community Ecosystem Founder",
+    knownFor: "Founding Fleximoms, SHEROES, and Mahila Money to connect community support, flexible career pathways, and financial agency for women",
+    quote: "Make the next step after a community connection visible—and measure what members can actually accomplish beyond a busy feed.",
+    story: `Across entrepreneurial ventures including **Fleximoms**, **SHEROES**, and **Mahila Money**, **Sairee Chahal** focused on a connected question: how online communities translate peer support and conversation into practical economic participation for women.
+
+Chahal’s journey highlights why an active social feed alone never makes a community durable. People do not keep returning purely because of shared demographics; they return when an answered question, a relevant introduction, or reliable guidance helps them make a real decision in daily life.
+
+Turning connection into usable opportunity requires addressing the practical hurdles that arrive after someone discovers a listing or resource—constraints around time, mobility, confidence, skills, or clear onboarding. Consistent moderation, safe feedback loops, and transparent handovers between community conversation and concrete next steps help prevent enthusiastic new members from dropping out quietly.
+
+By distinguishing casual engagement from completed actions and clear member support, Sairee Chahal’s work underscores a core community-building discipline: design around what a relationship enables after the conversation ends.`,
+    achievements: [
+      "Founded Fleximoms, SHEROES, and Mahila Money linking women’s community networks, work, and economic access",
+      "Built SHEROES around trusted peer moderation, safe first interactions, and supportive ecosystem connections",
+      "Focused community design on bridging the gap between discovering an opportunity and completing real-world next steps",
+      "Positioned member utility and tangible action ahead of vanity feed engagement metrics"
+    ],
+    authorName: "Inspire India Talks",
+    authorLinkedin: "https://www.linkedin.com/company/inspire-india-talks/",
+    addedAt: "2027-01-01",
+  },
+  {
     id: "richa-singh-yourdost",
     name: "Richa Singh",
     title: "Co-founder & CEO, YourDOST",

@@ -35,6 +35,35 @@ export interface BusinessInsight extends EditorialImageMetadata {
 
 export const businessinsights: BusinessInsight[] = [
   {
+    id: "the-souled-store-crosses-700-cr-revenue-fy26-profit-26x",
+    title: "The Souled Store Crosses Rs 700 Crore Revenue in FY26 as Net Profit Jumps 2.6X to Rs 29.3 Crore",
+    date: "01-01-2027",
+    category: "Consumer & D2C",
+    image: "/images/business-insights/the-souled-store-fy26-revenue.jpg",
+    excerpt: "Pop-culture D2C fashion brand The Souled Store grew FY26 operating revenue 42.5% year-on-year to Rs 701 crore while surging net profit 166% to Rs 29.3 crore and doubling EBITDA to Rs 102 crore.",
+    readTime: "3 min read",
+    featured: true,
+    imageAlt: "The Souled Store founders beside red storefront, logo, and rising revenue bars",
+    imageCaption: "The Souled Store surpassed Rs 701 crore in FY26 operating revenue while expanding EBITDA margin from 8% to 14%.",
+    imageCredit: "Entrackr",
+    imageSourceUrl: "https://entrackr.com/fintrackr/the-souled-store-crosses-rs-700-cr-revenue-in-fy26-profit-jumps-26x-12968049",
+    sources: [
+      {
+        title: "Entrackr: The Souled Store crosses Rs 700 Cr revenue in FY26; profit jumps 2.6X",
+        url: "https://entrackr.com/fintrackr/the-souled-store-crosses-rs-700-cr-revenue-in-fy26-profit-jumps-26x-12968049",
+        publishedAt: "2026-12-31",
+        accessedAt: "2027-01-01"
+      }
+    ],
+    content: `After seeing profitability dip in FY25, direct-to-consumer fashion brand The Souled Store staged a sharp operational rebound in FY26—lifting operating revenue 42.5% year-on-year to Rs 701 crore from Rs 492 crore in FY25, according to Registrar of Companies (RoC) filings reviewed by Entrackr.
+
+Founded in 2014, The Souled Store builds pop-culture-inspired apparel across superheroes, films, and television franchises, having broadened from graphic T-shirts into footwear and lifestyle merchandise sold across its website and offline retail stores.
+
+Total expenditure increased at a slower 36.8% pace to Rs 667 crore during FY26. Procurement remained the largest cost component at 52% of total spending, rising 42.4% to Rs 346 crore (up from Rs 243 crore in FY25), while employee benefit expenses grew 48% to Rs 80 crore, advertising and promotions climbed 29.8% to Rs 74 crore, depreciation jumped 72.4% to Rs 50 crore, and transportation accounted for Rs 32 crore.
+
+Stronger revenue scale drove significant operating leverage: net profit soared 166% (2.6X) to Rs 29.3 crore from Rs 11 crore in FY25, and EBITDA more than doubled from Rs 40.76 crore to Rs 102 crore—expanding EBITDA margin from 8% to 14% and boosting ROCE from 4.2% to 13.5% while spending Rs 0.95 per rupee of operating revenue. Within India’s competitive new-age apparel segment—alongside Snitch (Rs 835 crore FY26 revenue), Rare Rabbit (around Rs 808 crore in FY25), Bewakoof, and Wrogn (Rs 244 crore in FY26)—The Souled Store’s licensed pop-culture identity and expanding store network stand out.`,
+  },
+  {
     id: "unacademys-revenue-drops-23-fy26-losses-420-cr",
     title: "Unacademy’s FY26 Operating Revenue Drops 23% to Rs 537.6 Crore as Net Loss Stands at Rs 419.6 Crore",
     date: "31-12-2026",
